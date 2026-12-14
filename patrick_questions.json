@@ -2383,7 +2383,7 @@
   },
   {
     "question": "Identify this specific Pokémon silhouette!",
-    "imageSrc": "images/MewtwoSilhouette.png",
+    "imageSrc": "images/MewtwoSiloutte.png",
     "difficulty": "Easy",
     "answers": [
       {
@@ -2429,7 +2429,7 @@
   },
   {
     "question": "What is the name of this Star Wars bounty hunter's ship?",
-    "imageSrc": "images/Slave1.webp",
+    "imageSrc": "images/Salve1.webp",
     "difficulty": "Easy",
     "answers": [
       {
