@@ -3,20 +3,44 @@
     "question": "In FF9, what is the name of the Eidolon summoned by Queen Brahne to attack Alexandria?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Alexander", "correct": false },
-      { "text": "Bahamut", "correct": true },
-      { "text": "Odin", "correct": false },
-      { "text": "Atomos", "correct": false }
+      {
+        "text": "Alexander",
+        "correct": false
+      },
+      {
+        "text": "Bahamut",
+        "correct": true
+      },
+      {
+        "text": "Odin",
+        "correct": false
+      },
+      {
+        "text": "Atomos",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Which FF7 character was a former member of the Turks?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Cloud Strife", "correct": false },
-      { "text": "Cid Highwind", "correct": false },
-      { "text": "Vincent Valentine", "correct": true },
-      { "text": "Barret Wallace", "correct": false }
+      {
+        "text": "Cloud Strife",
+        "correct": false
+      },
+      {
+        "text": "Cid Highwind",
+        "correct": false
+      },
+      {
+        "text": "Vincent Valentine",
+        "correct": true
+      },
+      {
+        "text": "Barret Wallace",
+        "correct": false
+      }
     ]
   },
   {
@@ -24,70 +48,154 @@
     "audioSrc": "sounds/VermilionCity.mp3",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Vermilion City", "correct": true },
-      { "text": "Viridian City", "correct": false },
-      { "text": "Pallet Town", "correct": false },
-      { "text": "Cinnabar Island", "correct": false }
+      {
+        "text": "Vermilion City",
+        "correct": true
+      },
+      {
+        "text": "Viridian City",
+        "correct": false
+      },
+      {
+        "text": "Pallet Town",
+        "correct": false
+      },
+      {
+        "text": "Cinnabar Island",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In FF10, what sport is Tidus a professional player of?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Sphere Break", "correct": false },
-      { "text": "Blitzball", "correct": true },
-      { "text": "Triple Triad", "correct": false },
-      { "text": "Chocobo Racing", "correct": false }
+      {
+        "text": "Sphere Break",
+        "correct": false
+      },
+      {
+        "text": "Blitzball",
+        "correct": true
+      },
+      {
+        "text": "Triple Triad",
+        "correct": false
+      },
+      {
+        "text": "Chocobo Racing",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Kingdom Hearts, what is the name of Sora's home world?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Traverse Town", "correct": false },
-      { "text": "Twilight Town", "correct": false },
-      { "text": "Radiant Garden", "correct": false },
-      { "text": "Destiny Islands", "correct": true }
+      {
+        "text": "Traverse Town",
+        "correct": false
+      },
+      {
+        "text": "Twilight Town",
+        "correct": false
+      },
+      {
+        "text": "Radiant Garden",
+        "correct": false
+      },
+      {
+        "text": "Destiny Islands",
+        "correct": true
+      }
     ]
   },
   {
     "question": "Which Pokemon is known as the 'Genetic Pokemon'?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Ditto", "correct": false },
-      { "text": "Mewtwo", "correct": true },
-      { "text": "Arceus", "correct": false },
-      { "text": "Deoxys", "correct": false }
+      {
+        "text": "Ditto",
+        "correct": false
+      },
+      {
+        "text": "Mewtwo",
+        "correct": true
+      },
+      {
+        "text": "Arceus",
+        "correct": false
+      },
+      {
+        "text": "Deoxys",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In FF6, which character can use the 'Blitz' command?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Sabin Rene Figaro", "correct": true },
-      { "text": "Edgar Roni Figaro", "correct": false },
-      { "text": "Cyan Garamonde", "correct": false },
-      { "text": "Locke Cole", "correct": false }
+      {
+        "text": "Sabin Rene Figaro",
+        "correct": true
+      },
+      {
+        "text": "Edgar Roni Figaro",
+        "correct": false
+      },
+      {
+        "text": "Cyan Garamonde",
+        "correct": false
+      },
+      {
+        "text": "Locke Cole",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Who is the main antagonist of Kingdom Hearts 1?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Xemnas", "correct": false },
-      { "text": "Xehanort", "correct": false },
-      { "text": "Ansem, Seeker of Darkness", "correct": true },
-      { "text": "Xigbar", "correct": false }
+      {
+        "text": "Xemnas",
+        "correct": false
+      },
+      {
+        "text": "Xehanort",
+        "correct": false
+      },
+      {
+        "text": "Ansem, Seeker of Darkness",
+        "correct": true
+      },
+      {
+        "text": "Xigbar",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Which legendary Pokemon was the mascot for Pokemon Silver?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Ho-Oh", "correct": false },
-      { "text": "Lugia", "correct": true },
-      { "text": "Suicune", "correct": false },
-      { "text": "Celebi", "correct": false }
+      {
+        "text": "Ho-Oh",
+        "correct": false
+      },
+      {
+        "text": "Lugia",
+        "correct": true
+      },
+      {
+        "text": "Suicune",
+        "correct": false
+      },
+      {
+        "text": "Celebi",
+        "correct": false
+      }
     ]
   },
   {
@@ -95,160 +203,352 @@
     "audioSrc": "sounds/ThoseWhoFight.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "FF7 - Those Who Fight", "correct": true },
-      { "text": "FF8 - Force Your Way", "correct": false },
-      { "text": "FF10 - Battle Theme", "correct": false },
-      { "text": "Kingdom Hearts - Night of Fate", "correct": false }
+      {
+        "text": "FF7 - Those Who Fight",
+        "correct": true
+      },
+      {
+        "text": "FF8 - Force Your Way",
+        "correct": false
+      },
+      {
+        "text": "FF10 - Battle Theme",
+        "correct": false
+      },
+      {
+        "text": "Kingdom Hearts - Night of Fate",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In FF10, who is the 'Final Summon' meant to defeat?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Seymour Guado", "correct": false },
-      { "text": "Sin", "correct": true },
-      { "text": "Yu Yevon", "correct": false },
-      { "text": "Jecht", "correct": false }
+      {
+        "text": "Seymour Guado",
+        "correct": false
+      },
+      {
+        "text": "Sin",
+        "correct": true
+      },
+      {
+        "text": "Yu Yevon",
+        "correct": false
+      },
+      {
+        "text": "Jecht",
+        "correct": false
+      }
     ]
   },
   {
     "question": "What is the name of the opera Celes performs in FF6?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Maria and Draco", "correct": true },
-      { "text": "The Dream Oath", "correct": false },
-      { "text": "Aria di Mezzo Carattere", "correct": false },
-      { "text": "The Falcon's Flight", "correct": false }
+      {
+        "text": "Maria and Draco",
+        "correct": true
+      },
+      {
+        "text": "The Dream Oath",
+        "correct": false
+      },
+      {
+        "text": "Aria di Mezzo Carattere",
+        "correct": false
+      },
+      {
+        "text": "The Falcon's Flight",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Which city is known as the 'City of Scholars' in FF9?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Lindblum", "correct": false },
-      { "text": "Daguerreo", "correct": true },
-      { "text": "Esthar", "correct": false },
-      { "text": "Treno", "correct": false }
+      {
+        "text": "Lindblum",
+        "correct": false
+      },
+      {
+        "text": "Daguerreo",
+        "correct": true
+      },
+      {
+        "text": "Esthar",
+        "correct": false
+      },
+      {
+        "text": "Treno",
+        "correct": false
+      }
     ]
   },
   {
     "question": "What item is used to evolve Eevee into Jolteon?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Thunder Stone", "correct": true },
-      { "text": "Sun Stone", "correct": false },
-      { "text": "Moon Stone", "correct": false },
-      { "text": "Electricizer", "correct": false }
+      {
+        "text": "Thunder Stone",
+        "correct": true
+      },
+      {
+        "text": "Sun Stone",
+        "correct": false
+      },
+      {
+        "text": "Moon Stone",
+        "correct": false
+      },
+      {
+        "text": "Electricizer",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Kingdom Hearts 2, what is Roxas's title within Organization XIII?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "The Key of Destiny", "correct": true },
-      { "text": "The Luna Diviner", "correct": false },
-      { "text": "The Graceful Dahlia", "correct": false },
-      { "text": "The Whirlwind of Darkness", "correct": false }
+      {
+        "text": "The Key of Destiny",
+        "correct": true
+      },
+      {
+        "text": "The Luna Diviner",
+        "correct": false
+      },
+      {
+        "text": "The Graceful Dahlia",
+        "correct": false
+      },
+      {
+        "text": "The Whirlwind of Darkness",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In FF7, Cloud's ultimate weapon is named...",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Excalibur", "correct": false },
-      { "text": "Ragnarok", "correct": false },
-      { "text": "Ultima Weapon", "correct": true },
-      { "text": "Masamune", "correct": false }
+      {
+        "text": "Excalibur",
+        "correct": false
+      },
+      {
+        "text": "Ragnarok",
+        "correct": false
+      },
+      {
+        "text": "Ultima Weapon",
+        "correct": true
+      },
+      {
+        "text": "Masamune",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Which Pokemon type is Immune to Psychic moves?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Steel", "correct": false },
-      { "text": "Dark", "correct": true },
-      { "text": "Ghost", "correct": false },
-      { "text": "Bug", "correct": false }
+      {
+        "text": "Steel",
+        "correct": false
+      },
+      {
+        "text": "Dark",
+        "correct": true
+      },
+      {
+        "text": "Ghost",
+        "correct": false
+      },
+      {
+        "text": "Bug",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In FF9, what is the 'friendly' version of the Jabberwock looking for?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Ore", "correct": false },
-      { "text": "Emerald", "correct": true },
-      { "text": "Moonstone", "correct": false },
-      { "text": "Diamond", "correct": false }
+      {
+        "text": "Ore",
+        "correct": false
+      },
+      {
+        "text": "Emerald",
+        "correct": true
+      },
+      {
+        "text": "Moonstone",
+        "correct": false
+      },
+      {
+        "text": "Diamond",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Who is the 'Legendary Guardian' that joins Yuna's pilgrimage in FF10?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Wakka", "correct": false },
-      { "text": "Auron", "correct": true },
-      { "text": "Kimahri", "correct": false },
-      { "text": "Braska", "correct": false }
+      {
+        "text": "Wakka",
+        "correct": false
+      },
+      {
+        "text": "Auron",
+        "correct": true
+      },
+      {
+        "text": "Kimahri",
+        "correct": false
+      },
+      {
+        "text": "Braska",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In FF6, what is Kefka's role before he becomes the God of Magic?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Imperial General", "correct": false },
-      { "text": "Court Mage", "correct": true },
-      { "text": "King of Figaro", "correct": false },
-      { "text": "High Priest", "correct": false }
+      {
+        "text": "Imperial General",
+        "correct": false
+      },
+      {
+        "text": "Court Mage",
+        "correct": true
+      },
+      {
+        "text": "King of Figaro",
+        "correct": false
+      },
+      {
+        "text": "High Priest",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Which Pokemon was the first ever designed by the creators?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Pikachu", "correct": false },
-      { "text": "Bulbasaur", "correct": false },
-      { "text": "Rhydon", "correct": true },
-      { "text": "Arceus", "correct": false }
+      {
+        "text": "Pikachu",
+        "correct": false
+      },
+      {
+        "text": "Bulbasaur",
+        "correct": false
+      },
+      {
+        "text": "Rhydon",
+        "correct": true
+      },
+      {
+        "text": "Arceus",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Kingdom Hearts, what are the names of the three 'Keyblade Heroes' from Birth by Sleep?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Sora, Riku, Kairi", "correct": false },
-      { "text": "Terra, Aqua, Ventus", "correct": true },
-      { "text": "Axel, Roxas, Xion", "correct": false },
-      { "text": "Eraqus, Xehanort, Yen Sid", "correct": false }
+      {
+        "text": "Sora, Riku, Kairi",
+        "correct": false
+      },
+      {
+        "text": "Terra, Aqua, Ventus",
+        "correct": true
+      },
+      {
+        "text": "Axel, Roxas, Xion",
+        "correct": false
+      },
+      {
+        "text": "Eraqus, Xehanort, Yen Sid",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Stargate SG-1, what is the name of the race that created the Stargates?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "The Goa'uld", "correct": false },
-      { "text": "The Asgard", "correct": false },
-      { "text": "The Ancients", "correct": true },
-      { "text": "The Nox", "correct": false }
+      {
+        "text": "The Goa'uld",
+        "correct": false
+      },
+      {
+        "text": "The Asgard",
+        "correct": false
+      },
+      {
+        "text": "The Ancients",
+        "correct": true
+      },
+      {
+        "text": "The Nox",
+        "correct": false
+      }
     ]
   },
   {
     "question": "What is the name of the home world of the Wookiees in Star Wars?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Endor", "correct": false },
-      { "text": "Kashyyyk", "correct": true },
-      { "text": "Felucia", "correct": false },
-      { "text": "Geonosis", "correct": false }
+      {
+        "text": "Endor",
+        "correct": false
+      },
+      {
+        "text": "Kashyyyk",
+        "correct": true
+      },
+      {
+        "text": "Felucia",
+        "correct": false
+      },
+      {
+        "text": "Geonosis",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Star Trek: TNG, which species is governed by the 'Rules of Acquisition'?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "The Klingons", "correct": false },
-      { "text": "The Cardassians", "correct": false },
-      { "text": "The Romulans", "correct": false },
-      { "text": "The Ferengi", "correct": true }
+      {
+        "text": "The Klingons",
+        "correct": false
+      },
+      {
+        "text": "The Cardassians",
+        "correct": false
+      },
+      {
+        "text": "The Romulans",
+        "correct": false
+      },
+      {
+        "text": "The Ferengi",
+        "correct": true
+      }
     ]
   },
   {
@@ -256,80 +556,176 @@
     "audioSrc": "sounds/Lightsaber.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Lightsaber Ignition", "correct": true },
-      { "text": "TIE Fighter Flyby", "correct": false },
-      { "text": "Stargate Kawoosh", "correct": false },
-      { "text": "Phaser Fire", "correct": false }
+      {
+        "text": "Lightsaber Ignition",
+        "correct": true
+      },
+      {
+        "text": "TIE Fighter Flyby",
+        "correct": false
+      },
+      {
+        "text": "Stargate Kawoosh",
+        "correct": false
+      },
+      {
+        "text": "Phaser Fire",
+        "correct": false
+      }
     ]
   },
   {
     "question": "What is the address of the Stargate Command (SGC) in the Cheyenne Mountain Complex?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Area 51", "correct": false },
-      { "text": "P3X-984", "correct": false },
-      { "text": "Sub-level 28", "correct": true },
-      { "text": "Site Alpha", "correct": false }
+      {
+        "text": "Area 51",
+        "correct": false
+      },
+      {
+        "text": "P3X-984",
+        "correct": false
+      },
+      {
+        "text": "Sub-level 28",
+        "correct": true
+      },
+      {
+        "text": "Site Alpha",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Who was the creator of the Clone Army on Kamino in Star Wars?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Sifo-Dyas", "correct": true },
-      { "text": "Count Dooku", "correct": false },
-      { "text": "Palpatine", "correct": false },
-      { "text": "Jango Fett", "correct": false }
+      {
+        "text": "Sifo-Dyas",
+        "correct": true
+      },
+      {
+        "text": "Count Dooku",
+        "correct": false
+      },
+      {
+        "text": "Palpatine",
+        "correct": false
+      },
+      {
+        "text": "Jango Fett",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Star Trek: Voyager, which Borg designation belongs to Seven of Nine?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Tertiary Adjunct of Unimatrix 01", "correct": true },
-      { "text": "Secondary Drone of Unimatrix 12", "correct": false },
-      { "text": "Primary Adjunct of the Collective", "correct": false },
-      { "text": "Drone 7 of 9", "correct": false }
+      {
+        "text": "Tertiary Adjunct of Unimatrix 01",
+        "correct": true
+      },
+      {
+        "text": "Secondary Drone of Unimatrix 12",
+        "correct": false
+      },
+      {
+        "text": "Primary Adjunct of the Collective",
+        "correct": false
+      },
+      {
+        "text": "Drone 7 of 9",
+        "correct": false
+      }
     ]
   },
   {
     "question": "What is the name of Jack O'Neill's favorite hobby in Stargate?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Golfing through the Gate", "correct": false },
-      { "text": "Astronomy", "correct": false },
-      { "text": "Fishing", "correct": true },
-      { "text": "Chess", "correct": false }
+      {
+        "text": "Golfing through the Gate",
+        "correct": false
+      },
+      {
+        "text": "Astronomy",
+        "correct": false
+      },
+      {
+        "text": "Fishing",
+        "correct": true
+      },
+      {
+        "text": "Chess",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Which Star Wars movie features the first appearance of Boba Fett (chronologically by release)?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "A New Hope", "correct": false },
-      { "text": "The Star Wars Holiday Special", "correct": true },
-      { "text": "The Empire Strikes Back", "correct": false },
-      { "text": "Return of the Jedi", "correct": false }
+      {
+        "text": "A New Hope",
+        "correct": false
+      },
+      {
+        "text": "The Star Wars Holiday Special",
+        "correct": true
+      },
+      {
+        "text": "The Empire Strikes Back",
+        "correct": false
+      },
+      {
+        "text": "Return of the Jedi",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Star Trek, what is the 'Prime Directive'?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Always protect the Captain", "correct": false },
-      { "text": "Non-interference with developing civilizations", "correct": true },
-      { "text": "To seek out new life", "correct": false },
-      { "text": "The requirement to share technology", "correct": false }
+      {
+        "text": "Always protect the Captain",
+        "correct": false
+      },
+      {
+        "text": "Non-interference with developing civilizations",
+        "correct": true
+      },
+      {
+        "text": "To seek out new life",
+        "correct": false
+      },
+      {
+        "text": "The requirement to share technology",
+        "correct": false
+      }
     ]
   },
   {
     "question": "What is the name of the Goa'uld who lived inside Captain Samantha Carter for a short time?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Selmak", "correct": false },
-      { "text": "Jolinar of Malkshur", "correct": true },
-      { "text": "Egeria", "correct": false },
-      { "text": "Osiris", "correct": false }
+      {
+        "text": "Selmak",
+        "correct": false
+      },
+      {
+        "text": "Jolinar of Malkshur",
+        "correct": true
+      },
+      {
+        "text": "Egeria",
+        "correct": false
+      },
+      {
+        "text": "Osiris",
+        "correct": false
+      }
     ]
   },
   {
@@ -337,500 +733,1100 @@
     "audioSrc": "sounds/Transporter.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Star Trek Transporter", "correct": true },
-      { "text": "Stargate Ring Platform", "correct": false },
-      { "text": "Star Wars Hyperjump", "correct": false },
-      { "text": "TARDIS Landing", "correct": false }
+      {
+        "text": "Star Trek Transporter",
+        "correct": true
+      },
+      {
+        "text": "Stargate Ring Platform",
+        "correct": false
+      },
+      {
+        "text": "Star Wars Hyperjump",
+        "correct": false
+      },
+      {
+        "text": "TARDIS Landing",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Star Wars, what is the name of the ship Han Solo won from Lando Calrissian?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "The Slave I", "correct": false },
-      { "text": "The Ghost", "correct": false },
-      { "text": "The Millennium Falcon", "correct": true },
-      { "text": "The Ebon Hawk", "correct": false }
+      {
+        "text": "The Slave I",
+        "correct": false
+      },
+      {
+        "text": "The Ghost",
+        "correct": false
+      },
+      {
+        "text": "The Millennium Falcon",
+        "correct": true
+      },
+      {
+        "text": "The Ebon Hawk",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Which Star Trek Captain was the first to face the Borg?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "James T. Kirk", "correct": false },
-      { "text": "Jean-Luc Picard", "correct": true },
-      { "text": "Benjamin Sisko", "correct": false },
-      { "text": "Kathryn Janeway", "correct": false }
+      {
+        "text": "James T. Kirk",
+        "correct": false
+      },
+      {
+        "text": "Jean-Luc Picard",
+        "correct": true
+      },
+      {
+        "text": "Benjamin Sisko",
+        "correct": false
+      },
+      {
+        "text": "Kathryn Janeway",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Stargate SG-1, Teal'c was the First Prime of which System Lord?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Ba'al", "correct": false },
-      { "text": "Ra", "correct": false },
-      { "text": "Apophis", "correct": true },
-      { "text": "Anubis", "correct": false }
+      {
+        "text": "Ba'al",
+        "correct": false
+      },
+      {
+        "text": "Ra",
+        "correct": false
+      },
+      {
+        "text": "Apophis",
+        "correct": true
+      },
+      {
+        "text": "Anubis",
+        "correct": false
+      }
     ]
   },
   {
     "question": "What is 'Order 66' in the Star Wars universe?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "The protocol to build the Death Star", "correct": false },
-      { "text": "The order to execute all Jedi", "correct": true },
-      { "text": "The invasion of Naboo", "correct": false },
-      { "text": "The destruction of Alderaan", "correct": false }
+      {
+        "text": "The protocol to build the Death Star",
+        "correct": false
+      },
+      {
+        "text": "The order to execute all Jedi",
+        "correct": true
+      },
+      {
+        "text": "The invasion of Naboo",
+        "correct": false
+      },
+      {
+        "text": "The destruction of Alderaan",
+        "correct": false
+      }
     ]
   },
   {
     "question": "What is the name of the space station in Star Trek: Deep Space Nine?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Terok Nor", "correct": true },
-      { "text": "Starbase 1", "correct": false },
-      { "text": "Babylon 5", "correct": false },
-      { "text": "The Spacedock", "correct": false }
+      {
+        "text": "Terok Nor",
+        "correct": true
+      },
+      {
+        "text": "Starbase 1",
+        "correct": false
+      },
+      {
+        "text": "Babylon 5",
+        "correct": false
+      },
+      {
+        "text": "The Spacedock",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In The Dresden Files, what is the name of the spirit of intellect that lives in a skull in Harry's basement?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Mab", "correct": false },
-      { "text": "Bob", "correct": true },
-      { "text": "Mouse", "correct": false },
-      { "text": "Thomas", "correct": false }
+      {
+        "text": "Mab",
+        "correct": false
+      },
+      {
+        "text": "Bob",
+        "correct": true
+      },
+      {
+        "text": "Mouse",
+        "correct": false
+      },
+      {
+        "text": "Thomas",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Raymond E. Feist's 'Magician', what is Pug’s new name after being trained by the Great Ones of Kelewan?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Milamber", "correct": true },
-      { "text": "Macros", "correct": false },
-      { "text": "Tomas", "correct": false },
-      { "text": "Arutha", "correct": false }
+      {
+        "text": "Milamber",
+        "correct": true
+      },
+      {
+        "text": "Macros",
+        "correct": false
+      },
+      {
+        "text": "Tomas",
+        "correct": false
+      },
+      {
+        "text": "Arutha",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In The Dresden Files, Harry is a 'Warden' of which secret location?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "The Nevernever", "correct": false },
-      { "text": "Demonreach", "correct": true },
-      { "text": "The White Council", "correct": false },
-      { "text": "Chichen Itza", "correct": false }
+      {
+        "text": "The Nevernever",
+        "correct": false
+      },
+      {
+        "text": "Demonreach",
+        "correct": true
+      },
+      {
+        "text": "The White Council",
+        "correct": false
+      },
+      {
+        "text": "Chichen Itza",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In the Riftwar Saga, which character gains the powers and memories of an ancient Valheru?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Jimmy the Hand", "correct": false },
-      { "text": "Pug", "correct": false },
-      { "text": "Tomas", "correct": true },
-      { "text": "Kulgan", "correct": false }
+      {
+        "text": "Jimmy the Hand",
+        "correct": false
+      },
+      {
+        "text": "Pug",
+        "correct": false
+      },
+      {
+        "text": "Tomas",
+        "correct": true
+      },
+      {
+        "text": "Kulgan",
+        "correct": false
+      }
     ]
   },
   {
     "question": "What is the name of Harry Dresden's large, grey, temple dog?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Mister", "correct": false },
-      { "text": "Blue", "correct": false },
-      { "text": "Mouse", "correct": true },
-      { "text": "Cerberus", "correct": false }
+      {
+        "text": "Mister",
+        "correct": false
+      },
+      {
+        "text": "Blue",
+        "correct": false
+      },
+      {
+        "text": "Mouse",
+        "correct": true
+      },
+      {
+        "text": "Cerberus",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In the 'Magician' books, which alien world is connected to Midkemia via the Rift?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Kelewan", "correct": true },
-      { "text": "Novindus", "correct": false },
-      { "text": "Tsurani", "correct": false },
-      { "text": "Dasati", "correct": false }
+      {
+        "text": "Kelewan",
+        "correct": true
+      },
+      {
+        "text": "Novindus",
+        "correct": false
+      },
+      {
+        "text": "Tsurani",
+        "correct": false
+      },
+      {
+        "text": "Dasati",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In The Dresden Files, what is the name of the sword wielded by Sanya, Knight of the Cross?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Amorrachius", "correct": false },
-      { "text": "Fidelacchius", "correct": false },
-      { "text": "Esperacchius", "correct": true },
-      { "text": "Excalibur", "correct": false }
+      {
+        "text": "Amorrachius",
+        "correct": false
+      },
+      {
+        "text": "Fidelacchius",
+        "correct": false
+      },
+      {
+        "text": "Esperacchius",
+        "correct": true
+      },
+      {
+        "text": "Excalibur",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Raymond E. Feist's series, Jimmy the Hand eventually becomes the Duke of which city?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Crydee", "correct": false },
-      { "text": "Krondor", "correct": true },
-      { "text": "Kesh", "correct": false },
-      { "text": "Rillanon", "correct": false }
+      {
+        "text": "Crydee",
+        "correct": false
+      },
+      {
+        "text": "Krondor",
+        "correct": true
+      },
+      {
+        "text": "Kesh",
+        "correct": false
+      },
+      {
+        "text": "Rillanon",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Which member of the Fae Courts is Harry Dresden's godmother?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Mab", "correct": false },
-      { "text": "Titania", "correct": false },
-      { "text": "Lea (Leanansidhe)", "correct": true },
-      { "text": "Maeve", "correct": false }
+      {
+        "text": "Mab",
+        "correct": false
+      },
+      {
+        "text": "Titania",
+        "correct": false
+      },
+      {
+        "text": "Lea (Leanansidhe)",
+        "correct": true
+      },
+      {
+        "text": "Maeve",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In the Riftwar Cycle, what is the 'Greater Path' of magic?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Magic based on psychic ability", "correct": false },
-      { "text": "Magic used by the Tsurani Great Ones", "correct": true },
-      { "text": "Traditional Midkemian wizardry", "correct": false },
-      { "text": "The magic of the Elves", "correct": false }
+      {
+        "text": "Magic based on psychic ability",
+        "correct": false
+      },
+      {
+        "text": "Magic used by the Tsurani Great Ones",
+        "correct": true
+      },
+      {
+        "text": "Traditional Midkemian wizardry",
+        "correct": false
+      },
+      {
+        "text": "The magic of the Elves",
+        "correct": false
+      }
     ]
   },
   {
     "question": "What is the primary material used in Harry Dresden’s shield bracelet in the later books?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Silver", "correct": true },
-      { "text": "Copper", "correct": false },
-      { "text": "Iron", "correct": false },
-      { "text": "Gold", "correct": false }
+      {
+        "text": "Silver",
+        "correct": true
+      },
+      {
+        "text": "Copper",
+        "correct": false
+      },
+      {
+        "text": "Iron",
+        "correct": false
+      },
+      {
+        "text": "Gold",
+        "correct": false
+      }
     ]
   },
   {
     "question": "What is the name of the mysterious hermit/mage who manipulates events throughout the Riftwar?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Pug", "correct": false },
-      { "text": "Macros the Black", "correct": true },
-      { "text": "Nakorm", "correct": false },
-      { "text": "Miranda", "correct": false }
+      {
+        "text": "Pug",
+        "correct": false
+      },
+      {
+        "text": "Macros the Black",
+        "correct": true
+      },
+      {
+        "text": "Nakorm",
+        "correct": false
+      },
+      {
+        "text": "Miranda",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Fullmetal Alchemist, what is the 'First Law of Equivalent Exchange'?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Humankind cannot gain anything without first giving something in return", "correct": true },
-      { "text": "Soul for a soul", "correct": false },
-      { "text": "Energy cannot be created or destroyed", "correct": false },
-      { "text": "Nothing is true, everything is permitted", "correct": false }
+      {
+        "text": "Humankind cannot gain anything without first giving something in return",
+        "correct": true
+      },
+      {
+        "text": "Soul for a soul",
+        "correct": false
+      },
+      {
+        "text": "Energy cannot be created or destroyed",
+        "correct": false
+      },
+      {
+        "text": "Nothing is true, everything is permitted",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Chobits, what is the name of the 'Persocom' found in the trash by Hideki?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Freya", "correct": false },
-      { "text": "Sumomo", "correct": false },
-      { "text": "Chii", "correct": true },
-      { "text": "Kotoko", "correct": false }
+      {
+        "text": "Freya",
+        "correct": false
+      },
+      {
+        "text": "Sumomo",
+        "correct": false
+      },
+      {
+        "text": "Chii",
+        "correct": true
+      },
+      {
+        "text": "Kotoko",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Blood+, what is the name of Saya's twin sister and primary antagonist?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Julia", "correct": false },
-      { "text": "Diva", "correct": true },
-      { "text": "Lulu", "correct": false },
-      { "text": "Mao", "correct": false }
+      {
+        "text": "Julia",
+        "correct": false
+      },
+      {
+        "text": "Diva",
+        "correct": true
+      },
+      {
+        "text": "Lulu",
+        "correct": false
+      },
+      {
+        "text": "Mao",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Code Geass, what is Lelouch's secret identity as the leader of the Black Knights?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "L.L.", "correct": false },
-      { "text": "Zero", "correct": true },
-      { "text": "Knight of Seven", "correct": false },
-      { "text": "The Emperor", "correct": false }
+      {
+        "text": "L.L.",
+        "correct": false
+      },
+      {
+        "text": "Zero",
+        "correct": true
+      },
+      {
+        "text": "Knight of Seven",
+        "correct": false
+      },
+      {
+        "text": "The Emperor",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Death Note, what is the name of the Shinigami who loves apples and follows Light?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Rem", "correct": false },
-      { "text": "Gelus", "correct": false },
-      { "text": "Ryuk", "correct": true },
-      { "text": "Sidoh", "correct": false }
+      {
+        "text": "Rem",
+        "correct": false
+      },
+      {
+        "text": "Gelus",
+        "correct": false
+      },
+      {
+        "text": "Ryuk",
+        "correct": true
+      },
+      {
+        "text": "Sidoh",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Ouran High School Host Club, Haruhi breaks an expensive vase. How much was it worth?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "8 million yen", "correct": true },
-      { "text": "1 million yen", "correct": false },
-      { "text": "10 million yen", "correct": false },
-      { "text": "500,000 yen", "correct": false }
+      {
+        "text": "8 million yen",
+        "correct": true
+      },
+      {
+        "text": "1 million yen",
+        "correct": false
+      },
+      {
+        "text": "10 million yen",
+        "correct": false
+      },
+      {
+        "text": "500,000 yen",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Angel Beats!, what is the name of the group formed to fight against God?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "SSS (Shinda Sekai Sensen)", "correct": true },
-      { "text": "Girls Dead Monster", "correct": false },
-      { "text": "The Afterlife Guild", "correct": false },
-      { "text": "The Shadows", "correct": false }
+      {
+        "text": "SSS (Shinda Sekai Sensen)",
+        "correct": true
+      },
+      {
+        "text": "Girls Dead Monster",
+        "correct": false
+      },
+      {
+        "text": "The Afterlife Guild",
+        "correct": false
+      },
+      {
+        "text": "The Shadows",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Toradora!, what is Taiga Aisaka's nickname due to her short stature and fierce temper?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "The Little Tiger", "correct": false },
-      { "text": "The Palmtop Tiger", "correct": true },
-      { "text": "Tiger-chan", "correct": false },
-      { "text": "The Pocket Beast", "correct": false }
+      {
+        "text": "The Little Tiger",
+        "correct": false
+      },
+      {
+        "text": "The Palmtop Tiger",
+        "correct": true
+      },
+      {
+        "text": "Tiger-chan",
+        "correct": false
+      },
+      {
+        "text": "The Pocket Beast",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Bleach, what is the name of Ichigo Kurosaki's Zanpakuto?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Senbonzakura", "correct": false },
-      { "text": "Zangetsu", "correct": true },
-      { "text": "Hyorinmaru", "correct": false },
-      { "text": "Benihime", "correct": false }
+      {
+        "text": "Senbonzakura",
+        "correct": false
+      },
+      {
+        "text": "Zangetsu",
+        "correct": true
+      },
+      {
+        "text": "Hyorinmaru",
+        "correct": false
+      },
+      {
+        "text": "Benihime",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Naruto, who was the sensei of Team 7 (Naruto, Sasuke, and Sakura)?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Jiraiya", "correct": false },
-      { "text": "Iruka Umino", "correct": false },
-      { "text": "Kakashi Hatake", "correct": true },
-      { "text": "Might Guy", "correct": false }
+      {
+        "text": "Jiraiya",
+        "correct": false
+      },
+      {
+        "text": "Iruka Umino",
+        "correct": false
+      },
+      {
+        "text": "Kakashi Hatake",
+        "correct": true
+      },
+      {
+        "text": "Might Guy",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In One Piece, what is the name of the skeleton musician who ate the Revive-Revive Fruit?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Laboon", "correct": false },
-      { "text": "Brook", "correct": true },
-      { "text": "Franky", "correct": false },
-      { "text": "Jinbe", "correct": false }
+      {
+        "text": "Laboon",
+        "correct": false
+      },
+      {
+        "text": "Brook",
+        "correct": true
+      },
+      {
+        "text": "Franky",
+        "correct": false
+      },
+      {
+        "text": "Jinbe",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In D.Gray-man, what is the name of Allen Walker's anti-Akuma weapon?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Innocence", "correct": false },
-      { "text": "Cross Grave", "correct": false },
-      { "text": "Crown Clown", "correct": true },
-      { "text": "Mugen", "correct": false }
+      {
+        "text": "Innocence",
+        "correct": false
+      },
+      {
+        "text": "Cross Grave",
+        "correct": false
+      },
+      {
+        "text": "Crown Clown",
+        "correct": true
+      },
+      {
+        "text": "Mugen",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In A Certain Magical Index, what is the name of Touma Kamijou's unique right hand ability?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Imagine Breaker", "correct": true },
-      { "text": "Railgun", "correct": false },
-      { "text": "Vector Transformation", "correct": false },
-      { "text": "Meltdowner", "correct": false }
+      {
+        "text": "Imagine Breaker",
+        "correct": true
+      },
+      {
+        "text": "Railgun",
+        "correct": false
+      },
+      {
+        "text": "Vector Transformation",
+        "correct": false
+      },
+      {
+        "text": "Meltdowner",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Gurren Lagann, what is the name of the drill that Simon uses to pilot Lagann?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "The Giga Drill", "correct": false },
-      { "text": "The Core Drill", "correct": true },
-      { "text": "The Spiral Drill", "correct": false },
-      { "text": "The Heaven Piercer", "correct": false }
+      {
+        "text": "The Giga Drill",
+        "correct": false
+      },
+      {
+        "text": "The Core Drill",
+        "correct": true
+      },
+      {
+        "text": "The Spiral Drill",
+        "correct": false
+      },
+      {
+        "text": "The Heaven Piercer",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Tsubasa Reservoir Chronicle, the feathers they are collecting represent Sakura's...",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Magic powers", "correct": false },
-      { "text": "Memories", "correct": true },
-      { "text": "Life force", "correct": false },
-      { "text": "Emotions", "correct": false }
+      {
+        "text": "Magic powers",
+        "correct": false
+      },
+      {
+        "text": "Memories",
+        "correct": true
+      },
+      {
+        "text": "Life force",
+        "correct": false
+      },
+      {
+        "text": "Emotions",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In xxxHolic, what is the 'price' Watanuki pays to Yuko to stop seeing spirits?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "His eyesight", "correct": false },
-      { "text": "His name", "correct": false },
-      { "text": "Working as her housekeeper/cook", "correct": true },
-      { "text": "His memories of Himawari", "correct": false }
+      {
+        "text": "His eyesight",
+        "correct": false
+      },
+      {
+        "text": "His name",
+        "correct": false
+      },
+      {
+        "text": "Working as her housekeeper/cook",
+        "correct": true
+      },
+      {
+        "text": "His memories of Himawari",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Naruto, what is the name of the Nine-Tailed Fox sealed inside Naruto?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Shukaku", "correct": false },
-      { "text": "Kurama", "correct": true },
-      { "text": "Gyuki", "correct": false },
-      { "text": "Matatabi", "correct": false }
+      {
+        "text": "Shukaku",
+        "correct": false
+      },
+      {
+        "text": "Kurama",
+        "correct": true
+      },
+      {
+        "text": "Gyuki",
+        "correct": false
+      },
+      {
+        "text": "Matatabi",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Death Note, what is L's real name?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Lawliet", "correct": true },
-      { "text": "Lind L. Tailor", "correct": false },
-      { "text": "Light Yagami", "correct": false },
-      { "text": "Near", "correct": false }
+      {
+        "text": "Lawliet",
+        "correct": true
+      },
+      {
+        "text": "Lind L. Tailor",
+        "correct": false
+      },
+      {
+        "text": "Light Yagami",
+        "correct": false
+      },
+      {
+        "text": "Near",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Fullmetal Alchemist, what is the forbidden act that Edward and Alphonse attempted?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Gold Transmutation", "correct": false },
-      { "text": "Human Transmutation", "correct": true },
-      { "text": "Soul Binding", "correct": false },
-      { "text": "Chimera Creation", "correct": false }
+      {
+        "text": "Gold Transmutation",
+        "correct": false
+      },
+      {
+        "text": "Human Transmutation",
+        "correct": true
+      },
+      {
+        "text": "Soul Binding",
+        "correct": false
+      },
+      {
+        "text": "Chimera Creation",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Bleach, what is the final release form of a Zanpakuto called?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Shikai", "correct": false },
-      { "text": "Bankai", "correct": true },
-      { "text": "Resurrección", "correct": false },
-      { "text": "Vollständig", "correct": false }
+      {
+        "text": "Shikai",
+        "correct": false
+      },
+      {
+        "text": "Bankai",
+        "correct": true
+      },
+      {
+        "text": "Resurrección",
+        "correct": false
+      },
+      {
+        "text": "Vollständig",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Gurren Lagann, what is Kamina's catchphrase about Simon?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Believe in me!", "correct": false },
-      { "text": "Believe in the you that believes in yourself!", "correct": true },
-      { "text": "Just do it!", "correct": false },
-      { "text": "Row row fight the power!", "correct": false }
+      {
+        "text": "Believe in me!",
+        "correct": false
+      },
+      {
+        "text": "Believe in the you that believes in yourself!",
+        "correct": true
+      },
+      {
+        "text": "Just do it!",
+        "correct": false
+      },
+      {
+        "text": "Row row fight the power!",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Ouran High School Host Club, which twin is known as the 'Little Devil' type?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Kaoru", "correct": false },
-      { "text": "Hikaru", "correct": false },
-      { "text": "Both Hikaru and Kaoru", "correct": true },
-      { "text": "Tamaki", "correct": false }
+      {
+        "text": "Kaoru",
+        "correct": false
+      },
+      {
+        "text": "Hikaru",
+        "correct": false
+      },
+      {
+        "text": "Both Hikaru and Kaoru",
+        "correct": true
+      },
+      {
+        "text": "Tamaki",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Toradora!, what is Ryuuji's obsession because of his scary eyes?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Cooking", "correct": false },
-      { "text": "Cleaning", "correct": true },
-      { "text": "Sewing", "correct": false },
-      { "text": "Gardening", "correct": false }
+      {
+        "text": "Cooking",
+        "correct": false
+      },
+      {
+        "text": "Cleaning",
+        "correct": true
+      },
+      {
+        "text": "Sewing",
+        "correct": false
+      },
+      {
+        "text": "Gardening",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In A Certain Magical Index, how many books of forbidden magic are stored in Index's mind?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "1,000", "correct": false },
-      { "text": "10,300", "correct": false },
-      { "text": "103,000", "correct": true },
-      { "text": "1,000,000", "correct": false }
+      {
+        "text": "1,000",
+        "correct": false
+      },
+      {
+        "text": "10,300",
+        "correct": false
+      },
+      {
+        "text": "103,000",
+        "correct": true
+      },
+      {
+        "text": "1,000,000",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In D.Gray-man, who is the creator of the Akuma and the main antagonist?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Tyki Mikk", "correct": false },
-      { "text": "The Earl of Millennium", "correct": true },
-      { "text": "Road Kamelot", "correct": false },
-      { "text": "Mana Walker", "correct": false }
+      {
+        "text": "Tyki Mikk",
+        "correct": false
+      },
+      {
+        "text": "The Earl of Millennium",
+        "correct": true
+      },
+      {
+        "text": "Road Kamelot",
+        "correct": false
+      },
+      {
+        "text": "Mana Walker",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Code Geass, what is the power of Lelouch's Geass?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "The Power of Absolute Obedience", "correct": true },
-      { "text": "The Power of Telepathy", "correct": false },
-      { "text": "The Power of Time Manipulation", "correct": false },
-      { "text": "The Power of Memory Erasure", "correct": false }
+      {
+        "text": "The Power of Absolute Obedience",
+        "correct": true
+      },
+      {
+        "text": "The Power of Telepathy",
+        "correct": false
+      },
+      {
+        "text": "The Power of Time Manipulation",
+        "correct": false
+      },
+      {
+        "text": "The Power of Memory Erasure",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Blood+, what weapon does Saya use to kill Chiropterans?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "A specialized gun", "correct": false },
-      { "text": "A katana infused with her blood", "correct": true },
-      { "text": "Her bare hands", "correct": false },
-      { "text": "A silver crossbow", "correct": false }
+      {
+        "text": "A specialized gun",
+        "correct": false
+      },
+      {
+        "text": "A katana infused with her blood",
+        "correct": true
+      },
+      {
+        "text": "Her bare hands",
+        "correct": false
+      },
+      {
+        "text": "A silver crossbow",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In One Piece, what was the first bounty placed on Monkey D. Luffy?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "10,000,000 Berries", "correct": false },
-      { "text": "30,000,000 Berries", "correct": true },
-      { "text": "100,000,000 Berries", "correct": false },
-      { "text": "1,000,000 Berries", "correct": false }
+      {
+        "text": "10,000,000 Berries",
+        "correct": false
+      },
+      {
+        "text": "30,000,000 Berries",
+        "correct": true
+      },
+      {
+        "text": "100,000,000 Berries",
+        "correct": false
+      },
+      {
+        "text": "1,000,000 Berries",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Chobits, Hideki's friend Shinbo has a mobile Persocom. What is her name?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Yuzuki", "correct": false },
-      { "text": "Sumomo", "correct": true },
-      { "text": "Hibiya", "correct": false },
-      { "text": "Minoru", "correct": false }
+      {
+        "text": "Yuzuki",
+        "correct": false
+      },
+      {
+        "text": "Sumomo",
+        "correct": true
+      },
+      {
+        "text": "Hibiya",
+        "correct": false
+      },
+      {
+        "text": "Minoru",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Tsubasa Reservoir Chronicle, who is the shopkeeper of the World between Worlds?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Clow Reed", "correct": false },
-      { "text": "Yuko Ichihara", "correct": true },
-      { "text": "Mokona", "correct": false },
-      { "text": "Fei-Wang Reed", "correct": false }
+      {
+        "text": "Clow Reed",
+        "correct": false
+      },
+      {
+        "text": "Yuko Ichihara",
+        "correct": true
+      },
+      {
+        "text": "Mokona",
+        "correct": false
+      },
+      {
+        "text": "Fei-Wang Reed",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Angel Beats!, what instrument does Masami Iwasawa play?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Drums", "correct": false },
-      { "text": "Bass", "correct": false },
-      { "text": "Guitar", "correct": true },
-      { "text": "Piano", "correct": false }
+      {
+        "text": "Drums",
+        "correct": false
+      },
+      {
+        "text": "Bass",
+        "correct": false
+      },
+      {
+        "text": "Guitar",
+        "correct": true
+      },
+      {
+        "text": "Piano",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In xxxHolic, what animal is Mokona Modoki based on?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "A cat", "correct": false },
-      { "text": "A rabbit/manju bun", "correct": true },
-      { "text": "A dog", "correct": false },
-      { "text": "A fox", "correct": false }
+      {
+        "text": "A cat",
+        "correct": false
+      },
+      {
+        "text": "A rabbit/manju bun",
+        "correct": true
+      },
+      {
+        "text": "A dog",
+        "correct": false
+      },
+      {
+        "text": "A fox",
+        "correct": false
+      }
     ]
   },
   {
@@ -838,10 +1834,22 @@
     "audioSrc": "sounds/PikachuCry.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Pikachu", "correct": true },
-      { "text": "Raichu", "correct": false },
-      { "text": "Mimikyu", "correct": false },
-      { "text": "Pachirisu", "correct": false }
+      {
+        "text": "Pikachu",
+        "correct": true
+      },
+      {
+        "text": "Raichu",
+        "correct": false
+      },
+      {
+        "text": "Mimikyu",
+        "correct": false
+      },
+      {
+        "text": "Pachirisu",
+        "correct": false
+      }
     ]
   },
   {
@@ -849,10 +1857,22 @@
     "audioSrc": "sounds/BelieveIt.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Luffy", "correct": false },
-      { "text": "Naruto Uzumaki", "correct": true },
-      { "text": "Natsu Dragneel", "correct": false },
-      { "text": "Ichigo Kurosaki", "correct": false }
+      {
+        "text": "Luffy",
+        "correct": false
+      },
+      {
+        "text": "Naruto Uzumaki",
+        "correct": true
+      },
+      {
+        "text": "Natsu Dragneel",
+        "correct": false
+      },
+      {
+        "text": "Ichigo Kurosaki",
+        "correct": false
+      }
     ]
   },
   {
@@ -860,10 +1880,22 @@
     "audioSrc": "sounds/StarTrekRedAlert.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Star Wars", "correct": false },
-      { "text": "Stargate SG-1", "correct": false },
-      { "text": "Star Trek", "correct": true },
-      { "text": "Battlestar Galactica", "correct": false }
+      {
+        "text": "Star Wars",
+        "correct": false
+      },
+      {
+        "text": "Stargate SG-1",
+        "correct": false
+      },
+      {
+        "text": "Star Trek",
+        "correct": true
+      },
+      {
+        "text": "Battlestar Galactica",
+        "correct": false
+      }
     ]
   },
   {
@@ -871,10 +1903,22 @@
     "audioSrc": "sounds/GotItMemorized.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Xigbar", "correct": false },
-      { "text": "Saïx", "correct": false },
-      { "text": "Axel", "correct": true },
-      { "text": "Demyx", "correct": false }
+      {
+        "text": "Xigbar",
+        "correct": false
+      },
+      {
+        "text": "Saïx",
+        "correct": false
+      },
+      {
+        "text": "Axel",
+        "correct": true
+      },
+      {
+        "text": "Demyx",
+        "correct": false
+      }
     ]
   },
   {
@@ -882,10 +1926,22 @@
     "audioSrc": "sounds/FF7Fanfare.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "FF6 Victory", "correct": false },
-      { "text": "FF7 Victory", "correct": true },
-      { "text": "FF9 Victory", "correct": false },
-      { "text": "FF10 Victory", "correct": false }
+      {
+        "text": "FF6 Victory",
+        "correct": false
+      },
+      {
+        "text": "FF7 Victory",
+        "correct": true
+      },
+      {
+        "text": "FF9 Victory",
+        "correct": false
+      },
+      {
+        "text": "FF10 Victory",
+        "correct": false
+      }
     ]
   },
   {
@@ -893,10 +1949,22 @@
     "audioSrc": "sounds/R2D2.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "BB-8", "correct": false },
-      { "text": "C-3PO", "correct": false },
-      { "text": "R2-D2", "correct": true },
-      { "text": "Chopper", "correct": false }
+      {
+        "text": "BB-8",
+        "correct": false
+      },
+      {
+        "text": "C-3PO",
+        "correct": false
+      },
+      {
+        "text": "R2-D2",
+        "correct": true
+      },
+      {
+        "text": "Chopper",
+        "correct": false
+      }
     ]
   },
   {
@@ -904,10 +1972,22 @@
     "audioSrc": "sounds/StargateKawoosh.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "The Stargate", "correct": true },
-      { "text": "A Warp Drive", "correct": false },
-      { "text": "A Transporter", "correct": false },
-      { "text": "A Flux Capacitor", "correct": false }
+      {
+        "text": "The Stargate",
+        "correct": true
+      },
+      {
+        "text": "A Warp Drive",
+        "correct": false
+      },
+      {
+        "text": "A Transporter",
+        "correct": false
+      },
+      {
+        "text": "A Flux Capacitor",
+        "correct": false
+      }
     ]
   },
   {
@@ -915,10 +1995,22 @@
     "audioSrc": "sounds/CharizardCry.mp3",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Dragonite", "correct": false },
-      { "text": "Charizard", "correct": true },
-      { "text": "Blastoise", "correct": false },
-      { "text": "Gyarados", "correct": false }
+      {
+        "text": "Dragonite",
+        "correct": false
+      },
+      {
+        "text": "Charizard",
+        "correct": true
+      },
+      {
+        "text": "Blastoise",
+        "correct": false
+      },
+      {
+        "text": "Gyarados",
+        "correct": false
+      }
     ]
   },
   {
@@ -926,10 +2018,22 @@
     "audioSrc": "sounds/Kamehameha.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Rasengan", "correct": false },
-      { "text": "Kamehameha", "correct": true },
-      { "text": "Getsuga Tensho", "correct": false },
-      { "text": "Giga Drill Break", "correct": false }
+      {
+        "text": "Rasengan",
+        "correct": false
+      },
+      {
+        "text": "Kamehameha",
+        "correct": true
+      },
+      {
+        "text": "Getsuga Tensho",
+        "correct": false
+      },
+      {
+        "text": "Giga Drill Break",
+        "correct": false
+      }
     ]
   },
   {
@@ -937,10 +2041,22 @@
     "audioSrc": "sounds/MajelBarrett.mp3",
     "difficulty": "Medium",
     "answers": [
-      { "text": "The Federation Computer", "correct": true },
-      { "text": "HAL 9000", "correct": false },
-      { "text": "Jarvis", "correct": false },
-      { "text": "The Borg Collective", "correct": false }
+      {
+        "text": "The Federation Computer",
+        "correct": true
+      },
+      {
+        "text": "HAL 9000",
+        "correct": false
+      },
+      {
+        "text": "Jarvis",
+        "correct": false
+      },
+      {
+        "text": "The Borg Collective",
+        "correct": false
+      }
     ]
   },
   {
@@ -948,10 +2064,22 @@
     "audioSrc": "sounds/OneWingedAngel.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Midgar Slums", "correct": false },
-      { "text": "Golden Saucer", "correct": false },
-      { "text": "The Final Battle (Sephiroth)", "correct": true },
-      { "text": "Cosmo Canyon", "correct": false }
+      {
+        "text": "Midgar Slums",
+        "correct": false
+      },
+      {
+        "text": "Golden Saucer",
+        "correct": false
+      },
+      {
+        "text": "The Final Battle (Sephiroth)",
+        "correct": true
+      },
+      {
+        "text": "Cosmo Canyon",
+        "correct": false
+      }
     ]
   },
   {
@@ -959,10 +2087,22 @@
     "audioSrc": "sounds/Indeed.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Jack O'Neill", "correct": false },
-      { "text": "Daniel Jackson", "correct": false },
-      { "text": "Teal'c", "correct": true },
-      { "text": "Bra'tac", "correct": false }
+      {
+        "text": "Jack O'Neill",
+        "correct": false
+      },
+      {
+        "text": "Daniel Jackson",
+        "correct": false
+      },
+      {
+        "text": "Teal'c",
+        "correct": true
+      },
+      {
+        "text": "Bra'tac",
+        "correct": false
+      }
     ]
   },
   {
@@ -970,10 +2110,22 @@
     "audioSrc": "sounds/BlasterFire.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Bowcaster", "correct": false },
-      { "text": "Blaster Pistol", "correct": true },
-      { "text": "Lightsaber", "correct": false },
-      { "text": "Thermal Detonator", "correct": false }
+      {
+        "text": "Bowcaster",
+        "correct": false
+      },
+      {
+        "text": "Blaster Pistol",
+        "correct": true
+      },
+      {
+        "text": "Lightsaber",
+        "correct": false
+      },
+      {
+        "text": "Thermal Detonator",
+        "correct": false
+      }
     ]
   },
   {
@@ -981,10 +2133,22 @@
     "audioSrc": "sounds/LightLaugh.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Kefka Palazzo", "correct": false },
-      { "text": "Light Yagami", "correct": true },
-      { "text": "Orochimaru", "correct": false },
-      { "text": "Aizen", "correct": false }
+      {
+        "text": "Kefka Palazzo",
+        "correct": false
+      },
+      {
+        "text": "Light Yagami",
+        "correct": true
+      },
+      {
+        "text": "Orochimaru",
+        "correct": false
+      },
+      {
+        "text": "Aizen",
+        "correct": false
+      }
     ]
   },
   {
@@ -992,10 +2156,22 @@
     "audioSrc": "sounds/Hyuck.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Goofy", "correct": true },
-      { "text": "Donald Duck", "correct": false },
-      { "text": "Mickey Mouse", "correct": false },
-      { "text": "Pete", "correct": false }
+      {
+        "text": "Goofy",
+        "correct": true
+      },
+      {
+        "text": "Donald Duck",
+        "correct": false
+      },
+      {
+        "text": "Mickey Mouse",
+        "correct": false
+      },
+      {
+        "text": "Pete",
+        "correct": false
+      }
     ]
   },
   {
@@ -1003,10 +2179,22 @@
     "audioSrc": "sounds/Tank.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Cowboy Bebop", "correct": true },
-      { "text": "Code Geass", "correct": false },
-      { "text": "Bleach", "correct": false },
-      { "text": "Fullmetal Alchemist", "correct": false }
+      {
+        "text": "Cowboy Bebop",
+        "correct": true
+      },
+      {
+        "text": "Code Geass",
+        "correct": false
+      },
+      {
+        "text": "Bleach",
+        "correct": false
+      },
+      {
+        "text": "Fullmetal Alchemist",
+        "correct": false
+      }
     ]
   },
   {
@@ -1014,10 +2202,22 @@
     "audioSrc": "sounds/HealingMachine.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Using a Potion", "correct": false },
-      { "text": "Pokémon Center Healing", "correct": true },
-      { "text": "Level Up", "correct": false },
-      { "text": "Evolution", "correct": false }
+      {
+        "text": "Using a Potion",
+        "correct": false
+      },
+      {
+        "text": "Pokémon Center Healing",
+        "correct": true
+      },
+      {
+        "text": "Level Up",
+        "correct": false
+      },
+      {
+        "text": "Evolution",
+        "correct": false
+      }
     ]
   },
   {
@@ -1025,10 +2225,22 @@
     "audioSrc": "sounds/DHD.mp3",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Dial-Home Device (DHD)", "correct": true },
-      { "text": "Transporter Room", "correct": false },
-      { "text": "Bridge of the Enterprise", "correct": false },
-      { "text": "The Force", "correct": false }
+      {
+        "text": "Dial-Home Device (DHD)",
+        "correct": true
+      },
+      {
+        "text": "Transporter Room",
+        "correct": false
+      },
+      {
+        "text": "Bridge of the Enterprise",
+        "correct": false
+      },
+      {
+        "text": "The Force",
+        "correct": false
+      }
     ]
   },
   {
@@ -1036,10 +2248,22 @@
     "audioSrc": "sounds/ToZanarkand.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Yuna", "correct": false },
-      { "text": "Tidus", "correct": true },
-      { "text": "Auron", "correct": false },
-      { "text": "Rikku", "correct": false }
+      {
+        "text": "Yuna",
+        "correct": false
+      },
+      {
+        "text": "Tidus",
+        "correct": true
+      },
+      {
+        "text": "Auron",
+        "correct": false
+      },
+      {
+        "text": "Rikku",
+        "correct": false
+      }
     ]
   },
   {
@@ -1047,10 +2271,22 @@
     "audioSrc": "sounds/TieFighter.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "X-Wing", "correct": false },
-      { "text": "Millennium Falcon", "correct": false },
-      { "text": "TIE Fighter", "correct": true },
-      { "text": "Speeder Bike", "correct": false }
+      {
+        "text": "X-Wing",
+        "correct": false
+      },
+      {
+        "text": "Millennium Falcon",
+        "correct": false
+      },
+      {
+        "text": "TIE Fighter",
+        "correct": true
+      },
+      {
+        "text": "Speeder Bike",
+        "correct": false
+      }
     ]
   },
   {
@@ -1058,10 +2294,22 @@
     "imageSrc": "images/Zidane.png",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Cloud Strife", "correct": false },
-      { "text": "Zidane Tribal", "correct": true },
-      { "text": "Tidus", "correct": false },
-      { "text": "Squall Leonhart", "correct": false }
+      {
+        "text": "Cloud Strife",
+        "correct": false
+      },
+      {
+        "text": "Zidane Tribal",
+        "correct": true
+      },
+      {
+        "text": "Tidus",
+        "correct": false
+      },
+      {
+        "text": "Squall Leonhart",
+        "correct": false
+      }
     ]
   },
   {
@@ -1069,10 +2317,22 @@
     "imageSrc": "images/Oathkeeper.png",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Oblivion", "correct": false },
-      { "text": "Kingdom Key", "correct": false },
-      { "text": "Oathkeeper", "correct": true },
-      { "text": "Ultima Weapon", "correct": false }
+      {
+        "text": "Oblivion",
+        "correct": false
+      },
+      {
+        "text": "Kingdom Key",
+        "correct": false
+      },
+      {
+        "text": "Oathkeeper",
+        "correct": true
+      },
+      {
+        "text": "Ultima Weapon",
+        "correct": false
+      }
     ]
   },
   {
@@ -1080,10 +2340,22 @@
     "imageSrc": "images/Prometheus.png",
     "difficulty": "Medium",
     "answers": [
-      { "text": "The Daedalus", "correct": false },
-      { "text": "The Prometheus", "correct": true },
-      { "text": "The Odyssey", "correct": false },
-      { "text": "The Korolev", "correct": false }
+      {
+        "text": "The Daedalus",
+        "correct": false
+      },
+      {
+        "text": "The Prometheus",
+        "correct": true
+      },
+      {
+        "text": "The Odyssey",
+        "correct": false
+      },
+      {
+        "text": "The Korolev",
+        "correct": false
+      }
     ]
   },
   {
@@ -1091,10 +2363,22 @@
     "imageSrc": "images/EnterpriseD.jpg",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Constitution Class", "correct": false },
-      { "text": "Galaxy Class", "correct": true },
-      { "text": "Sovereign Class", "correct": false },
-      { "text": "Intrepid Class", "correct": false }
+      {
+        "text": "Constitution Class",
+        "correct": false
+      },
+      {
+        "text": "Galaxy Class",
+        "correct": true
+      },
+      {
+        "text": "Sovereign Class",
+        "correct": false
+      },
+      {
+        "text": "Intrepid Class",
+        "correct": false
+      }
     ]
   },
   {
@@ -1102,10 +2386,22 @@
     "imageSrc": "images/MewtwoSilhouette.png",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Frieza", "correct": false },
-      { "text": "Lucario", "correct": false },
-      { "text": "Mewtwo", "correct": true },
-      { "text": "Alakazam", "correct": false }
+      {
+        "text": "Frieza",
+        "correct": false
+      },
+      {
+        "text": "Lucario",
+        "correct": false
+      },
+      {
+        "text": "Mewtwo",
+        "correct": true
+      },
+      {
+        "text": "Alakazam",
+        "correct": false
+      }
     ]
   },
   {
@@ -1113,10 +2409,22 @@
     "imageSrc": "images/EdwardArm.jpg",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Alphonse Elric", "correct": false },
-      { "text": "Edward Elric", "correct": true },
-      { "text": "Van Hohenheim", "correct": false },
-      { "text": "Roy Mustang", "correct": false }
+      {
+        "text": "Alphonse Elric",
+        "correct": false
+      },
+      {
+        "text": "Edward Elric",
+        "correct": true
+      },
+      {
+        "text": "Van Hohenheim",
+        "correct": false
+      },
+      {
+        "text": "Roy Mustang",
+        "correct": false
+      }
     ]
   },
   {
@@ -1124,10 +2432,22 @@
     "imageSrc": "images/Slave1.webp",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Razor Crest", "correct": false },
-      { "text": "Slave I", "correct": true },
-      { "text": "Hounds Tooth", "correct": false },
-      { "text": "Punishing One", "correct": false }
+      {
+        "text": "Razor Crest",
+        "correct": false
+      },
+      {
+        "text": "Slave I",
+        "correct": true
+      },
+      {
+        "text": "Hounds Tooth",
+        "correct": false
+      },
+      {
+        "text": "Punishing One",
+        "correct": false
+      }
     ]
   },
   {
@@ -1135,10 +2455,22 @@
     "imageSrc": "images/DresdenPentacle.png",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Harry Dresden", "correct": true },
-      { "text": "Jeff Johanson", "correct": false },
-      { "text": "Dave Davidson", "correct": false },
-      { "text": "Abigail Williams", "correct": false }
+      {
+        "text": "Harry Dresden",
+        "correct": true
+      },
+      {
+        "text": "Jeff Johanson",
+        "correct": false
+      },
+      {
+        "text": "Dave Davidson",
+        "correct": false
+      },
+      {
+        "text": "Abigail Williams",
+        "correct": false
+      }
     ]
   },
   {
@@ -1146,10 +2478,22 @@
     "imageSrc": "images/Senbonzakura.png",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Kenpachi Zaraki", "correct": false },
-      { "text": "Byakuya Kuchiki", "correct": true },
-      { "text": "Toshiro Hitsugaya", "correct": false },
-      { "text": "Gin Ichimaru", "correct": false }
+      {
+        "text": "Kenpachi Zaraki",
+        "correct": false
+      },
+      {
+        "text": "Byakuya Kuchiki",
+        "correct": true
+      },
+      {
+        "text": "Toshiro Hitsugaya",
+        "correct": false
+      },
+      {
+        "text": "Gin Ichimaru",
+        "correct": false
+      }
     ]
   },
   {
@@ -1157,10 +2501,22 @@
     "imageSrc": "images/Sharingan.svg",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Hyuga", "correct": false },
-      { "text": "Uzumaki", "correct": false },
-      { "text": "Uchiha", "correct": true },
-      { "text": "Senju", "correct": false }
+      {
+        "text": "Hyuga",
+        "correct": false
+      },
+      {
+        "text": "Uzumaki",
+        "correct": false
+      },
+      {
+        "text": "Uchiha",
+        "correct": true
+      },
+      {
+        "text": "Senju",
+        "correct": false
+      }
     ]
   },
   {
@@ -1168,10 +2524,22 @@
     "imageSrc": "images/EndOfTheWorld.png",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Hollow Bastion", "correct": false },
-      { "text": "End of the World", "correct": true },
-      { "text": "The World That Never Was", "correct": false },
-      { "text": "Keyblade Graveyard", "correct": false }
+      {
+        "text": "Hollow Bastion",
+        "correct": false
+      },
+      {
+        "text": "End of the World",
+        "correct": true
+      },
+      {
+        "text": "The World That Never Was",
+        "correct": false
+      },
+      {
+        "text": "Keyblade Graveyard",
+        "correct": false
+      }
     ]
   },
   {
@@ -1179,10 +2547,22 @@
     "imageSrc": "images/RyukSilhouette.png",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Rem", "correct": false },
-      { "text": "L", "correct": false },
-      { "text": "Ryuk", "correct": true },
-      { "text": "Sidoh", "correct": false }
+      {
+        "text": "Rem",
+        "correct": false
+      },
+      {
+        "text": "L",
+        "correct": false
+      },
+      {
+        "text": "Ryuk",
+        "correct": true
+      },
+      {
+        "text": "Sidoh",
+        "correct": false
+      }
     ]
   },
   {
@@ -1190,21 +2570,45 @@
     "imageSrc": "images/Lancelot.png",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Guren Mk-II", "correct": false },
-      { "text": "Lancelot", "correct": true },
-      { "text": "Shinkirō", "correct": false },
-      { "text": "Gawain", "correct": false }
+      {
+        "text": "Guren Mk-II",
+        "correct": false
+      },
+      {
+        "text": "Lancelot",
+        "correct": true
+      },
+      {
+        "text": "Shinkirō",
+        "correct": false
+      },
+      {
+        "text": "Gawain",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Identify this One Piece Jolly Roger!",
-    "imageSrc": "images/LawFlag.png",
+    "imageSrc": "images/LawFlag.webp",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Straw Hat Pirates", "correct": false },
-      { "text": "Heart Pirates", "correct": true },
-      { "text": "Whitebeard Pirates", "correct": false },
-      { "text": "Red Hair Pirates", "correct": false }
+      {
+        "text": "Straw Hat Pirates",
+        "correct": false
+      },
+      {
+        "text": "Heart Pirates",
+        "correct": true
+      },
+      {
+        "text": "Whitebeard Pirates",
+        "correct": false
+      },
+      {
+        "text": "Red Hair Pirates",
+        "correct": false
+      }
     ]
   },
   {
@@ -1212,10 +2616,22 @@
     "imageSrc": "images/EarthGlyph.png",
     "difficulty": "Medium",
     "answers": [
-      { "text": "The Pyramid with a Sun", "correct": true },
-      { "text": "The Circle with a Line", "correct": false },
-      { "text": "The Three Dots", "correct": false },
-      { "text": "The Orion Constellation", "correct": false }
+      {
+        "text": "The Pyramid with a Sun",
+        "correct": true
+      },
+      {
+        "text": "The Circle with a Line",
+        "correct": false
+      },
+      {
+        "text": "The Three Dots",
+        "correct": false
+      },
+      {
+        "text": "The Orion Constellation",
+        "correct": false
+      }
     ]
   },
   {
@@ -1223,10 +2639,22 @@
     "imageSrc": "images/Anima.jpg",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Ifrit", "correct": false },
-      { "text": "Bahamut", "correct": false },
-      { "text": "Anima", "correct": true },
-      { "text": "Valefor", "correct": false }
+      {
+        "text": "Ifrit",
+        "correct": false
+      },
+      {
+        "text": "Bahamut",
+        "correct": false
+      },
+      {
+        "text": "Anima",
+        "correct": true
+      },
+      {
+        "text": "Valefor",
+        "correct": false
+      }
     ]
   },
   {
@@ -1234,10 +2662,22 @@
     "imageSrc": "images/GurrenLagann.png",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Lagann", "correct": false },
-      { "text": "Gurren", "correct": false },
-      { "text": "Gurren Lagann", "correct": true },
-      { "text": "Arc Gurren", "correct": false }
+      {
+        "text": "Lagann",
+        "correct": false
+      },
+      {
+        "text": "Gurren",
+        "correct": false
+      },
+      {
+        "text": "Gurren Lagann",
+        "correct": true
+      },
+      {
+        "text": "Arc Gurren",
+        "correct": false
+      }
     ]
   },
   {
@@ -1245,120 +2685,264 @@
     "imageSrc": "images/Tatooine.webp",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Hoth", "correct": false },
-      { "text": "Tatooine", "correct": true },
-      { "text": "Jakku", "correct": false },
-      { "text": "Geonosis", "correct": false }
+      {
+        "text": "Hoth",
+        "correct": false
+      },
+      {
+        "text": "Tatooine",
+        "correct": true
+      },
+      {
+        "text": "Jakku",
+        "correct": false
+      },
+      {
+        "text": "Geonosis",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In FF9, what is the exact name of the fictional play performed by Tantalus at the start of the game?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "I Want to be Your Canary", "correct": true },
-      { "text": "The Girl from Alexandria", "correct": false },
-      { "text": "The Legend of Enuo", "correct": false },
-      { "text": "Love in the Time of Mist", "correct": false }
+      {
+        "text": "I Want to be Your Canary",
+        "correct": true
+      },
+      {
+        "text": "The Girl from Alexandria",
+        "correct": false
+      },
+      {
+        "text": "The Legend of Enuo",
+        "correct": false
+      },
+      {
+        "text": "Love in the Time of Mist",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Star Trek: TNG, what is the registry number of the USS Enterprise-D?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "NCC-1701-A", "correct": false },
-      { "text": "NCC-1017", "correct": false },
-      { "text": "NCC-1701-D", "correct": true },
-      { "text": "NX-01", "correct": false }
+      {
+        "text": "NCC-1701-A",
+        "correct": false
+      },
+      {
+        "text": "NCC-1017",
+        "correct": false
+      },
+      {
+        "text": "NCC-1701-D",
+        "correct": true
+      },
+      {
+        "text": "NX-01",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Raymond E. Feist's lore, what was the name of the Valheru who rode the dragon Guandur?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Ashen-Shugar", "correct": true },
-      { "text": "Draken-Korin", "correct": false },
-      { "text": "Alma-Lodaka", "correct": false },
-      { "text": "Tomas", "correct": false }
+      {
+        "text": "Ashen-Shugar",
+        "correct": true
+      },
+      {
+        "text": "Draken-Korin",
+        "correct": false
+      },
+      {
+        "text": "Alma-Lodaka",
+        "correct": false
+      },
+      {
+        "text": "Tomas",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In the Dresden Files, what is the true name of the Archive?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Mab", "correct": false },
-      { "text": "Ivy", "correct": true },
-      { "text": "Lasciel", "correct": false },
-      { "text": "Anastasia", "correct": false }
+      {
+        "text": "Mab",
+        "correct": false
+      },
+      {
+        "text": "Ivy",
+        "correct": true
+      },
+      {
+        "text": "Lasciel",
+        "correct": false
+      },
+      {
+        "text": "Anastasia",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Which of these Pokémon was the first to be legally 'shiny' in the anime via a dedicated episode?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Gyarados", "correct": false },
-      { "text": "Noctowl", "correct": false },
-      { "text": "Butterfree", "correct": true },
-      { "text": "Onix", "correct": false }
+      {
+        "text": "Gyarados",
+        "correct": false
+      },
+      {
+        "text": "Noctowl",
+        "correct": false
+      },
+      {
+        "text": "Butterfree",
+        "correct": true
+      },
+      {
+        "text": "Onix",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Star Wars, what is the name of the ancient Sith world where the Rule of Two was created?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Korriban", "correct": false },
-      { "text": "Exegol", "correct": false },
-      { "text": "Moraband (Korriban)", "correct": true },
-      { "text": "Ziost", "correct": false }
+      {
+        "text": "Korriban",
+        "correct": false
+      },
+      {
+        "text": "Exegol",
+        "correct": false
+      },
+      {
+        "text": "Moraband (Korriban)",
+        "correct": true
+      },
+      {
+        "text": "Ziost",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Stargate SG-1, how many years was Teal'c trapped in a virtual reality loop in the episode 'Avatar'?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Several months", "correct": false },
-      { "text": "Infinite loops (time not specified)", "correct": false },
-      { "text": "The equivalent of several years", "correct": true },
-      { "text": "50 years", "correct": false }
+      {
+        "text": "Several months",
+        "correct": false
+      },
+      {
+        "text": "Infinite loops (time not specified)",
+        "correct": false
+      },
+      {
+        "text": "The equivalent of several years",
+        "correct": true
+      },
+      {
+        "text": "50 years",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Kingdom Hearts, who was the original Master of the Keyblade that Master Xehanort studied under?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Master Eraqus", "correct": false },
-      { "text": "The Master of Masters", "correct": false },
-      { "text": "Ansem the Wise", "correct": false },
-      { "text": "Master Odin", "correct": true }
+      {
+        "text": "Master Eraqus",
+        "correct": false
+      },
+      {
+        "text": "The Master of Masters",
+        "correct": false
+      },
+      {
+        "text": "Ansem the Wise",
+        "correct": false
+      },
+      {
+        "text": "Master Odin",
+        "correct": true
+      }
     ]
   },
   {
     "question": "In Fullmetal Alchemist: Brotherhood, what is the true identity of the Homunculus 'Pride'?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "King Bradley", "correct": false },
-      { "text": "Selim Bradley", "correct": true },
-      { "text": "Father", "correct": false },
-      { "text": "Van Hohenheim", "correct": false }
+      {
+        "text": "King Bradley",
+        "correct": false
+      },
+      {
+        "text": "Selim Bradley",
+        "correct": true
+      },
+      {
+        "text": "Father",
+        "correct": false
+      },
+      {
+        "text": "Van Hohenheim",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In One Piece, what is the name of the sword Zoro 'inherited' from Kuina?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Sandai Kitetsu", "correct": false },
-      { "text": "Shusui", "correct": false },
-      { "text": "Wado Ichimonji", "correct": true },
-      { "text": "Enma", "correct": false }
+      {
+        "text": "Sandai Kitetsu",
+        "correct": false
+      },
+      {
+        "text": "Shusui",
+        "correct": false
+      },
+      {
+        "text": "Wado Ichimonji",
+        "correct": true
+      },
+      {
+        "text": "Enma",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Star Trek, what is the name of the traditional Klingon bladed weapon with three points of contact?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Bat'leth", "correct": true },
-      { "text": "Mek'leth", "correct": false },
-      { "text": "D'k tahg", "correct": false },
-      { "text": "Gin'tak", "correct": false }
+      {
+        "text": "Bat'leth",
+        "correct": true
+      },
+      {
+        "text": "Mek'leth",
+        "correct": false
+      },
+      {
+        "text": "D'k tahg",
+        "correct": false
+      },
+      {
+        "text": "Gin'tak",
+        "correct": false
+      }
     ]
   },
   {
@@ -1366,51 +2950,114 @@
     "audioSrc": "sounds/LiberiFatali.mp3",
     "difficulty": "Medium",
     "answers": [
-      { "text": "FF8 Opening", "correct": true },
-      { "text": "FF9 Crystal World", "correct": false },
-      { "text": "KH Hollow Bastion", "correct": false },
-      { "text": "FF7 Northern Cave", "correct": false }
+      {
+        "text": "FF8 Opening",
+        "correct": true
+      },
+      {
+        "text": "FF9 Crystal World",
+        "correct": false
+      },
+      {
+        "text": "KH Hollow Bastion",
+        "correct": false
+      },
+      {
+        "text": "FF7 Northern Cave",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In A Certain Magical Index, what is the name of the secret organization Touma belongs to in the later novels?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "GROUP", "correct": false },
-      { "text": "SCHOOL", "correct": false },
-      { "text": "Kamisato Faction", "correct": true },
-      { "text": "ITEM", "correct": false }
+      {
+        "text": "GROUP",
+        "correct": false
+      },
+      {
+        "text": "SCHOOL",
+        "correct": false
+      },
+      {
+        "text": "Kamisato Faction",
+        "correct": true
+      },
+      {
+        "text": "ITEM",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In the Dresden Files, which Fallen Angel is trapped inside the coin Harry touches in 'Death Masks'?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Ursiel", "correct": false },
-      { "text": "Lasciel", "correct": true },
-      { "text": "Anduriel", "correct": false },
-      { "text": "Namshiel", "correct": false }
+      {
+        "text": "Ursiel",
+        "correct": false
+      },
+      {
+        "text": "Lasciel",
+        "correct": true
+      },
+      {
+        "text": "Anduriel",
+        "correct": false
+      },
+      {
+        "text": "Namshiel",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Star Wars, what is the name of the planet where Obi-Wan Kenobi was born?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Stewjon", "correct": true },
-      { "text": "Coruscant", "correct": false },
-      { "text": "Alderaan", "correct": false },
-      { "text": "Mandalore", "correct": false }
+      {
+        "text": "Stewjon",
+        "correct": true
+      },
+      {
+        "text": "Coruscant",
+        "correct": false
+      },
+      {
+        "text": "Alderaan",
+        "correct": false
+      },
+      {
+        "text": "Mandalore",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Granblue Fantasy, what is the name of the massive, floating whale Primal Beast that guards the Zinkenstill region?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Tiamat", "correct": false },
-      { "text": "Colossus", "correct": false },
-      { "text": "Yggdrasil", "correct": false },
-      { "text": "Tiamat Omega", "correct": false },
-      { "text": "Proto Bahamut", "correct": false }
+      {
+        "text": "Tiamat",
+        "correct": true
+      },
+      {
+        "text": "Colossus",
+        "correct": false
+      },
+      {
+        "text": "Yggdrasil",
+        "correct": false
+      },
+      {
+        "text": "Tiamat Omega",
+        "correct": false
+      },
+      {
+        "text": "Proto Bahamut",
+        "correct": false
+      }
     ]
   },
   {
@@ -1418,40 +3065,88 @@
     "imageSrc": "images/GranblueNarmaya.png",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Katalina", "correct": false },
-      { "text": "Narmaya", "correct": true },
-      { "text": "Ferry", "correct": false },
-      { "text": "Cagliostro", "correct": false }
+      {
+        "text": "Katalina",
+        "correct": false
+      },
+      {
+        "text": "Narmaya",
+        "correct": true
+      },
+      {
+        "text": "Ferry",
+        "correct": false
+      },
+      {
+        "text": "Cagliostro",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Fate/Stay Night, what is the true identity of the Servant 'Archer' from the Fifth Holy Grail War?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Gilgamesh", "correct": false },
-      { "text": "Emiya Shirou (Future Self)", "correct": true },
-      { "text": "Cu Chulainn", "correct": false },
-      { "text": "Sasaki Kojirou", "correct": false }
+      {
+        "text": "Gilgamesh",
+        "correct": false
+      },
+      {
+        "text": "Emiya Shirou (Future Self)",
+        "correct": true
+      },
+      {
+        "text": "Cu Chulainn",
+        "correct": false
+      },
+      {
+        "text": "Sasaki Kojirou",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Fate/Stay Night (Heaven's Feel route), what is the true name of the shadow-like entity consuming the Servants?",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Angra Mainyu", "correct": true },
-      { "text": "Koto Mine", "correct": false },
-      { "text": "Zouken Matou", "correct": false },
-      { "text": "Justeaze Lizrich von Einzbern", "correct": false }
+      {
+        "text": "Angra Mainyu",
+        "correct": true
+      },
+      {
+        "text": "Koto Mine",
+        "correct": false
+      },
+      {
+        "text": "Zouken Matou",
+        "correct": false
+      },
+      {
+        "text": "Justeaze Lizrich von Einzbern",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Which 2000-2010 anime series features a group of teenagers using 'Evokers' to summon their inner Personas?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Persona 4: The Animation", "correct": false },
-      { "text": "Persona 3 The Movie", "correct": false },
-      { "text": "Persona: Trinity Soul", "correct": true },
-      { "text": "Darker than Black", "correct": false }
+      {
+        "text": "Persona 4: The Animation",
+        "correct": false
+      },
+      {
+        "text": "Persona 3 The Movie",
+        "correct": false
+      },
+      {
+        "text": "Persona: Trinity Soul",
+        "correct": true
+      },
+      {
+        "text": "Darker than Black",
+        "correct": false
+      }
     ]
   },
   {
@@ -1459,30 +3154,66 @@
     "audioSrc": "sounds/GurenNoYumiya.mp3",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Attack on Titan - Guren no Yumiya", "correct": true },
-      { "text": "Code Geass - Colors", "correct": false },
-      { "text": "Guilty Crown - My Dearest", "correct": false },
-      { "text": "Death Note - the WORLD", "correct": false }
+      {
+        "text": "Attack on Titan - Guren no Yumiya",
+        "correct": true
+      },
+      {
+        "text": "Code Geass - Colors",
+        "correct": false
+      },
+      {
+        "text": "Guilty Crown - My Dearest",
+        "correct": false
+      },
+      {
+        "text": "Death Note - the WORLD",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In the 2007 anime 'Lucky Star', what is Konata Izumi's self-proclaimed favorite video game genre?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "MMORPGs", "correct": true },
-      { "text": "Fighting Games", "correct": false },
-      { "text": "Visual Novels", "correct": false },
-      { "text": "Rhythm Games", "correct": false }
+      {
+        "text": "MMORPGs",
+        "correct": true
+      },
+      {
+        "text": "Fighting Games",
+        "correct": false
+      },
+      {
+        "text": "Visual Novels",
+        "correct": false
+      },
+      {
+        "text": "Rhythm Games",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Final Fantasy XIV: Endwalker, what is the exact name of the final zone located at the absolute edge of the universe?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Ultima Thule", "correct": true },
-      { "text": "Amaurot", "correct": false },
-      { "text": "The Tempest", "correct": false },
-      { "text": "Elpis", "correct": false }
+      {
+        "text": "Ultima Thule",
+        "correct": true
+      },
+      {
+        "text": "Amaurot",
+        "correct": false
+      },
+      {
+        "text": "The Tempest",
+        "correct": false
+      },
+      {
+        "text": "Elpis",
+        "correct": false
+      }
     ]
   },
   {
@@ -1490,30 +3221,66 @@
     "audioSrc": "sounds/EmetSelchSpeech.mp3",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Lahabrea", "correct": false },
-      { "text": "Elidibus", "correct": false },
-      { "text": "Emet-Selch", "correct": true },
-      { "text": "Zenos yae Galvus", "correct": false }
+      {
+        "text": "Lahabrea",
+        "correct": false
+      },
+      {
+        "text": "Elidibus",
+        "correct": false
+      },
+      {
+        "text": "Emet-Selch",
+        "correct": true
+      },
+      {
+        "text": "Zenos yae Galvus",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Final Fantasy XIV: A Realm Reborn, what is the name of the elite group of mercenaries led by Minfilia Warde?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "The Scions of the Seventh Dawn", "correct": true },
-      { "text": "The Immortal Flames", "correct": false },
-      { "text": "The Maelstrom", "correct": false },
-      { "text": "The Crystal Braves", "correct": false }
+      {
+        "text": "The Scions of the Seventh Dawn",
+        "correct": true
+      },
+      {
+        "text": "The Immortal Flames",
+        "correct": false
+      },
+      {
+        "text": "The Maelstrom",
+        "correct": false
+      },
+      {
+        "text": "The Crystal Braves",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In Satisfactory, what is the base resource extraction rate of a Mk.1 Miner sitting on a 'Pure' resource node?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "30 items/min", "correct": false },
-      { "text": "60 items/min", "correct": false },
-      { "text": "120 items/min", "correct": true },
-      { "text": "240 items/min", "correct": false }
+      {
+        "text": "30 items/min",
+        "correct": false
+      },
+      {
+        "text": "60 items/min",
+        "correct": false
+      },
+      {
+        "text": "120 items/min",
+        "correct": true
+      },
+      {
+        "text": "240 items/min",
+        "correct": false
+      }
     ]
   },
   {
@@ -1521,20 +3288,44 @@
     "imageSrc": "images/SpaceGiraffeTick.png",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Fluffy-Tailed Hog", "correct": false },
-      { "text": "Space Giraffe-Tick-Penguin-Whale", "correct": true },
-      { "text": "Lizard Doggo", "correct": false },
-      { "text": "Plasma Spitter", "correct": false }
+      {
+        "text": "Fluffy-Tailed Hog",
+        "correct": false
+      },
+      {
+        "text": "Space Giraffe-Tick-Penguin-Whale",
+        "correct": true
+      },
+      {
+        "text": "Lizard Doggo",
+        "correct": false
+      },
+      {
+        "text": "Plasma Spitter",
+        "correct": false
+      }
     ]
   },
   {
     "question": "Which Pokémon generation introduced the 'Ability' mechanic, completely shifting the competitive landscape?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Generation II", "correct": false },
-      { "text": "Generation III", "correct": true },
-      { "text": "Generation IV", "correct": false },
-      { "text": "Generation V", "correct": false }
+      {
+        "text": "Generation II",
+        "correct": false
+      },
+      {
+        "text": "Generation III",
+        "correct": true
+      },
+      {
+        "text": "Generation IV",
+        "correct": false
+      },
+      {
+        "text": "Generation V",
+        "correct": false
+      }
     ]
   },
   {
@@ -1542,30 +3333,66 @@
     "imageSrc": "images/Gen1GengarSprite.png",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Haunter", "correct": false },
-      { "text": "Gengar", "correct": true },
-      { "text": "Clefable", "correct": false },
-      { "text": "Nidoking", "correct": false }
+      {
+        "text": "Haunter",
+        "correct": false
+      },
+      {
+        "text": "Gengar",
+        "correct": true
+      },
+      {
+        "text": "Clefable",
+        "correct": false
+      },
+      {
+        "text": "Nidoking",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In competitive Pokémon, what is the exact base accuracy of the move 'Focus Blast'?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "85%", "correct": false },
-      { "text": "80%", "correct": false },
-      { "text": "75%", "correct": false },
-      { "text": "70%", "correct": true }
+      {
+        "text": "85%",
+        "correct": false
+      },
+      {
+        "text": "80%",
+        "correct": false
+      },
+      {
+        "text": "75%",
+        "correct": false
+      },
+      {
+        "text": "70%",
+        "correct": true
+      }
     ]
   },
   {
     "question": "In the original Yu-Gi-Oh! anime, what card did Seto Kaiba tear up in the first episode to ensure it could never be used against him?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Exodia the Forbidden One", "correct": false },
-      { "text": "Blue-Eyes White Dragon", "correct": true },
-      { "text": "Red-Eyes Black Dragon", "correct": false },
-      { "text": "Dark Magician", "correct": false }
+      {
+        "text": "Exodia the Forbidden One",
+        "correct": false
+      },
+      {
+        "text": "Blue-Eyes White Dragon",
+        "correct": true
+      },
+      {
+        "text": "Red-Eyes Black Dragon",
+        "correct": false
+      },
+      {
+        "text": "Dark Magician",
+        "correct": false
+      }
     ]
   },
   {
@@ -1573,31 +3400,70 @@
     "imageSrc": "images/MirrorForceCard.png",
     "difficulty": "Easy",
     "answers": [
-      { "text": "Trap Hole", "correct": false },
-      { "text": "Mirror Force", "correct": true },
-      { "text": "Magic Cylinder", "correct": false },
-      { "text": "Torrential Tribute", "correct": false }
+      {
+        "text": "Trap Hole",
+        "correct": false
+      },
+      {
+        "text": "Mirror Force",
+        "correct": true
+      },
+      {
+        "text": "Magic Cylinder",
+        "correct": false
+      },
+      {
+        "text": "Torrential Tribute",
+        "correct": false
+      }
     ]
   },
   {
     "question": "In the Yu-Gi-Oh! TCG, what is the max number of copies of a 'Limited' card allowed in a standard legal Deck?",
     "difficulty": "Easy",
     "answers": [
-      { "text": "0", "correct": false },
-      { "text": "1", "correct": true },
-      { "text": "2", "correct": false },
-      { "text": "3", "correct": false }
+      {
+        "text": "0",
+        "correct": false
+      },
+      {
+        "text": "1",
+        "correct": true
+      },
+      {
+        "text": "2",
+        "correct": false
+      },
+      {
+        "text": "3",
+        "correct": false
+      }
     ]
   },
   {
     "question": "What is the exact English name of the signature Duel Monsters card used by Maximillion Pegasus that allows him to steal or warp enemy monsters?",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Toon World", "correct": false },
-      { "text": "Relinquished", "correct": true },
-      { "text": "Thousand-Eyes Restrict", "correct": false },
-      { "text": "Comic Hand", "correct": false },
-      { "text": "Eyes Restrict", "correct": false }
+      {
+        "text": "Toon World",
+        "correct": false
+      },
+      {
+        "text": "Relinquished",
+        "correct": true
+      },
+      {
+        "text": "Thousand-Eyes Restrict",
+        "correct": false
+      },
+      {
+        "text": "Comic Hand",
+        "correct": false
+      },
+      {
+        "text": "Eyes Restrict",
+        "correct": false
+      }
     ]
   }
 ]
