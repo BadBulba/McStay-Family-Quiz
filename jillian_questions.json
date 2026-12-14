@@ -40,14 +40,14 @@
     ]
   },
   {
-    "question": "Identify this ABBA hit!",
+    "question": "Which album is this from, and in which year was it released?",
     "audioSrc": "sounds/DancingQueen.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Mamma Mia", "correct": false },
-      { "text": "Dancing Queen", "correct": true },
-      { "text": "Waterloo", "correct": false },
-      { "text": "Fernando", "correct": false }
+      { "text": "Arrival — 1976", "correct": true },
+      { "text": "ABBA — 1975", "correct": false },
+      { "text": "Arrival — 1977", "correct": false },
+      { "text": "Waterloo — 1974", "correct": false }
     ]
   },
   {
@@ -81,14 +81,14 @@
     ]
   },
   {
-    "question": "Identify this classic TV theme!",
+    "question": "Which two actresses play the gardening detectives in this show, and on which channel did it first air?",
     "audioSrc": "sounds/RosemaryAndThyme.mp3",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Midsomer Murders", "correct": false },
-      { "text": "Rosemary & Thyme", "correct": true },
-      { "text": "Poirot", "correct": false },
-      { "text": "Marple", "correct": false }
+      { "text": "Felicity Kendal & Pam Ferris — ITV", "correct": true },
+      { "text": "Felicity Kendal & Pam Ferris — BBC One", "correct": false },
+      { "text": "Judi Dench & Pam Ferris — ITV", "correct": false },
+      { "text": "Felicity Kendal & Joanna Lumley — ITV", "correct": false }
     ]
   },
   {
@@ -132,14 +132,14 @@
     ]
   },
   {
-    "question": "Identify this Bon Jovi anthem!",
+    "question": "Which album is this from, and which band member plays the talk box on the intro?",
     "audioSrc": "sounds/LivinOnAPrayer.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "You Give Love a Bad Name", "correct": false },
-      { "text": "Always", "correct": false },
-      { "text": "Livin' on a Prayer", "correct": true },
-      { "text": "It's My Life", "correct": false }
+      { "text": "Slippery When Wet — Richie Sambora", "correct": true },
+      { "text": "Slippery When Wet — Jon Bon Jovi", "correct": false },
+      { "text": "New Jersey — Richie Sambora", "correct": false },
+      { "text": "Keep the Faith — Richie Sambora", "correct": false }
     ]
   },
   {
@@ -223,14 +223,14 @@
     ]
   },
   {
-    "question": "Identify this ABBA song from its intro!",
+    "question": "Which album is this from, and in which year was it released as a single?",
     "audioSrc": "sounds/MammaMia.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "SOS", "correct": false },
-      { "text": "Take a Chance on Me", "correct": false },
-      { "text": "Mamma Mia", "correct": true },
-      { "text": "The Winner Takes It All", "correct": false }
+      { "text": "ABBA — 1975", "correct": true },
+      { "text": "Arrival — 1976", "correct": false },
+      { "text": "ABBA — 1974", "correct": false },
+      { "text": "Waterloo — 1974", "correct": false }
     ]
   },
   {
@@ -274,14 +274,14 @@
     ]
   },
   {
-    "question": "Identify this classic James Bond theme!",
+    "question": "Who composed this theme, and in which film did it first appear?",
     "audioSrc": "sounds/BondTheme.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Mission Impossible", "correct": false },
-      { "text": "James Bond 007", "correct": true },
-      { "text": "The Pink Panther", "correct": false },
-      { "text": "Austin Powers", "correct": false }
+      { "text": "Monty Norman — Dr. No (1962)", "correct": true },
+      { "text": "John Barry — Dr. No (1962)", "correct": false },
+      { "text": "Monty Norman — Goldfinger (1964)", "correct": false },
+      { "text": "John Barry — From Russia with Love (1963)", "correct": false }
     ]
   },
   {
@@ -315,14 +315,14 @@
     ]
   },
   {
-    "question": "Identify this Bon Jovi hit from its famous guitar 'talk box' intro!",
+    "question": "Which album is this from, and what effect opens the track?",
     "audioSrc": "sounds/YouGiveLoveABadName.mp3",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Wanted Dead or Alive", "correct": false },
-      { "text": "Bad Medicine", "correct": false },
-      { "text": "You Give Love a Bad Name", "correct": true },
-      { "text": "It's My Life", "correct": false }
+      { "text": "Slippery When Wet — talk box", "correct": true },
+      { "text": "Slippery When Wet — wah-wah pedal", "correct": false },
+      { "text": "New Jersey — talk box", "correct": false },
+      { "text": "Slippery When Wet — slide guitar", "correct": false }
     ]
   },
   {
@@ -356,14 +356,14 @@
     ]
   },
   {
-    "question": "Identify this ABBA song that won the Eurovision Song Contest in 1974!",
+    "question": "On what exact date did this win Eurovision, and in which city?",
     "audioSrc": "sounds/Waterloo.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Honey, Honey", "correct": false },
-      { "text": "Waterloo", "correct": true },
-      { "text": "Chiquitita", "correct": false },
-      { "text": "Knowing Me, Knowing You", "correct": false }
+      { "text": "6 April 1974 — Brighton", "correct": true },
+      { "text": "6 April 1974 — London", "correct": false },
+      { "text": "4 May 1974 — Brighton", "correct": false },
+      { "text": "6 April 1975 — Brighton", "correct": false }
     ]
   },
   {
@@ -407,14 +407,14 @@
     ]
   },
   {
-    "question": "Identify this haunting TV theme performed on a Theremin!",
+    "question": "Who composed this theme, and who played the theremin part?",
     "audioSrc": "sounds/MidsomerTheme.mp3",
     "difficulty": "Hard",
     "answers": [
-      { "text": "Doctor Who", "correct": false },
-      { "text": "Midsomer Murders", "correct": true },
-      { "text": "The Twilight Zone", "correct": false },
-      { "text": "The Addams Family", "correct": false }
+      { "text": "Jim Parker — Celia Sheen", "correct": true },
+      { "text": "Jim Parker — Clara Rockmore", "correct": false },
+      { "text": "Christopher Gunning — Celia Sheen", "correct": false },
+      { "text": "Jim Parker — Dorit Chrysler", "correct": false }
     ]
   },
   {
@@ -468,14 +468,14 @@
     ]
   },
   {
-    "question": "Identify this Poirot theme tune!",
+    "question": "Who composed this theme, and which instrument famously carries the melody?",
     "audioSrc": "sounds/PoirotTheme.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Sherlock Holmes", "correct": false },
-      { "text": "Hercule Poirot", "correct": true },
-      { "text": "Perry Mason", "correct": false },
-      { "text": "Columbo", "correct": false }
+      { "text": "Christopher Gunning — soprano saxophone", "correct": true },
+      { "text": "Christopher Gunning — clarinet", "correct": false },
+      { "text": "Jim Parker — soprano saxophone", "correct": false },
+      { "text": "John Barry — soprano saxophone", "correct": false }
     ]
   },
   {
@@ -873,14 +873,14 @@
     ]
   },
   {
-    "question": "Identify this specific ABBA hit!",
+    "question": "Which album is this from, and what inspired its stuttering backing-vocal rhythm?",
     "audioSrc": "sounds/TakeAChanceOnMe.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Take a Chance on Me", "correct": true },
-      { "text": "Honey, Honey", "correct": false },
-      { "text": "The Name of the Game", "correct": false },
-      { "text": "Super Trouper", "correct": false }
+      { "text": "ABBA: The Album — Björn Ulvaeus humming the rhythm while jogging", "correct": true },
+      { "text": "ABBA: The Album — Benny Andersson on a train", "correct": false },
+      { "text": "Arrival — Björn Ulvaeus humming while jogging", "correct": false },
+      { "text": "ABBA: The Album — a skipping record", "correct": false }
     ]
   },
   {
@@ -914,14 +914,14 @@
     ]
   },
   {
-    "question": "Identify this Bon Jovi hit!",
+    "question": "The singer in this song compares himself to what, riding on what?",
     "audioSrc": "sounds/WantedDeadOrAlive.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Wanted Dead or Alive", "correct": true },
-      { "text": "Blaze of Glory", "correct": false },
-      { "text": "Bed of Roses", "correct": false },
-      { "text": "Born to Be My Baby", "correct": false }
+      { "text": "A cowboy on a steel horse", "correct": true },
+      { "text": "An outlaw on a midnight train", "correct": false },
+      { "text": "A cowboy on a wild mustang", "correct": false },
+      { "text": "A drifter on a highway", "correct": false }
     ]
   },
   {
