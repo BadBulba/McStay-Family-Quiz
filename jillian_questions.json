@@ -591,17 +591,6 @@
     ]
   },
   {
-    "question": "Identify this iconic accessory from Indiana Jones!",
-    "imageSrc": "images/IndyHat.jpg",
-    "difficulty": "Easy",
-    "answers": [
-      { "text": "The Fedora", "correct": true },
-      { "text": "The Panama Hat", "correct": false },
-      { "text": "The Cowboy Hat", "correct": false },
-      { "text": "The Trilby", "correct": false }
-    ]
-  },
-  {
     "question": "In Disney's Robin Hood, what does Robin Hood use to compete in the archery tournament?",
     "difficulty": "Medium",
     "answers": [
