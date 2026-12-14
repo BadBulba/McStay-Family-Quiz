@@ -519,9 +519,9 @@
     ]
   },
   {
-    "question": "Identify this image of a famous detective's cane!",
+    "question": "The cane in this image belongs to a Belgian detective famous for his moustache, his 'little grey cells', and for solving cases by order and method. Who is he?",
     "imageSrc": "images/PoirotCane.jpg",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
       { "text": "Sherlock Holmes", "correct": false },
       { "text": "Hercule Poirot", "correct": true },
@@ -550,14 +550,14 @@
     ]
   },
   {
-    "question": "Identify this famous car from James Bond!",
+    "question": "The car in this image is a silver-birch Aston Martin DB5, first driven by Bond in *Goldfinger* (1964). What is its registration plate?",
     "imageSrc": "images/BondCar.jpg",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Aston Martin DB5", "correct": true },
-      { "text": "Lotus Esprit", "correct": false },
-      { "text": "Jaguar E-Type", "correct": false },
-      { "text": "Bentley Continental", "correct": false }
+      { "text": "FMP 7B", "correct": false },
+      { "text": "LU 6789", "correct": false },
+      { "text": "BMT 216A", "correct": true },
+      { "text": "4711-EA-62", "correct": false }
     ]
   },
   {
@@ -621,14 +621,14 @@
     ]
   },
   {
-    "question": "Identify this document from National Treasure!",
+    "question": "In *National Treasure*, Ben Gates steals the document in this image because of what is hidden on its back. What is hidden there, in the film?",
     "imageSrc": "images/DeclarationOfIndependence.jpg",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "The Declaration of Independence", "correct": true },
-      { "text": "The Bill of Rights", "correct": false },
-      { "text": "The Gettysburg Address", "correct": false },
-      { "text": "The Magna Carta", "correct": false }
+      { "text": "A list of the Founding Fathers", "correct": false },
+      { "text": "A treasure map, written in invisible ink", "correct": true },
+      { "text": "The original Constitution", "correct": false },
+      { "text": "A portrait of George Washington", "correct": false }
     ]
   },
   {
@@ -742,14 +742,14 @@
     ]
   },
   {
-    "question": "Identify this classic Christmas movie character!",
+    "question": "The man in this image plays Kris Kringle in the 1994 remake of *Miracle on 34th Street*. Who is the actor?",
     "imageSrc": "images/KrisKringle.jpg",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Kris Kringle", "correct": true },
-      { "text": "Santa Claus", "correct": false },
-      { "text": "St. Nicholas", "correct": false },
-      { "text": "Father Christmas", "correct": false }
+      { "text": "Edmund Gwenn", "correct": false },
+      { "text": "Richard Attenborough", "correct": true },
+      { "text": "Tim Allen", "correct": false },
+      { "text": "James Stewart", "correct": false }
     ]
   },
   {
@@ -955,14 +955,14 @@
     ]
   },
   {
-    "question": "Identify this specific James Bond gadget image!",
+    "question": "The watch in this image is an Omega Seamaster with a laser in its bezel, which Bond uses to cut through the floor of a train. In which Bond film does it first appear?",
     "imageSrc": "images/BondWatch.jpg",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "The Laser Watch", "correct": true },
-      { "text": "The Tracking Ring", "correct": false },
-      { "text": "The Explosive Pen", "correct": false },
-      { "text": "The X-Ray Glasses", "correct": false }
+      { "text": "*Tomorrow Never Dies*", "correct": false },
+      { "text": "GoldenEye", "correct": true },
+      { "text": "*Die Another Day*", "correct": false },
+      { "text": "*The World Is Not Enough*", "correct": false }
     ]
   },
   {
