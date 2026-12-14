@@ -1029,17 +1029,6 @@
     ]
   },
   {
-    "question": "Identify this iconic Tim Burton character from their distinct pinstripe silhouette!",
-    "imageSrc": "images/JackSkellingtonBurton.png",
-    "difficulty": "Easy",
-    "answers": [
-      { "text": "The Corpse Bride", "correct": false },
-      { "text": "Jack Skellington", "correct": true },
-      { "text": "Oogie Boogie", "correct": false },
-      { "text": "Barnabas Collins", "correct": false }
-    ]
-  },
-  {
     "question": "In Tim Burton's 'Edward Scissorhands', what color does the localized neighborhood family paint their house's accent wall?",
     "difficulty": "Hard",
     "answers": [
