@@ -44,24 +44,24 @@
     ]
   },
   {
-    "question": "Which area is this theme from?",
+    "question": "This theme plays in a Kanto city whose Gym Leader is Lt. Surge. What type is his Gym, and which Badge does he hand out?",
     "audioSrc": "sounds/VermilionCity.mp3",
     "difficulty": "Medium",
     "answers": [
       {
-        "text": "Vermilion City",
+        "text": "Vermilion City — Electric-type Gym, Thunder Badge",
         "correct": true
       },
       {
-        "text": "Viridian City",
+        "text": "Cerulean City — Water-type Gym, Cascade Badge",
         "correct": false
       },
       {
-        "text": "Pallet Town",
+        "text": "Pewter City — Rock-type Gym, Boulder Badge",
         "correct": false
       },
       {
-        "text": "Cinnabar Island",
+        "text": "Celadon City — Grass-type Gym, Rainbow Badge",
         "correct": false
       }
     ]
@@ -199,24 +199,24 @@
     ]
   },
   {
-    "question": "Identify this iconic battle theme!",
+    "question": "Who composed this battle theme, and in which game does it first play?",
     "audioSrc": "sounds/ThoseWhoFight.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "FF7 - Those Who Fight",
+        "text": "Nobuo Uematsu — Final Fantasy VII",
         "correct": true
       },
       {
-        "text": "FF8 - Force Your Way",
+        "text": "Yoko Shimomura — Kingdom Hearts",
         "correct": false
       },
       {
-        "text": "FF10 - Battle Theme",
+        "text": "Yasunori Mitsuda — Chrono Trigger",
         "correct": false
       },
       {
-        "text": "Kingdom Hearts - Night of Fate",
+        "text": "Masashi Hamauzu — Final Fantasy X",
         "correct": false
       }
     ]
@@ -552,24 +552,24 @@
     ]
   },
   {
-    "question": "Identify this iconic sci-fi sound effect!",
+    "question": "Which sound designer created this sound, and from what two everyday sounds did he build it?",
     "audioSrc": "sounds/Lightsaber.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Lightsaber Ignition",
+        "text": "Ben Burtt — a film projector motor and TV interference",
         "correct": true
       },
       {
-        "text": "TIE Fighter Flyby",
+        "text": "Ben Burtt — a jet engine and a buzzsaw",
         "correct": false
       },
       {
-        "text": "Stargate Kawoosh",
+        "text": "Gary Rydstrom — a film projector motor and a vacuum cleaner",
         "correct": false
       },
       {
-        "text": "Phaser Fire",
+        "text": "Walter Murch — a fluorescent light and a radio aerial",
         "correct": false
       }
     ]
@@ -729,24 +729,24 @@
     ]
   },
   {
-    "question": "Identify this teleportation sound!",
+    "question": "On the original *Enterprise*, which crew member usually operates the device that makes this sound, and what is his job?",
     "audioSrc": "sounds/Transporter.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Star Trek Transporter",
+        "text": "Montgomery \"Scotty\" Scott — Chief Engineer",
         "correct": true
       },
       {
-        "text": "Stargate Ring Platform",
+        "text": "Pavel Chekov — Navigator",
         "correct": false
       },
       {
-        "text": "Star Wars Hyperjump",
+        "text": "Hikaru Sulu — Helmsman",
         "correct": false
       },
       {
-        "text": "TARDIS Landing",
+        "text": "Leonard McCoy — Chief Medical Officer",
         "correct": false
       }
     ]
@@ -1830,461 +1830,461 @@
     ]
   },
   {
-    "question": "Which Pokémon makes this high-pitched cry?",
+    "question": "What is this Pokémon's number in the Pokédex, and who has voiced it in the anime since 1997?",
     "audioSrc": "sounds/PikachuCry.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Pikachu",
+        "text": "#025 — Ikue Ōtani",
         "correct": true
       },
       {
-        "text": "Raichu",
+        "text": "#026 — Ikue Ōtani",
         "correct": false
       },
       {
-        "text": "Mimikyu",
+        "text": "#025 — Rica Matsumoto",
         "correct": false
       },
       {
-        "text": "Pachirisu",
+        "text": "#172 — Ikue Ōtani",
         "correct": false
       }
     ]
   },
   {
-    "question": "Identify the Anime character who shouts this catchphrase!",
+    "question": "What is the Japanese original of this catchphrase, and from whom did Naruto inherit this verbal tic?",
     "audioSrc": "sounds/BelieveIt.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Luffy",
-        "correct": false
-      },
-      {
-        "text": "Naruto Uzumaki",
+        "text": "\"Dattebayo\" — his mother Kushina",
         "correct": true
       },
       {
-        "text": "Natsu Dragneel",
+        "text": "\"Dattebasa\" — his son Boruto",
         "correct": false
       },
       {
-        "text": "Ichigo Kurosaki",
+        "text": "\"Dattebayo\" — his teacher Jiraiya",
+        "correct": false
+      },
+      {
+        "text": "\"Shannarō\" — his teammate Sakura",
         "correct": false
       }
     ]
   },
   {
-    "question": "From which Sci-Fi series is this 'Red Alert' siren?",
+    "question": "In *Star Trek*, what does this siren order the crew to do, and which alert level sits one step below it?",
     "audioSrc": "sounds/StarTrekRedAlert.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Star Wars",
-        "correct": false
-      },
-      {
-        "text": "Stargate SG-1",
-        "correct": false
-      },
-      {
-        "text": "Star Trek",
+        "text": "Red Alert — battle stations; Yellow Alert is one step below",
         "correct": true
       },
       {
-        "text": "Battlestar Galactica",
+        "text": "Yellow Alert — caution; Blue Alert is one step below",
+        "correct": false
+      },
+      {
+        "text": "Blue Alert — docking; Red Alert is one step below",
+        "correct": false
+      },
+      {
+        "text": "Condition Green — standby; Yellow Alert is one step below",
         "correct": false
       }
     ]
   },
   {
-    "question": "Which Organization XIII member is speaking in this clip?",
+    "question": "Which number is this Organization XIII member, and what element does he control?",
     "audioSrc": "sounds/GotItMemorized.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Xigbar",
-        "correct": false
-      },
-      {
-        "text": "Saïx",
-        "correct": false
-      },
-      {
-        "text": "Axel",
+        "text": "Axel — No. VIII, fire",
         "correct": true
       },
       {
-        "text": "Demyx",
+        "text": "Roxas — No. XIII, light",
+        "correct": false
+      },
+      {
+        "text": "Saïx — No. VII, the moon",
+        "correct": false
+      },
+      {
+        "text": "Xigbar — No. II, space",
         "correct": false
       }
     ]
   },
   {
-    "question": "Identify this specific Final Fantasy victory fanfare!",
+    "question": "Who composed this fanfare, and after what event in the game does it play?",
     "audioSrc": "sounds/FF7Fanfare.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "FF6 Victory",
-        "correct": false
-      },
-      {
-        "text": "FF7 Victory",
+        "text": "Nobuo Uematsu — after winning a battle",
         "correct": true
       },
       {
-        "text": "FF9 Victory",
+        "text": "Nobuo Uematsu — when levelling up",
         "correct": false
       },
       {
-        "text": "FF10 Victory",
+        "text": "Yoko Shimomura — after winning a battle",
+        "correct": false
+      },
+      {
+        "text": "Masashi Hamauzu — when entering a town",
         "correct": false
       }
     ]
   },
   {
-    "question": "Which Star Wars droid is making these beeps?",
+    "question": "Who created this droid's voice, and what was mixed in with his own voice to make it?",
     "audioSrc": "sounds/R2D2.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "BB-8",
-        "correct": false
-      },
-      {
-        "text": "C-3PO",
-        "correct": false
-      },
-      {
-        "text": "R2-D2",
+        "text": "Ben Burtt — his own voice mixed with an ARP 2600 synthesiser",
         "correct": true
       },
       {
-        "text": "Chopper",
+        "text": "Ben Burtt — his own voice mixed with a Moog synthesiser",
+        "correct": false
+      },
+      {
+        "text": "Gary Rydstrom — his own voice mixed with a theremin",
+        "correct": false
+      },
+      {
+        "text": "John Williams — his own voice mixed with a piano",
         "correct": false
       }
     ]
   },
   {
-    "question": "This 'Kawoosh' sound belongs to which piece of technology?",
+    "question": "How many chevrons must lock for this device to open a wormhole, and how many symbols are on its dial?",
     "audioSrc": "sounds/StargateKawoosh.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "The Stargate",
+        "text": "7 chevrons, 39 symbols",
         "correct": true
       },
       {
-        "text": "A Warp Drive",
+        "text": "6 chevrons, 38 symbols",
         "correct": false
       },
       {
-        "text": "A Transporter",
+        "text": "8 chevrons, 39 symbols",
         "correct": false
       },
       {
-        "text": "A Flux Capacitor",
+        "text": "7 chevrons, 36 symbols",
         "correct": false
       }
     ]
   },
   {
-    "question": "Which Pokémon's cry sounds like it is saying its own name in a deep voice?",
+    "question": "What Pokédex number is this Pokémon, and at what level does it evolve from Charmeleon?",
     "audioSrc": "sounds/CharizardCry.mp3",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Dragonite",
-        "correct": false
-      },
-      {
-        "text": "Charizard",
+        "text": "#006 — level 36",
         "correct": true
       },
       {
-        "text": "Blastoise",
+        "text": "#005 — level 36",
         "correct": false
       },
       {
-        "text": "Gyarados",
+        "text": "#006 — level 32",
+        "correct": false
+      },
+      {
+        "text": "#009 — level 36",
         "correct": false
       }
     ]
   },
   {
-    "question": "Identify the spell being cast in this anime clip!",
+    "question": "Who invented this technique, and how long did it take him to master it?",
     "audioSrc": "sounds/Kamehameha.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Rasengan",
-        "correct": false
-      },
-      {
-        "text": "Kamehameha",
+        "text": "Master Roshi — 50 years",
         "correct": true
       },
       {
-        "text": "Getsuga Tensho",
+        "text": "Goku — 3 years",
         "correct": false
       },
       {
-        "text": "Giga Drill Break",
+        "text": "King Kai — 10 years",
+        "correct": false
+      },
+      {
+        "text": "Master Roshi — 5 years",
         "correct": false
       }
     ]
   },
   {
-    "question": "Which Star Trek computer voice is this?",
+    "question": "As well as the ship's computer, which two characters did this actress play in *Star Trek*?",
     "audioSrc": "sounds/MajelBarrett.mp3",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "The Federation Computer",
+        "text": "Nurse Christine Chapel and Lwaxana Troi",
         "correct": true
       },
       {
-        "text": "HAL 9000",
+        "text": "Uhura and Janice Rand",
         "correct": false
       },
       {
-        "text": "Jarvis",
+        "text": "Deanna Troi and Beverly Crusher",
         "correct": false
       },
       {
-        "text": "The Borg Collective",
+        "text": "T'Pol and Kira Nerys",
         "correct": false
       }
     ]
   },
   {
-    "question": "This music plays in which iconic FF7 location?",
+    "question": "In whose final battle does this music play, and in what language are its lyrics sung?",
     "audioSrc": "sounds/OneWingedAngel.mp3",
-    "difficulty": "Easy",
-    "answers": [
-      {
-        "text": "Midgar Slums",
-        "correct": false
-      },
-      {
-        "text": "Golden Saucer",
-        "correct": false
-      },
-      {
-        "text": "The Final Battle (Sephiroth)",
-        "correct": true
-      },
-      {
-        "text": "Cosmo Canyon",
-        "correct": false
-      }
-    ]
-  },
-  {
-    "question": "Which Stargate SG-1 character is known for saying 'Indeed'?",
-    "audioSrc": "sounds/Indeed.mp3",
-    "difficulty": "Easy",
-    "answers": [
-      {
-        "text": "Jack O'Neill",
-        "correct": false
-      },
-      {
-        "text": "Daniel Jackson",
-        "correct": false
-      },
-      {
-        "text": "Teal'c",
-        "correct": true
-      },
-      {
-        "text": "Bra'tac",
-        "correct": false
-      }
-    ]
-  },
-  {
-    "question": "Identify the sound of this Star Wars weapon firing!",
-    "audioSrc": "sounds/BlasterFire.mp3",
-    "difficulty": "Easy",
-    "answers": [
-      {
-        "text": "Bowcaster",
-        "correct": false
-      },
-      {
-        "text": "Blaster Pistol",
-        "correct": true
-      },
-      {
-        "text": "Lightsaber",
-        "correct": false
-      },
-      {
-        "text": "Thermal Detonator",
-        "correct": false
-      }
-    ]
-  },
-  {
-    "question": "This eerie laughter belongs to which anime antagonist?",
-    "audioSrc": "sounds/LightLaugh.mp3",
-    "difficulty": "Easy",
-    "answers": [
-      {
-        "text": "Kefka Palazzo",
-        "correct": false
-      },
-      {
-        "text": "Light Yagami",
-        "correct": true
-      },
-      {
-        "text": "Orochimaru",
-        "correct": false
-      },
-      {
-        "text": "Aizen",
-        "correct": false
-      }
-    ]
-  },
-  {
-    "question": "Which Disney character's voice is this from Kingdom Hearts?",
-    "audioSrc": "sounds/Hyuck.mp3",
-    "difficulty": "Easy",
-    "answers": [
-      {
-        "text": "Goofy",
-        "correct": true
-      },
-      {
-        "text": "Donald Duck",
-        "correct": false
-      },
-      {
-        "text": "Mickey Mouse",
-        "correct": false
-      },
-      {
-        "text": "Pete",
-        "correct": false
-      }
-    ]
-  },
-  {
-    "question": "Identify the opening theme of this anime!",
-    "audioSrc": "sounds/Tank.mp3",
-    "difficulty": "Easy",
-    "answers": [
-      {
-        "text": "Cowboy Bebop",
-        "correct": true
-      },
-      {
-        "text": "Code Geass",
-        "correct": false
-      },
-      {
-        "text": "Bleach",
-        "correct": false
-      },
-      {
-        "text": "Fullmetal Alchemist",
-        "correct": false
-      }
-    ]
-  },
-  {
-    "question": "Which Pokémon item sound effect is this?",
-    "audioSrc": "sounds/HealingMachine.mp3",
-    "difficulty": "Easy",
-    "answers": [
-      {
-        "text": "Using a Potion",
-        "correct": false
-      },
-      {
-        "text": "Pokémon Center Healing",
-        "correct": true
-      },
-      {
-        "text": "Level Up",
-        "correct": false
-      },
-      {
-        "text": "Evolution",
-        "correct": false
-      }
-    ]
-  },
-  {
-    "question": "Identify this Stargate 'Dialing' sound!",
-    "audioSrc": "sounds/DHD.mp3",
     "difficulty": "Medium",
     "answers": [
       {
-        "text": "Dial-Home Device (DHD)",
+        "text": "Sephiroth — Latin",
         "correct": true
       },
       {
-        "text": "Transporter Room",
+        "text": "Jenova — Latin",
         "correct": false
       },
       {
-        "text": "Bridge of the Enterprise",
+        "text": "Sephiroth — Italian",
         "correct": false
       },
       {
-        "text": "The Force",
+        "text": "Kefka — Latin",
         "correct": false
       }
     ]
   },
   {
-    "question": "Which FF10 character's theme song is this?",
+    "question": "Which actor plays this character, and what is he — species and homeworld?",
+    "audioSrc": "sounds/Indeed.mp3",
+    "difficulty": "Hard",
+    "answers": [
+      {
+        "text": "Christopher Judge — a Jaffa from Chulak",
+        "correct": true
+      },
+      {
+        "text": "Michael Shanks — a human from Earth",
+        "correct": false
+      },
+      {
+        "text": "Richard Dean Anderson — a Tok'ra from the Tok'ra homeworld",
+        "correct": false
+      },
+      {
+        "text": "Corin Nemec — a Jaffa from Dakara",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Whose iconic pistol makes this sound, and what model is it?",
+    "audioSrc": "sounds/BlasterFire.mp3",
+    "difficulty": "Medium",
+    "answers": [
+      {
+        "text": "Han Solo's DL-44 heavy blaster pistol",
+        "correct": true
+      },
+      {
+        "text": "Princess Leia's Defender sporting blaster",
+        "correct": false
+      },
+      {
+        "text": "Chewbacca's bowcaster",
+        "correct": false
+      },
+      {
+        "text": "Boba Fett's EE-3 carbine",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In which series does this character laugh like this, and what is his secret identity?",
+    "audioSrc": "sounds/LightLaugh.mp3",
+    "difficulty": "Medium",
+    "answers": [
+      {
+        "text": "*Death Note* — Light is Kira",
+        "correct": true
+      },
+      {
+        "text": "*Death Note* — Near is Kira",
+        "correct": false
+      },
+      {
+        "text": "*Attack on Titan* — Eren is the Founding Titan",
+        "correct": false
+      },
+      {
+        "text": "*Fullmetal Alchemist* — Edward is the Fullmetal Alchemist",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Who has voiced this character since 1987, and how is his signature laugh written?",
+    "audioSrc": "sounds/Hyuck.mp3",
+    "difficulty": "Hard",
+    "answers": [
+      {
+        "text": "Bill Farmer — \"Ahyuck!\"",
+        "correct": true
+      },
+      {
+        "text": "Wayne Allwine — \"Ahyuck!\"",
+        "correct": false
+      },
+      {
+        "text": "Bill Farmer — \"Gawrsh!\"",
+        "correct": false
+      },
+      {
+        "text": "Tony Anselmo — \"Ahyuck!\"",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "Who composed this opening theme, and which band performs it?",
+    "audioSrc": "sounds/Tank.mp3",
+    "difficulty": "Hard",
+    "answers": [
+      {
+        "text": "Yoko Kanno — The Seatbelts",
+        "correct": true
+      },
+      {
+        "text": "Yoko Kanno — Linked Horizon",
+        "correct": false
+      },
+      {
+        "text": "Joe Hisaishi — The Seatbelts",
+        "correct": false
+      },
+      {
+        "text": "Yuki Kajiura — The Seatbelts",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "In which building does this sound play, and what exactly does it restore?",
+    "audioSrc": "sounds/HealingMachine.mp3",
+    "difficulty": "Medium",
+    "answers": [
+      {
+        "text": "Pokémon Center — restores HP and PP",
+        "correct": true
+      },
+      {
+        "text": "Poké Mart — restores HP only",
+        "correct": false
+      },
+      {
+        "text": "Pokémon Center — restores HP only",
+        "correct": false
+      },
+      {
+        "text": "Day Care — restores HP and PP",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "What does DHD stand for, and how many chevrons does the device it controls have?",
+    "audioSrc": "sounds/DHD.mp3",
+    "difficulty": "Hard",
+    "answers": [
+      {
+        "text": "Dial-Home Device — 7 chevrons",
+        "correct": true
+      },
+      {
+        "text": "Dial-Home Device — 9 chevrons",
+        "correct": false
+      },
+      {
+        "text": "Destination Home Dial — 7 chevrons",
+        "correct": false
+      },
+      {
+        "text": "Deep-Space Homing Device — 7 chevrons",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "question": "This is the theme associated with which character, and who composed it?",
     "audioSrc": "sounds/ToZanarkand.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Yuna",
-        "correct": false
-      },
-      {
-        "text": "Tidus",
+        "text": "Tidus — Nobuo Uematsu",
         "correct": true
       },
       {
-        "text": "Auron",
+        "text": "Yuna — Nobuo Uematsu",
         "correct": false
       },
       {
-        "text": "Rikku",
+        "text": "Auron — Nobuo Uematsu",
+        "correct": false
+      },
+      {
+        "text": "Tidus — Masashi Hamauzu",
         "correct": false
       }
     ]
   },
   {
-    "question": "Identify this specific Star Wars vehicle sound!",
+    "question": "Whose everyday sounds were mixed together to create this scream?",
     "audioSrc": "sounds/TieFighter.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "X-Wing",
-        "correct": false
-      },
-      {
-        "text": "Millennium Falcon",
-        "correct": false
-      },
-      {
-        "text": "TIE Fighter",
+        "text": "An elephant's call and a car driving on wet pavement",
         "correct": true
       },
       {
-        "text": "Speeder Bike",
+        "text": "A lion's roar and a jet engine",
+        "correct": false
+      },
+      {
+        "text": "An elephant's call and breaking glass",
+        "correct": false
+      },
+      {
+        "text": "A whale's song and a car driving on wet pavement",
         "correct": false
       }
     ]
@@ -2946,24 +2946,24 @@
     ]
   },
   {
-    "question": "Identify this specific musical leitmotif's origin!",
+    "question": "What does this title translate to in English, and during which part of the game does it play?",
     "audioSrc": "sounds/LiberiFatali.mp3",
     "difficulty": "Medium",
     "answers": [
       {
-        "text": "FF8 Opening",
+        "text": "\"Fated Children\" — the opening FMV",
         "correct": true
       },
       {
-        "text": "FF9 Crystal World",
+        "text": "\"Fated Children\" — the final battle",
         "correct": false
       },
       {
-        "text": "KH Hollow Bastion",
+        "text": "\"Wings of Fate\" — the opening FMV",
         "correct": false
       },
       {
-        "text": "FF7 Northern Cave",
+        "text": "\"Children of the Witch\" — the opening FMV",
         "correct": false
       }
     ]
@@ -3150,24 +3150,24 @@
     ]
   },
   {
-    "question": "Identify this legendary 2000s anime opening theme!",
+    "question": "Which band performs this opening, and in which year did it first air?",
     "audioSrc": "sounds/GurenNoYumiya.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Attack on Titan - Guren no Yumiya",
+        "text": "Linked Horizon — 2013",
         "correct": true
       },
       {
-        "text": "Code Geass - Colors",
+        "text": "Linked Horizon — 2015",
         "correct": false
       },
       {
-        "text": "Guilty Crown - My Dearest",
+        "text": "SiM — 2013",
         "correct": false
       },
       {
-        "text": "Death Note - the WORLD",
+        "text": "Hiroyuki Sawano — 2013",
         "correct": false
       }
     ]
@@ -3217,24 +3217,24 @@
     ]
   },
   {
-    "question": "Which character is speaking in this emotional Final Fantasy XIV voice clip?",
+    "question": "What is this speaker's true name, and which empire did he found under the name Solus zos Galvus?",
     "audioSrc": "sounds/EmetSelchSpeech.mp3",
     "difficulty": "Hard",
     "answers": [
       {
-        "text": "Lahabrea",
-        "correct": false
-      },
-      {
-        "text": "Elidibus",
-        "correct": false
-      },
-      {
-        "text": "Emet-Selch",
+        "text": "Hades — the Garlean Empire",
         "correct": true
       },
       {
-        "text": "Zenos yae Galvus",
+        "text": "Hades — the Allagan Empire",
+        "correct": false
+      },
+      {
+        "text": "Zodiark — the Garlean Empire",
+        "correct": false
+      },
+      {
+        "text": "Hades — Ishgard",
         "correct": false
       }
     ]
