@@ -22,23 +22,23 @@
     ]
   },
   {
-    "question": "Which FF7 character was a former member of the Turks?",
-    "difficulty": "Easy",
+    "question": "As a Turk, Vincent Valentine was assigned as bodyguard to which Shinra scientist?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Cloud Strife",
-        "correct": false
-      },
-      {
-        "text": "Cid Highwind",
-        "correct": false
-      },
-      {
-        "text": "Vincent Valentine",
+        "text": "Lucrecia Crescent",
         "correct": true
       },
       {
-        "text": "Barret Wallace",
+        "text": "Professor Hojo",
+        "correct": false
+      },
+      {
+        "text": "Professor Gast",
+        "correct": false
+      },
+      {
+        "text": "Dr. Hollander",
         "correct": false
       }
     ]
@@ -133,67 +133,67 @@
     ]
   },
   {
-    "question": "In FF6, which character can use the 'Blitz' command?",
-    "difficulty": "Easy",
+    "question": "In FF6, Sabin learned the Blitz techniques from which martial arts master?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Sabin Rene Figaro",
+        "text": "Duncan Harcourt",
         "correct": true
       },
       {
-        "text": "Edgar Roni Figaro",
+        "text": "Vargas",
         "correct": false
       },
       {
-        "text": "Cyan Garamonde",
+        "text": "Master Strago",
         "correct": false
       },
       {
-        "text": "Locke Cole",
+        "text": "General Leo",
         "correct": false
       }
     ]
   },
   {
-    "question": "Who is the main antagonist of Kingdom Hearts 1?",
-    "difficulty": "Easy",
+    "question": "In Kingdom Hearts 1, whose body does Ansem, Seeker of Darkness, possess for most of the game?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Xemnas",
-        "correct": false
-      },
-      {
-        "text": "Xehanort",
-        "correct": false
-      },
-      {
-        "text": "Ansem, Seeker of Darkness",
+        "text": "Riku",
         "correct": true
       },
       {
-        "text": "Xigbar",
+        "text": "Sora",
+        "correct": false
+      },
+      {
+        "text": "Kairi",
+        "correct": false
+      },
+      {
+        "text": "King Mickey",
         "correct": false
       }
     ]
   },
   {
-    "question": "Which legendary Pokemon was the mascot for Pokemon Silver?",
-    "difficulty": "Easy",
+    "question": "Lugia, the mascot of Pokémon Silver, is what dual type?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Ho-Oh",
-        "correct": false
-      },
-      {
-        "text": "Lugia",
+        "text": "Psychic/Flying",
         "correct": true
       },
       {
-        "text": "Suicune",
+        "text": "Water/Flying",
         "correct": false
       },
       {
-        "text": "Celebi",
+        "text": "Dragon/Flying",
+        "correct": false
+      },
+      {
+        "text": "Psychic/Water",
         "correct": false
       }
     ]
@@ -222,23 +222,23 @@
     ]
   },
   {
-    "question": "In FF10, who is the 'Final Summon' meant to defeat?",
-    "difficulty": "Easy",
+    "question": "In FF10, whose fayth became Braska's Final Aeon — the Final Summon used to defeat Sin?",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Seymour Guado",
-        "correct": false
-      },
-      {
-        "text": "Sin",
+        "text": "Jecht",
         "correct": true
       },
       {
-        "text": "Yu Yevon",
+        "text": "Auron",
         "correct": false
       },
       {
-        "text": "Jecht",
+        "text": "Seymour",
+        "correct": false
+      },
+      {
+        "text": "Yunalesca",
         "correct": false
       }
     ]
@@ -398,23 +398,23 @@
     ]
   },
   {
-    "question": "Who is the 'Legendary Guardian' that joins Yuna's pilgrimage in FF10?",
-    "difficulty": "Easy",
+    "question": "In FF10, what is Auron's secret, revealed at the ruins of Zanarkand?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Wakka",
-        "correct": false
-      },
-      {
-        "text": "Auron",
+        "text": "He is an unsent",
         "correct": true
       },
       {
-        "text": "Kimahri",
+        "text": "He is a fayth",
         "correct": false
       },
       {
-        "text": "Braska",
+        "text": "He is a summoner",
+        "correct": false
+      },
+      {
+        "text": "He is Sin's creator",
         "correct": false
       }
     ]
@@ -486,20 +486,20 @@
     ]
   },
   {
-    "question": "In Stargate SG-1, what is the name of the race that created the Stargates?",
-    "difficulty": "Easy",
+    "question": "In Stargate SG-1, the Ancients were originally known by what name?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "The Goa'uld",
+        "text": "The Alterans",
+        "correct": true
+      },
+      {
+        "text": "The Ori",
         "correct": false
       },
       {
         "text": "The Asgard",
         "correct": false
-      },
-      {
-        "text": "The Ancients",
-        "correct": true
       },
       {
         "text": "The Nox",
@@ -508,46 +508,46 @@
     ]
   },
   {
-    "question": "What is the name of the home world of the Wookiees in Star Wars?",
-    "difficulty": "Easy",
+    "question": "In which Star Wars film does Kashyyyk, home of the Wookiees, first appear on the big screen?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Endor",
-        "correct": false
-      },
-      {
-        "text": "Kashyyyk",
+        "text": "Revenge of the Sith",
         "correct": true
       },
       {
-        "text": "Felucia",
+        "text": "Attack of the Clones",
         "correct": false
       },
       {
-        "text": "Geonosis",
+        "text": "Return of the Jedi",
+        "correct": false
+      },
+      {
+        "text": "The Force Awakens",
         "correct": false
       }
     ]
   },
   {
-    "question": "In Star Trek: TNG, which species is governed by the 'Rules of Acquisition'?",
-    "difficulty": "Easy",
+    "question": "In Star Trek, how many Rules of Acquisition are there in total by the 2370s?",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "The Klingons",
-        "correct": false
-      },
-      {
-        "text": "The Cardassians",
-        "correct": false
-      },
-      {
-        "text": "The Romulans",
-        "correct": false
-      },
-      {
-        "text": "The Ferengi",
+        "text": "285",
         "correct": true
+      },
+      {
+        "text": "173",
+        "correct": false
+      },
+      {
+        "text": "47",
+        "correct": false
+      },
+      {
+        "text": "312",
+        "correct": false
       }
     ]
   },
@@ -685,23 +685,23 @@
     ]
   },
   {
-    "question": "In Star Trek, what is the 'Prime Directive'?",
-    "difficulty": "Easy",
+    "question": "In Star Trek, the Prime Directive is formally known as Starfleet General Order what?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Always protect the Captain",
-        "correct": false
-      },
-      {
-        "text": "Non-interference with developing civilizations",
+        "text": "General Order 1",
         "correct": true
       },
       {
-        "text": "To seek out new life",
+        "text": "General Order 7",
         "correct": false
       },
       {
-        "text": "The requirement to share technology",
+        "text": "General Order 24",
+        "correct": false
+      },
+      {
+        "text": "General Order 12",
         "correct": false
       }
     ]
@@ -796,23 +796,23 @@
     ]
   },
   {
-    "question": "In Stargate SG-1, Teal'c was the First Prime of which System Lord?",
-    "difficulty": "Easy",
+    "question": "In Stargate SG-1, on which planet does Teal'c first turn against Apophis and join SG-1?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Ba'al",
-        "correct": false
-      },
-      {
-        "text": "Ra",
-        "correct": false
-      },
-      {
-        "text": "Apophis",
+        "text": "Chulak",
         "correct": true
       },
       {
-        "text": "Anubis",
+        "text": "Abydos",
+        "correct": false
+      },
+      {
+        "text": "Dakara",
+        "correct": false
+      },
+      {
+        "text": "P3X-774",
         "correct": false
       }
     ]
@@ -862,23 +862,23 @@
     ]
   },
   {
-    "question": "In The Dresden Files, what is the name of the spirit of intellect that lives in a skull in Harry's basement?",
-    "difficulty": "Easy",
+    "question": "In The Dresden Files, who owned Bob's skull immediately before Harry Dresden?",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Mab",
-        "correct": false
-      },
-      {
-        "text": "Bob",
+        "text": "Justin DuMorne",
         "correct": true
       },
       {
-        "text": "Mouse",
+        "text": "Heinrich Kemmler",
         "correct": false
       },
       {
-        "text": "Thomas",
+        "text": "Ebenezar McCoy",
+        "correct": false
+      },
+      {
+        "text": "Simon Pietrovich",
         "correct": false
       }
     ]
@@ -950,45 +950,45 @@
     ]
   },
   {
-    "question": "What is the name of Harry Dresden's large, grey, temple dog?",
-    "difficulty": "Easy",
+    "question": "In The Dresden Files, Mouse is a temple dog — what breed does he most resemble?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Mister",
-        "correct": false
-      },
-      {
-        "text": "Blue",
-        "correct": false
-      },
-      {
-        "text": "Mouse",
+        "text": "Tibetan Mastiff",
         "correct": true
       },
       {
-        "text": "Cerberus",
+        "text": "Great Dane",
+        "correct": false
+      },
+      {
+        "text": "Irish Wolfhound",
+        "correct": false
+      },
+      {
+        "text": "Caucasian Shepherd",
         "correct": false
       }
     ]
   },
   {
-    "question": "In the 'Magician' books, which alien world is connected to Midkemia via the Rift?",
-    "difficulty": "Easy",
+    "question": "In Magician, Pug and Macros the Black work together at the end of the war to do what?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Kelewan",
+        "text": "Close the rift between Midkemia and Kelewan",
         "correct": true
       },
       {
-        "text": "Novindus",
+        "text": "Open a second rift",
         "correct": false
       },
       {
-        "text": "Tsurani",
+        "text": "Destroy Kelewan",
         "correct": false
       },
       {
-        "text": "Dasati",
+        "text": "Summon the Valheru",
         "correct": false
       }
     ]
@@ -1126,42 +1126,42 @@
     ]
   },
   {
-    "question": "In Fullmetal Alchemist, what is the 'First Law of Equivalent Exchange'?",
-    "difficulty": "Easy",
+    "question": "In Fullmetal Alchemist, who were Edward and Alphonse trying to bring back when they attempted human transmutation?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Humankind cannot gain anything without first giving something in return",
+        "text": "Their mother, Trisha Elric",
         "correct": true
       },
       {
-        "text": "Soul for a soul",
+        "text": "Their father, Van Hohenheim",
         "correct": false
       },
       {
-        "text": "Energy cannot be created or destroyed",
+        "text": "Their teacher, Izumi Curtis",
         "correct": false
       },
       {
-        "text": "Nothing is true, everything is permitted",
+        "text": "Nina Tucker",
         "correct": false
       }
     ]
   },
   {
-    "question": "In Chobits, what is the name of the 'Persocom' found in the trash by Hideki?",
-    "difficulty": "Easy",
+    "question": "In Chobits, what was Chii's original name before Hideki found her?",
+    "difficulty": "Medium",
     "answers": [
+      {
+        "text": "Elda",
+        "correct": true
+      },
       {
         "text": "Freya",
         "correct": false
       },
       {
-        "text": "Sumomo",
+        "text": "Yuzuki",
         "correct": false
-      },
-      {
-        "text": "Chii",
-        "correct": true
       },
       {
         "text": "Kotoko",
@@ -1192,42 +1192,42 @@
     ]
   },
   {
-    "question": "In Code Geass, what is Lelouch's secret identity as the leader of the Black Knights?",
-    "difficulty": "Easy",
+    "question": "In Code Geass, what is Lelouch's full birth name?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "L.L.",
-        "correct": false
-      },
-      {
-        "text": "Zero",
+        "text": "Lelouch vi Britannia",
         "correct": true
       },
       {
-        "text": "Knight of Seven",
+        "text": "Lelouch Lamperouge",
         "correct": false
       },
       {
-        "text": "The Emperor",
+        "text": "Lelouch Ashford",
+        "correct": false
+      },
+      {
+        "text": "Lelouch Kururugi",
         "correct": false
       }
     ]
   },
   {
-    "question": "In Death Note, what is the name of the Shinigami who loves apples and follows Light?",
-    "difficulty": "Easy",
+    "question": "In Death Note, which Shinigami gave Misa Amane her Death Note?",
+    "difficulty": "Medium",
     "answers": [
       {
         "text": "Rem",
+        "correct": true
+      },
+      {
+        "text": "Ryuk",
         "correct": false
       },
       {
         "text": "Gelus",
         "correct": false
-      },
-      {
-        "text": "Ryuk",
-        "correct": true
       },
       {
         "text": "Sidoh",
@@ -1280,23 +1280,23 @@
     ]
   },
   {
-    "question": "In Toradora!, what is Taiga Aisaka's nickname due to her short stature and fierce temper?",
-    "difficulty": "Easy",
+    "question": "In Toradora!, Taiga claims to be 145 cm tall — but how tall is she really?",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "The Little Tiger",
-        "correct": false
-      },
-      {
-        "text": "The Palmtop Tiger",
+        "text": "143.6 cm",
         "correct": true
       },
       {
-        "text": "Tiger-chan",
+        "text": "145 cm",
         "correct": false
       },
       {
-        "text": "The Pocket Beast",
+        "text": "150 cm",
+        "correct": false
+      },
+      {
+        "text": "138 cm",
         "correct": false
       }
     ]
@@ -1324,45 +1324,45 @@
     ]
   },
   {
-    "question": "In Naruto, who was the sensei of Team 7 (Naruto, Sasuke, and Sakura)?",
-    "difficulty": "Easy",
+    "question": "In Naruto, Kakashi is said to have copied how many jutsu with his Sharingan?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Jiraiya",
-        "correct": false
-      },
-      {
-        "text": "Iruka Umino",
-        "correct": false
-      },
-      {
-        "text": "Kakashi Hatake",
+        "text": "Over 1,000",
         "correct": true
       },
       {
-        "text": "Might Guy",
+        "text": "Over 100",
+        "correct": false
+      },
+      {
+        "text": "Over 10,000",
+        "correct": false
+      },
+      {
+        "text": "Exactly 500",
         "correct": false
       }
     ]
   },
   {
-    "question": "In One Piece, what is the name of the skeleton musician who ate the Revive-Revive Fruit?",
-    "difficulty": "Easy",
+    "question": "In One Piece, what is Brook's stage name / epithet after the timeskip?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Laboon",
-        "correct": false
-      },
-      {
-        "text": "Brook",
+        "text": "Soul King",
         "correct": true
       },
       {
-        "text": "Franky",
+        "text": "Humming Brook",
         "correct": false
       },
       {
-        "text": "Jinbe",
+        "text": "Gentleman Skeleton",
+        "correct": false
+      },
+      {
+        "text": "Dead Bones",
         "correct": false
       }
     ]
@@ -1390,67 +1390,67 @@
     ]
   },
   {
-    "question": "In A Certain Magical Index, what is the name of Touma Kamijou's unique right hand ability?",
-    "difficulty": "Easy",
+    "question": "In A Certain Magical Index, which character is known as the \"Railgun\" — the third-ranked Level 5 esper?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Imagine Breaker",
+        "text": "Mikoto Misaka",
         "correct": true
       },
       {
-        "text": "Railgun",
+        "text": "Accelerator",
         "correct": false
       },
       {
-        "text": "Vector Transformation",
+        "text": "Shirai Kuroko",
         "correct": false
       },
       {
-        "text": "Meltdowner",
+        "text": "Index",
         "correct": false
       }
     ]
   },
   {
-    "question": "In Gurren Lagann, what is the name of the drill that Simon uses to pilot Lagann?",
-    "difficulty": "Easy",
+    "question": "In Gurren Lagann, what does Simon's Core Drill let him do?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "The Giga Drill",
-        "correct": false
-      },
-      {
-        "text": "The Core Drill",
+        "text": "Activate and pilot the Gunman Lagann",
         "correct": true
       },
       {
-        "text": "The Spiral Drill",
+        "text": "Fire the Giga Drill Breaker",
         "correct": false
       },
       {
-        "text": "The Heaven Piercer",
+        "text": "Summon Spiral energy",
+        "correct": false
+      },
+      {
+        "text": "Open the Anti-Spiral dimension",
         "correct": false
       }
     ]
   },
   {
-    "question": "In Tsubasa Reservoir Chronicle, the feathers they are collecting represent Sakura's...",
-    "difficulty": "Easy",
+    "question": "In Tsubasa Reservoir Chronicle, what price did Syaoran pay the Dimensional Witch Yūko to travel between worlds?",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Magic powers",
-        "correct": false
-      },
-      {
-        "text": "Memories",
+        "text": "Sakura's memories of him",
         "correct": true
       },
       {
-        "text": "Life force",
+        "text": "His sword Ginryū",
         "correct": false
       },
       {
-        "text": "Emotions",
+        "text": "His right eye",
+        "correct": false
+      },
+      {
+        "text": "His magic",
         "correct": false
       }
     ]
@@ -1522,23 +1522,23 @@
     ]
   },
   {
-    "question": "In Fullmetal Alchemist, what is the forbidden act that Edward and Alphonse attempted?",
-    "difficulty": "Easy",
+    "question": "In Fullmetal Alchemist, what did Edward lose in the failed human transmutation — before sacrificing his arm to save Alphonse?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Gold Transmutation",
-        "correct": false
-      },
-      {
-        "text": "Human Transmutation",
+        "text": "His left leg",
         "correct": true
       },
       {
-        "text": "Soul Binding",
+        "text": "His right arm",
         "correct": false
       },
       {
-        "text": "Chimera Creation",
+        "text": "His eyesight",
+        "correct": false
+      },
+      {
+        "text": "His voice",
         "correct": false
       }
     ]
@@ -1566,23 +1566,23 @@
     ]
   },
   {
-    "question": "In Gurren Lagann, what is Kamina's catchphrase about Simon?",
-    "difficulty": "Easy",
+    "question": "In Gurren Lagann, Kamina's famous \"believe in yourself\" pep talk is aimed at whom?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Believe in me!",
-        "correct": false
-      },
-      {
-        "text": "Believe in the you that believes in yourself!",
+        "text": "Simon",
         "correct": true
       },
       {
-        "text": "Just do it!",
+        "text": "Yoko",
         "correct": false
       },
       {
-        "text": "Row row fight the power!",
+        "text": "Kittan",
+        "correct": false
+      },
+      {
+        "text": "Viral",
         "correct": false
       }
     ]
@@ -1610,23 +1610,23 @@
     ]
   },
   {
-    "question": "In Toradora!, what is Ryuuji's obsession because of his scary eyes?",
-    "difficulty": "Easy",
+    "question": "In Toradora!, what does Taiga call Ryuuji — treating him like her pet?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Cooking",
-        "correct": false
-      },
-      {
-        "text": "Cleaning",
+        "text": "Her dog",
         "correct": true
       },
       {
-        "text": "Sewing",
+        "text": "Her cat",
         "correct": false
       },
       {
-        "text": "Gardening",
+        "text": "Her dragon",
+        "correct": false
+      },
+      {
+        "text": "Her servant",
         "correct": false
       }
     ]
@@ -1654,45 +1654,45 @@
     ]
   },
   {
-    "question": "In D.Gray-man, who is the creator of the Akuma and the main antagonist?",
-    "difficulty": "Easy",
+    "question": "In D.Gray-man, an Akuma is created by binding what to a mechanical skeleton?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Tyki Mikk",
-        "correct": false
-      },
-      {
-        "text": "The Earl of Millennium",
+        "text": "The soul of a dead loved one",
         "correct": true
       },
       {
-        "text": "Road Kamelot",
+        "text": "A fragment of Innocence",
         "correct": false
       },
       {
-        "text": "Mana Walker",
+        "text": "A Noah's memory",
+        "correct": false
+      },
+      {
+        "text": "A demon's heart",
         "correct": false
       }
     ]
   },
   {
-    "question": "In Code Geass, what is the power of Lelouch's Geass?",
-    "difficulty": "Easy",
+    "question": "In Code Geass, what is the main limitation of Lelouch's Geass?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "The Power of Absolute Obedience",
+        "text": "It can only be used once on each person",
         "correct": true
       },
       {
-        "text": "The Power of Telepathy",
+        "text": "It only works on Britannians",
         "correct": false
       },
       {
-        "text": "The Power of Time Manipulation",
+        "text": "It drains his life each use",
         "correct": false
       },
       {
-        "text": "The Power of Memory Erasure",
+        "text": "It needs physical contact",
         "correct": false
       }
     ]
@@ -1808,23 +1808,23 @@
     ]
   },
   {
-    "question": "In xxxHolic, what animal is Mokona Modoki based on?",
-    "difficulty": "Easy",
+    "question": "In xxxHolic, Mokona's full name is Mokona Modoki — what does \"Modoki\" mean?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "A cat",
-        "correct": false
-      },
-      {
-        "text": "A rabbit/manju bun",
+        "text": "Imitation",
         "correct": true
       },
       {
-        "text": "A dog",
+        "text": "Guardian",
         "correct": false
       },
       {
-        "text": "A fox",
+        "text": "Traveller",
+        "correct": false
+      },
+      {
+        "text": "Rabbit",
         "correct": false
       }
     ]
@@ -2924,23 +2924,23 @@
     ]
   },
   {
-    "question": "In Star Trek, what is the name of the traditional Klingon bladed weapon with three points of contact?",
-    "difficulty": "Easy",
+    "question": "In Star Trek, who forged the first bat'leth, the Sword of Kahless?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Bat'leth",
+        "text": "Kahless the Unforgettable",
         "correct": true
       },
       {
-        "text": "Mek'leth",
+        "text": "Worf",
         "correct": false
       },
       {
-        "text": "D'k tahg",
+        "text": "Martok",
         "correct": false
       },
       {
-        "text": "Gin'tak",
+        "text": "Chancellor Gowron",
         "correct": false
       }
     ]
@@ -3084,23 +3084,23 @@
     ]
   },
   {
-    "question": "In Fate/Stay Night, what is the true identity of the Servant 'Archer' from the Fifth Holy Grail War?",
-    "difficulty": "Easy",
+    "question": "In Fate/stay night, what is Archer's Noble Phantasm — the Reality Marble filled with endless swords?",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Gilgamesh",
-        "correct": false
-      },
-      {
-        "text": "Emiya Shirou (Future Self)",
+        "text": "Unlimited Blade Works",
         "correct": true
       },
       {
-        "text": "Cu Chulainn",
+        "text": "Gate of Babylon",
         "correct": false
       },
       {
-        "text": "Sasaki Kojirou",
+        "text": "Gae Bolg",
+        "correct": false
+      },
+      {
+        "text": "Excalibur",
         "correct": false
       }
     ]
@@ -3128,23 +3128,23 @@
     ]
   },
   {
-    "question": "Which 2000-2010 anime series features a group of teenagers using 'Evokers' to summon their inner Personas?",
-    "difficulty": "Easy",
+    "question": "In Persona 3, what do the members of SEES use to summon their Personas?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Persona 4: The Animation",
-        "correct": false
-      },
-      {
-        "text": "Persona 3 The Movie",
-        "correct": false
-      },
-      {
-        "text": "Persona: Trinity Soul",
+        "text": "An Evoker — a gun-shaped device",
         "correct": true
       },
       {
-        "text": "Darker than Black",
+        "text": "A tarot card",
+        "correct": false
+      },
+      {
+        "text": "A mask",
+        "correct": false
+      },
+      {
+        "text": "A crystal",
         "correct": false
       }
     ]
@@ -3240,23 +3240,23 @@
     ]
   },
   {
-    "question": "In Final Fantasy XIV: A Realm Reborn, what is the name of the elite group of mercenaries led by Minfilia Warde?",
-    "difficulty": "Easy",
+    "question": "In FFXIV: A Realm Reborn, what title does Minfilia Warde hold within the Scions of the Seventh Dawn?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "The Scions of the Seventh Dawn",
+        "text": "The Antecedent",
         "correct": true
       },
       {
-        "text": "The Immortal Flames",
+        "text": "The Archon",
         "correct": false
       },
       {
-        "text": "The Maelstrom",
+        "text": "The Speaker",
         "correct": false
       },
       {
-        "text": "The Crystal Braves",
+        "text": "The Matron",
         "correct": false
       }
     ]
@@ -3307,23 +3307,23 @@
     ]
   },
   {
-    "question": "Which Pokémon generation introduced the 'Ability' mechanic, completely shifting the competitive landscape?",
-    "difficulty": "Easy",
+    "question": "Which Pokémon games first introduced the Ability mechanic?",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Generation II",
-        "correct": false
-      },
-      {
-        "text": "Generation III",
+        "text": "Ruby and Sapphire",
         "correct": true
       },
       {
-        "text": "Generation IV",
+        "text": "Gold and Silver",
         "correct": false
       },
       {
-        "text": "Generation V",
+        "text": "Diamond and Pearl",
+        "correct": false
+      },
+      {
+        "text": "Black and White",
         "correct": false
       }
     ]
@@ -3419,19 +3419,19 @@
     ]
   },
   {
-    "question": "In the Yu-Gi-Oh! TCG, what is the max number of copies of a 'Limited' card allowed in a standard legal Deck?",
-    "difficulty": "Easy",
+    "question": "In the Yu-Gi-Oh! TCG, how many copies of a 'Semi-Limited' card are allowed in a Deck?",
+    "difficulty": "Medium",
     "answers": [
+      {
+        "text": "2",
+        "correct": true
+      },
       {
         "text": "0",
         "correct": false
       },
       {
         "text": "1",
-        "correct": true
-      },
-      {
-        "text": "2",
         "correct": false
       },
       {
