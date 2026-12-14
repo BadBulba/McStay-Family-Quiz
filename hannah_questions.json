@@ -41,13 +41,13 @@
     ]
   },
   {
-    "question": "In Spongebob, what is the secret ingredient in a Krabby Patty?",
-    "difficulty": "Easy",
+    "question": "In SpongeBob, who is the only person who knows the combination to the safe holding the Krabby Patty secret formula?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Plankton", "correct": false },
-      { "text": "Love", "correct": false },
-      { "text": "King Neptune's Poseidon Powder", "correct": false },
-      { "text": "It is a trade secret", "correct": true }
+      { "text": "SpongeBob", "correct": true },
+      { "text": "Mr. Krabs", "correct": false },
+      { "text": "Squidward", "correct": false },
+      { "text": "Plankton", "correct": false }
     ]
   },
   {
@@ -92,13 +92,13 @@
     ]
   },
   {
-    "question": "What kind of animal is Eeyore in Winnie the Pooh?",
-    "difficulty": "Easy",
+    "question": "In Winnie the Pooh, what is Eeyore's detachable tail held on with?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "A Pig", "correct": false },
-      { "text": "A Donkey", "correct": true },
-      { "text": "A Rabbit", "correct": false },
-      { "text": "A Kangaroo", "correct": false }
+      { "text": "A drawing pin", "correct": true },
+      { "text": "A pink ribbon", "correct": false },
+      { "text": "Glue", "correct": false },
+      { "text": "A stitch", "correct": false }
     ]
   },
   {
@@ -112,23 +112,23 @@
     ]
   },
   {
-    "question": "In Lilo & Stitch, Lilo defines 'Ohana' as what?",
-    "difficulty": "Easy",
+    "question": "In Lilo & Stitch, who does Lilo first explain the meaning of 'ohana to?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Friendship", "correct": false },
-      { "text": "Family", "correct": true },
-      { "text": "Aloha", "correct": false },
-      { "text": "Love", "correct": false }
+      { "text": "Stitch", "correct": true },
+      { "text": "Nani", "correct": false },
+      { "text": "Jumba", "correct": false },
+      { "text": "David", "correct": false }
     ]
   },
   {
-    "question": "In The Conjuring, what is the last name of the real-life paranormal investigators?",
-    "difficulty": "Easy",
+    "question": "In The Conjuring, the real-life paranormal investigators are a married couple — what are their first names?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "The Lamberts", "correct": false },
-      { "text": "The Hodgsons", "correct": false },
-      { "text": "The Warrens", "correct": true },
-      { "text": "The Perrons", "correct": false }
+      { "text": "Ed and Lorraine", "correct": true },
+      { "text": "Roger and Carolyn", "correct": false },
+      { "text": "Ed and Carolyn", "correct": false },
+      { "text": "James and Lorraine", "correct": false }
     ]
   },
   {
@@ -143,13 +143,13 @@
     ]
   },
   {
-    "question": "In Animal Crossing, what do you use to dig up fossils?",
-    "difficulty": "Easy",
+    "question": "In Animal Crossing, after digging up a fossil, who must assess it before it can be donated to the museum?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "A Shovel", "correct": true },
-      { "text": "A Net", "correct": false },
-      { "text": "An Axe", "correct": false },
-      { "text": "A Vaulting Pole", "correct": false }
+      { "text": "Blathers", "correct": true },
+      { "text": "Tom Nook", "correct": false },
+      { "text": "Isabelle", "correct": false },
+      { "text": "Celeste", "correct": false }
     ]
   },
   {
@@ -163,23 +163,23 @@
     ]
   },
   {
-    "question": "In Firefly, what is the name of the ship?",
-    "difficulty": "Easy",
+    "question": "In Firefly, Serenity is what class of ship?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Enterprise", "correct": false },
-      { "text": "Serenity", "correct": true },
-      { "text": "Millennium Falcon", "correct": false },
-      { "text": "Discovery", "correct": false }
+      { "text": "Firefly-class mid-bulk transport", "correct": true },
+      { "text": "Alliance-class cruiser", "correct": false },
+      { "text": "Firefly-class gunship", "correct": false },
+      { "text": "Serenity-class freighter", "correct": false }
     ]
   },
   {
-    "question": "In Nightmare Before Christmas, Jack Skellington is known as the...",
-    "difficulty": "Easy",
+    "question": "In The Nightmare Before Christmas, what does Jack Skellington call Santa Claus?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Pumpkin King", "correct": true },
-      { "text": "Skeleton Lord", "correct": false },
-      { "text": "Ghost Master", "correct": false },
-      { "text": "Sandy Claws", "correct": false }
+      { "text": "Sandy Claws", "correct": true },
+      { "text": "Kris Kringle", "correct": false },
+      { "text": "Father Christmas", "correct": false },
+      { "text": "Saint Nick", "correct": false }
     ]
   },
   {
@@ -224,13 +224,13 @@
     ]
   },
   {
-    "question": "What color is Stitch in Disney's Lilo & Stitch?",
-    "difficulty": "Easy",
+    "question": "In Lilo & Stitch, Stitch is Jumba's genetic experiment number…?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Purple", "correct": false },
-      { "text": "Blue", "correct": true },
-      { "text": "Green", "correct": false },
-      { "text": "Red", "correct": false }
+      { "text": "626", "correct": true },
+      { "text": "625", "correct": false },
+      { "text": "627", "correct": false },
+      { "text": "624", "correct": false }
     ]
   },
   {
@@ -265,13 +265,13 @@
     ]
   },
   {
-    "question": "In Twilight, what makes the Cullens' skin sparkle in the sunlight?",
-    "difficulty": "Easy",
+    "question": "In Twilight, Edward says his skin in sunlight sparkles like what?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Glitter", "correct": false },
-      { "text": "Magic spells", "correct": false },
-      { "text": "Their diamond-like cellular structure", "correct": true },
-      { "text": "A curse", "correct": false }
+      { "text": "Thousands of tiny diamonds", "correct": true },
+      { "text": "Crystals", "correct": false },
+      { "text": "Glass", "correct": false },
+      { "text": "Pearls", "correct": false }
     ]
   },
   {
@@ -316,13 +316,13 @@
     ]
   },
   {
-    "question": "In Spongebob, where does Sandy Cheeks come from?",
-    "difficulty": "Easy",
+    "question": "In SpongeBob, what is Sandy Cheeks' first name?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "The Ocean", "correct": false },
-      { "text": "Texas", "correct": true },
-      { "text": "Florida", "correct": false },
-      { "text": "California", "correct": false }
+      { "text": "Sandra", "correct": true },
+      { "text": "Samantha", "correct": false },
+      { "text": "Sarah", "correct": false },
+      { "text": "Susan", "correct": false }
     ]
   },
   {
@@ -336,23 +336,23 @@
     ]
   },
   {
-    "question": "In Winnie the Pooh, what is Tigger's favorite thing to do?",
-    "difficulty": "Easy",
+    "question": "According to Tigger himself, what do Tiggers do best?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Eat Honey", "correct": false },
-      { "text": "Sleep", "correct": false },
       { "text": "Bounce", "correct": true },
-      { "text": "Garden", "correct": false }
+      { "text": "Pounce", "correct": false },
+      { "text": "Hop", "correct": false },
+      { "text": "Leap", "correct": false }
     ]
   },
   {
-    "question": "Which Disney movie features the song 'A Whole New World'?",
-    "difficulty": "Easy",
+    "question": "In Aladdin, who sings 'A Whole New World' during the magic carpet ride?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Aladdin", "correct": true },
-      { "text": "The Little Mermaid", "correct": false },
-      { "text": "Mulan", "correct": false },
-      { "text": "Lion King", "correct": false }
+      { "text": "Aladdin and Jasmine", "correct": true },
+      { "text": "Genie and Jasmine", "correct": false },
+      { "text": "Aladdin and the Sultan", "correct": false },
+      { "text": "Jasmine and Jafar", "correct": false }
     ]
   },
   {
@@ -377,13 +377,13 @@
     ]
   },
   {
-    "question": "In Twilight, what is Bella's father's name?",
-    "difficulty": "Easy",
+    "question": "In Twilight, Bella's father Charlie Swan is the…?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Billy", "correct": false },
-      { "text": "Charlie", "correct": true },
-      { "text": "Jacob", "correct": false },
-      { "text": "Phil", "correct": false }
+      { "text": "Chief of Police in Forks", "correct": true },
+      { "text": "Sheriff of Forks", "correct": false },
+      { "text": "Mayor of Forks", "correct": false },
+      { "text": "Doctor in Forks", "correct": false }
     ]
   },
   {
@@ -418,23 +418,23 @@
     ]
   },
   {
-    "question": "In Spongebob, what kind of house does Spongebob live in?",
-    "difficulty": "Easy",
+    "question": "In SpongeBob, what is SpongeBob's full address?",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "A Rock", "correct": false },
-      { "text": "An Easter Island Head", "correct": false },
-      { "text": "A Pineapple", "correct": true },
-      { "text": "A Shell", "correct": false }
+      { "text": "124 Conch Street, Bikini Bottom", "correct": true },
+      { "text": "120 Conch Street, Bikini Bottom", "correct": false },
+      { "text": "122 Conch Street, Bikini Bottom", "correct": false },
+      { "text": "126 Conch Street, Bikini Bottom", "correct": false }
     ]
   },
   {
-    "question": "In Firefly, what is the name of the captain played by Nathan Fillion?",
-    "difficulty": "Easy",
+    "question": "In Firefly, Malcolm Reynolds fought on the losing side of which war?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Jayne Cobb", "correct": false },
-      { "text": "Malcolm Reynolds", "correct": true },
-      { "text": "Hoban Washburne", "correct": false },
-      { "text": "Simon Tam", "correct": false }
+      { "text": "The Unification War", "correct": true },
+      { "text": "The Independence War", "correct": false },
+      { "text": "The Alliance War", "correct": false },
+      { "text": "The Border War", "correct": false }
     ]
   },
   {
@@ -448,23 +448,23 @@
     ]
   },
   {
-    "question": "In The Simpsons, what color is Marge Simpson's hair?",
-    "difficulty": "Easy",
+    "question": "In The Simpsons, Marge's blue hair is famously not her natural colour — what colour is it underneath?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Yellow", "correct": false },
-      { "text": "Blue", "correct": true },
-      { "text": "Red", "correct": false },
-      { "text": "Purple", "correct": false }
+      { "text": "Grey", "correct": true },
+      { "text": "Blonde", "correct": false },
+      { "text": "Brown", "correct": false },
+      { "text": "Black", "correct": false }
     ]
   },
   {
-    "question": "Which Supernatural brother is the youngest?",
-    "difficulty": "Easy",
+    "question": "In Supernatural, Sam and Dean discover a half-brother they never knew — what is his name?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Dean", "correct": false },
-      { "text": "Sam", "correct": true },
-      { "text": "Adam", "correct": false },
-      { "text": "Bobby", "correct": false }
+      { "text": "Adam Milligan", "correct": true },
+      { "text": "Adam Winchester", "correct": false },
+      { "text": "Adam Campbell", "correct": false },
+      { "text": "Adam Singer", "correct": false }
     ]
   },
   {
@@ -591,13 +591,13 @@
     ]
   },
   {
-    "question": "In Supernatural, what is the name of the family friend who owns the auto salvage yard?",
-    "difficulty": "Easy",
+    "question": "In Supernatural, what affectionate nickname does Bobby Singer use for Sam and Dean — even as his last word?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Bobby Singer", "correct": true },
-      { "text": "John Winchester", "correct": false },
-      { "text": "Ash", "correct": false },
-      { "text": "Ellen Harvelle", "correct": false }
+      { "text": "Idjits", "correct": true },
+      { "text": "Boyos", "correct": false },
+      { "text": "Knuckleheads", "correct": false },
+      { "text": "Dumbasses", "correct": false }
     ]
   },
   {
@@ -652,13 +652,13 @@
     ]
   },
   {
-    "question": "In Friends, what is the name of Phoebe Buffay's most famous song?",
-    "difficulty": "Easy",
+    "question": "In Friends, which of these is Phoebe Buffay's most famous song?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Stinky Dog", "correct": false },
       { "text": "Smelly Cat", "correct": true },
-      { "text": "Ugly Naked Guy", "correct": false },
-      { "text": "The Holiday Song", "correct": false }
+      { "text": "Two of Them Kissed Last Night", "correct": false },
+      { "text": "Grandma", "correct": false },
+      { "text": "The Cow in the Meadow Goes Moo", "correct": false }
     ]
   },
   {
@@ -693,13 +693,13 @@
     ]
   },
   {
-    "question": "In Beauty and the Beast, what happens to the Beast if all the rose petals fall?",
-    "difficulty": "Easy",
+    "question": "In Beauty and the Beast, by what age must the Beast learn to love and be loved, before the last rose petal falls?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "He dies", "correct": false },
-      { "text": "He stays a beast forever", "correct": true },
-      { "text": "He loses his castle", "correct": false },
-      { "text": "He becomes a statue", "correct": false }
+      { "text": "21", "correct": true },
+      { "text": "18", "correct": false },
+      { "text": "25", "correct": false },
+      { "text": "30", "correct": false }
     ]
   },
   {
@@ -724,13 +724,13 @@
     ]
   },
   {
-    "question": "In Firefly, what is the nickname of the ship's pilot, Hoban Washburne?",
-    "difficulty": "Easy",
+    "question": "In Firefly, Wash's wife — the ship's first mate — is…?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Wash", "correct": true },
-      { "text": "Captain", "correct": false },
-      { "text": "Leaf", "correct": false },
-      { "text": "Wind", "correct": false }
+      { "text": "Zoe Washburne", "correct": true },
+      { "text": "Inara Serra", "correct": false },
+      { "text": "Kaylee Frye", "correct": false },
+      { "text": "River Tam", "correct": false }
     ]
   },
   {
@@ -754,13 +754,13 @@
     ]
   },
   {
-    "question": "In Spongebob, what is the name of Spongebob's pet snail?",
-    "difficulty": "Easy",
+    "question": "In SpongeBob, Gary the Snail's full name is…?",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Rocky", "correct": false },
-      { "text": "Snellie", "correct": false },
-      { "text": "Gary", "correct": true },
-      { "text": "Larry", "correct": false }
+      { "text": "Garold Wilson Jr.", "correct": true },
+      { "text": "Gary Wilson Sr.", "correct": false },
+      { "text": "Gerald Wilson Jr.", "correct": false },
+      { "text": "Garold Star", "correct": false }
     ]
   },
   {
@@ -805,23 +805,23 @@
     ]
   },
   {
-    "question": "In Winnie the Pooh, which character is very organized and loves his garden?",
-    "difficulty": "Easy",
+    "question": "In Winnie the Pooh, what vegetable is Rabbit most famous for growing in his garden?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Piglet", "correct": false },
-      { "text": "Owl", "correct": false },
-      { "text": "Rabbit", "correct": true },
-      { "text": "Tigger", "correct": false }
+      { "text": "Carrots", "correct": true },
+      { "text": "Lettuce", "correct": false },
+      { "text": "Cabbage", "correct": false },
+      { "text": "Pumpkins", "correct": false }
     ]
   },
   {
-    "question": "In The Simpsons, what is the name of the clown who hosts a TV show?",
-    "difficulty": "Easy",
+    "question": "In The Simpsons, what is Krusty the Clown's real first name?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Krusty", "correct": true },
-      { "text": "Sideshow Bob", "correct": false },
-      { "text": "Giggles", "correct": false },
-      { "text": "Itchy", "correct": false }
+      { "text": "Herschel", "correct": true },
+      { "text": "Herman", "correct": false },
+      { "text": "Harold", "correct": false },
+      { "text": "Herbert", "correct": false }
     ]
   },
   {
@@ -856,13 +856,13 @@
     ]
   },
   {
-    "question": "In Animal Crossing, what do you collect to pay off your home loan?",
-    "difficulty": "Easy",
+    "question": "In Animal Crossing, who do you pay your home loan to?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Coins", "correct": false },
-      { "text": "Bells", "correct": true },
-      { "text": "Nook Miles", "correct": false },
-      { "text": "Stars", "correct": false }
+      { "text": "Tom Nook", "correct": true },
+      { "text": "Isabelle", "correct": false },
+      { "text": "Timmy and Tommy", "correct": false },
+      { "text": "Blathers", "correct": false }
     ]
   },
   {
@@ -876,13 +876,13 @@
     ]
   },
   {
-    "question": "In Spongebob, who lives in a rock?",
-    "difficulty": "Easy",
+    "question": "In SpongeBob, what are the first names of Patrick Star's parents (in the original series)?",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Squidward", "correct": false },
-      { "text": "Mr. Krabs", "correct": false },
-      { "text": "Patrick Star", "correct": true },
-      { "text": "Gary", "correct": false }
+      { "text": "Herb and Margie", "correct": true },
+      { "text": "Cecil and Bunny", "correct": false },
+      { "text": "Marty and Janet", "correct": false },
+      { "text": "Harold and Margaret", "correct": false }
     ]
   },
   {
@@ -938,13 +938,13 @@
     ]
   },
   {
-    "question": "In Winnie the Pooh, what is the name of the human boy who visits the woods?",
-    "difficulty": "Easy",
+    "question": "In Winnie the Pooh, the boy Christopher Robin was named after A. A. Milne's real son — what was the real boy's full name?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Christopher Robin", "correct": true },
-      { "text": "Arthur", "correct": false },
-      { "text": "John", "correct": false },
-      { "text": "Peter", "correct": false }
+      { "text": "Christopher Robin Milne", "correct": true },
+      { "text": "Christopher Alan Milne", "correct": false },
+      { "text": "Robin Christopher Milne", "correct": false },
+      { "text": "Christopher Robert Milne", "correct": false }
     ]
   },
   {
@@ -958,13 +958,13 @@
     ]
   },
   {
-    "question": "In The Sims 3, what happens to a Sim who stays in the sun too long without protection?",
-    "difficulty": "Easy",
+    "question": "In The Sims 3, sunburns were introduced by which expansion pack?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "They turn into a Vampire", "correct": false },
-      { "text": "They get a Sunburn", "correct": true },
-      { "text": "They melt", "correct": false },
-      { "text": "They turn orange", "correct": false }
+      { "text": "Seasons", "correct": true },
+      { "text": "Island Paradise", "correct": false },
+      { "text": "Late Night", "correct": false },
+      { "text": "University Life", "correct": false }
     ]
   },
   {
