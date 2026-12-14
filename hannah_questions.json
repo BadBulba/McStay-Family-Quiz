@@ -71,14 +71,14 @@
     ]
   },
   {
-    "question": "Identify the coffee shop where the Friends gang always hangs out!",
+    "question": "The coffee shop in this image is where the *Friends* gang always hangs out — and where Rachel worked as a waitress. Who is its manager?",
     "imageSrc": "images/CentralPerk.jpg",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Monk's Diner", "correct": false },
-      { "text": "The Cheesecake Factory", "correct": false },
-      { "text": "Central Perk", "correct": true },
-      { "text": "Luke's Diner", "correct": false }
+      { "text": "Terry", "correct": false },
+      { "text": "Gunther", "correct": true },
+      { "text": "Rachel Green", "correct": false },
+      { "text": "Joey Tribbiani", "correct": false }
     ]
   },
   {
@@ -234,14 +234,14 @@
     ]
   },
   {
-    "question": "Identify this silhouette from Halloween Town!",
+    "question": "The silhouette in this image is the Pumpkin King of Halloween Town, who tries to take over Christmas. What is his title?",
     "imageSrc": "images/JackSkellington.jpg",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "The Grinch", "correct": false },
-      { "text": "Oogie Boogie", "correct": false },
-      { "text": "Jack Skellington", "correct": true },
-      { "text": "Zero", "correct": false }
+      { "text": "The Skeleton King", "correct": false },
+      { "text": "The Ghost King", "correct": false },
+      { "text": "The Pumpkin King", "correct": true },
+      { "text": "The Halloween King", "correct": false }
     ]
   },
   {
@@ -305,14 +305,14 @@
     ]
   },
   {
-    "question": "Identify this house from The Simpsons!",
+    "question": "The house in this image is the Simpson family home in Springfield. What is its full address?",
     "imageSrc": "images/SimpsonHouse.jpg",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "The Griffin House", "correct": false },
+      { "text": "744 Evergreen Terrace", "correct": false },
+      { "text": "723 Evergreen Terrace", "correct": false },
       { "text": "742 Evergreen Terrace", "correct": true },
-      { "text": "The Flanders House", "correct": false },
-      { "text": "123 Fake Street", "correct": false }
+      { "text": "1094 Evergreen Terrace", "correct": false }
     ]
   },
   {
@@ -366,14 +366,14 @@
     ]
   },
   {
-    "question": "Identify this fashion star!",
+    "question": "The fashion star in this image travels with a talking cat companion called Momo. In which game does she star?",
     "imageSrc": "images/NikkiIcon.jpg",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Barbie", "correct": false },
-      { "text": "Nikki", "correct": true },
-      { "text": "Momo", "correct": false },
-      { "text": "Peach", "correct": false }
+      { "text": "*Barbie Dreamhouse Adventures*", "correct": false },
+      { "text": "Infinity Nikki", "correct": true },
+      { "text": "*Love Nikki — Dress Up Queen*", "correct": false },
+      { "text": "*Shining Nikki*", "correct": false }
     ]
   },
   {
@@ -570,14 +570,14 @@
     ]
   },
   {
-    "question": "Identify this Spongebob character's home!",
+    "question": "The rock in this image is Patrick Star's home in Bikini Bottom. What is its address?",
     "imageSrc": "images/PatrickRock.jpg",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Squidward's House", "correct": false },
-      { "text": "Spongebob's House", "correct": false },
-      { "text": "Patrick's Rock", "correct": true },
-      { "text": "Sandy's Dome", "correct": false }
+      { "text": "124 Conch Street", "correct": false },
+      { "text": "122 Conch Street", "correct": false },
+      { "text": "120 Conch Street", "correct": true },
+      { "text": "118 Conch Street", "correct": false }
     ]
   },
   {
@@ -621,14 +621,14 @@
     ]
   },
   {
-    "question": "Identify this Simpson family pet!",
+    "question": "The dog in this image was adopted by Homer and Bart after he finished last in a race on Christmas Eve. What breed is he?",
     "imageSrc": "images/SantaLittleHelper.jpg",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Snowball II", "correct": false },
-      { "text": "Santa's Little Helper", "correct": true },
-      { "text": "Laddie", "correct": false },
-      { "text": "Brian", "correct": false }
+      { "text": "Rough Collie", "correct": false },
+      { "text": "Greyhound", "correct": true },
+      { "text": "Whippet", "correct": false },
+      { "text": "Dalmatian", "correct": false }
     ]
   },
   {
@@ -672,14 +672,14 @@
     ]
   },
   {
-    "question": "Identify this Animal Crossing building!",
+    "question": "The shop in this image is Nook's Cranny. In *Animal Crossing: New Horizons*, who runs it?",
     "imageSrc": "images/NookCranny.jpg",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Museum", "correct": false },
-      { "text": "Able Sisters", "correct": false },
-      { "text": "Nook's Cranny", "correct": true },
-      { "text": "Resident Services", "correct": false }
+      { "text": "Tom Nook", "correct": false },
+      { "text": "Isabelle", "correct": false },
+      { "text": "Timmy and Tommy", "correct": true },
+      { "text": "Blathers", "correct": false }
     ]
   },
   {
@@ -927,14 +927,14 @@
     ]
   },
   {
-    "question": "Identify this Supernatural vehicle!",
+    "question": "The car in this image is Dean Winchester's 'Metallicar' in *Supernatural*, built in Janesville, Wisconsin on 24 April 1967. What model year is it?",
     "imageSrc": "images/Impala.jpg",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Ford Mustang", "correct": false },
-      { "text": "Chevy Impala", "correct": true },
-      { "text": "Dodge Charger", "correct": false },
-      { "text": "Plymouth Barracuda", "correct": false }
+      { "text": "1965 Chevrolet Impala", "correct": false },
+      { "text": "1966 Chevrolet Impala", "correct": false },
+      { "text": "1967 Chevrolet Impala", "correct": true },
+      { "text": "1969 Chevrolet Impala", "correct": false }
     ]
   },
   {
@@ -978,14 +978,14 @@
     ]
   },
   {
-    "question": "Identify this Disney Princess item!",
+    "question": "The rose in this image is enchanted — it blooms until the Beast's 21st year, and if the last petal falls before he learns to love and be loved, he stays a beast for ever. What must happen before the last petal falls?",
     "imageSrc": "images/RoseJar.jpg",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Snow White's Apple", "correct": false },
-      { "text": "Cinderella's Slipper", "correct": false },
-      { "text": "The Enchanted Rose", "correct": true },
-      { "text": "Ariel's Dinglehopper", "correct": false }
+      { "text": "He must find the magic mirror", "correct": false },
+      { "text": "He must learn to love another and earn her love in return", "correct": true },
+      { "text": "He must leave the castle", "correct": false },
+      { "text": "He must defeat Gaston", "correct": false }
     ]
   },
   {
@@ -1201,14 +1201,14 @@
     ]
   },
   {
-    "question": "Identify this ancient magical book asset from 'The Mummy'!",
+    "question": "In *The Mummy* (1999), Evelyn reads aloud from the book in this image. What does reading from it accidentally do?",
     "imageSrc": "images/BookOfTheDead.png",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "The Book of Amun-Ra", "correct": false },
-      { "text": "The Book of the Dead", "correct": true },
-      { "text": "The Scroll of Thoth", "correct": false },
-      { "text": "The Eye of Osiris", "correct": false }
+      { "text": "It opens a secret treasure chamber", "correct": false },
+      { "text": "It wakes the mummified Imhotep", "correct": true },
+      { "text": "It summons the Book of Amun-Ra", "correct": false },
+      { "text": "It turns the reader to stone", "correct": false }
     ]
   },
   {
