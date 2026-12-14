@@ -1,12 +1,12 @@
 [
   {
-    "question": "In James Bond, what is 007's signature drink order?",
-    "difficulty": "Easy",
+    "question": "In *Casino Royale*, what is the name of the martini Bond invents and names after his love interest?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Gin and Tonic, stirred", "correct": false },
-      { "text": "Vesper Martini, shaken not stirred", "correct": true },
-      { "text": "Old Fashioned", "correct": false },
-      { "text": "Champagne on ice", "correct": false }
+      { "text": "Vesper Martini", "correct": true },
+      { "text": "Vodka Martini", "correct": false },
+      { "text": "Dry Martini", "correct": false },
+      { "text": "Gibson", "correct": false }
     ]
   },
   {
@@ -20,23 +20,23 @@
     ]
   },
   {
-    "question": "In the original Sabrina (1954), which actress played the title role of Sabrina Fairchild?",
-    "difficulty": "Easy",
+    "question": "In *Sabrina* (1954), which actor plays Linus Larrabee, the older brother who ends up wooing Sabrina himself?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Grace Kelly", "correct": false },
-      { "text": "Audrey Hepburn", "correct": true },
-      { "text": "Elizabeth Taylor", "correct": false },
-      { "text": "Marilyn Monroe", "correct": false }
+      { "text": "Humphrey Bogart", "correct": true },
+      { "text": "Cary Grant", "correct": false },
+      { "text": "William Holden", "correct": false },
+      { "text": "Gary Cooper", "correct": false }
     ]
   },
   {
-    "question": "In National Treasure, where is the map hidden that Ben Gates is looking for?",
-    "difficulty": "Easy",
+    "question": "In *National Treasure*, in which city does Ben Gates steal the Declaration of Independence?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "On the back of the Declaration of Independence", "correct": true },
-      { "text": "Inside the Liberty Bell", "correct": false },
-      { "text": "Under the Lincoln Memorial", "correct": false },
-      { "text": "In the Resolute Desk", "correct": false }
+      { "text": "Washington, D.C.", "correct": true },
+      { "text": "Philadelphia", "correct": false },
+      { "text": "Boston", "correct": false },
+      { "text": "New York", "correct": false }
     ]
   },
   {
@@ -51,13 +51,13 @@
     ]
   },
   {
-    "question": "In Miracle on 34th Street, what is the name of the man who claims to be the real Santa Claus?",
-    "difficulty": "Easy",
+    "question": "In which year was the original *Miracle on 34th Street* released?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Kris Kringle", "correct": true },
-      { "text": "Nicholas St. North", "correct": false },
-      { "text": "Fred Gailey", "correct": false },
-      { "text": "Arthur Claus", "correct": false }
+      { "text": "1947", "correct": true },
+      { "text": "1939", "correct": false },
+      { "text": "1951", "correct": false },
+      { "text": "1954", "correct": false }
     ]
   },
   {
@@ -71,13 +71,13 @@
     ]
   },
   {
-    "question": "In Disney's Robin Hood, what kind of animal is Robin Hood?",
-    "difficulty": "Easy",
+    "question": "In Disney's *Robin Hood* (1973), who voices Robin Hood?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "A Bear", "correct": false },
-      { "text": "A Badger", "correct": false },
-      { "text": "A Fox", "correct": true },
-      { "text": "A Lion", "correct": false }
+      { "text": "Brian Bedford", "correct": true },
+      { "text": "Phil Harris", "correct": false },
+      { "text": "Peter Ustinov", "correct": false },
+      { "text": "Roger Miller", "correct": false }
     ]
   },
   {
@@ -92,23 +92,23 @@
     ]
   },
   {
-    "question": "In Hercule Poirot (David Suchet series), what does Poirot call his 'little grey cells'?",
-    "difficulty": "Easy",
+    "question": "In the Poirot stories, who is Poirot's best friend and chronicler — his equivalent of Dr Watson?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "His muscles", "correct": false },
-      { "text": "His brain", "correct": true },
-      { "text": "His eyes", "correct": false },
-      { "text": "His intuition", "correct": false }
+      { "text": "Captain Hastings", "correct": true },
+      { "text": "Inspector Japp", "correct": false },
+      { "text": "Colonel Race", "correct": false },
+      { "text": "Ariadne Oliver", "correct": false }
     ]
   },
   {
-    "question": "Crossword Clue: A 4-letter word for 'a performance in an opera' (starts with A).",
-    "difficulty": "Easy",
+    "question": "Crossword Clue: A 7-letter word for 'Poirot's homeland' (starts with B).",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Song", "correct": false },
-      { "text": "Solo", "correct": false },
-      { "text": "Aria", "correct": true },
-      { "text": "Acts", "correct": false }
+      { "text": "Belgium", "correct": true },
+      { "text": "Britain", "correct": false },
+      { "text": "Bavaria", "correct": false },
+      { "text": "Bermuda", "correct": false }
     ]
   },
   {
@@ -122,13 +122,13 @@
     ]
   },
   {
-    "question": "In Basil the Great Mouse Detective, who is Basil’s arch-nemesis?",
-    "difficulty": "Easy",
+    "question": "In which year was *The Great Mouse Detective* released?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Professor Ratigan", "correct": true },
-      { "text": "Fidget", "correct": false },
-      { "text": "Moriarty", "correct": false },
-      { "text": "Shere Khan", "correct": false }
+      { "text": "1986", "correct": true },
+      { "text": "1982", "correct": false },
+      { "text": "1988", "correct": false },
+      { "text": "1990", "correct": false }
     ]
   },
   {
@@ -143,43 +143,43 @@
     ]
   },
   {
-    "question": "In Home Alone, where is the family going on vacation when they leave Kevin behind?",
-    "difficulty": "Easy",
+    "question": "In *Home Alone*, how many children do Peter and Kate McCallister have?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "London", "correct": false },
-      { "text": "Paris", "correct": true },
-      { "text": "New York", "correct": false },
-      { "text": "Florida", "correct": false }
+      { "text": "Five", "correct": true },
+      { "text": "Three", "correct": false },
+      { "text": "Four", "correct": false },
+      { "text": "Six", "correct": false }
     ]
   },
   {
-    "question": "In Disney's Robin Hood, who is the greedy Prince who sucks his thumb?",
-    "difficulty": "Easy",
+    "question": "In Disney's *Robin Hood* (1973), who voices the greedy Prince John?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Prince John", "correct": true },
-      { "text": "King Richard", "correct": false },
-      { "text": "The Sheriff of Nottingham", "correct": false },
-      { "text": "Sir Hiss", "correct": false }
+      { "text": "Peter Ustinov", "correct": true },
+      { "text": "Phil Harris", "correct": false },
+      { "text": "Terry-Thomas", "correct": false },
+      { "text": "Brian Bedford", "correct": false }
     ]
   },
   {
-    "question": "What is the name of James Bond's gadget-master at MI6?",
-    "difficulty": "Easy",
+    "question": "In the Daniel Craig Bond films, who plays Q?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "M", "correct": false },
-      { "text": "Q", "correct": true },
-      { "text": "MoneyPenny", "correct": false },
-      { "text": "Felix", "correct": false }
+      { "text": "Ben Whishaw", "correct": true },
+      { "text": "Desmond Llewelyn", "correct": false },
+      { "text": "John Cleese", "correct": false },
+      { "text": "Rory Kinnear", "correct": false }
     ]
   },
   {
-    "question": "In Indiana Jones, what is Indy's weapon of choice?",
-    "difficulty": "Easy",
+    "question": "In *Indiana Jones and the Last Crusade*, what is the name of Indy's father?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "A Sword", "correct": false },
-      { "text": "A Bullwhip", "correct": true },
-      { "text": "A Revolver", "correct": false },
-      { "text": "A Lasso", "correct": false }
+      { "text": "Henry Jones Sr.", "correct": true },
+      { "text": "Marcus Brody", "correct": false },
+      { "text": "Sallah", "correct": false },
+      { "text": "Abner Ravenwood", "correct": false }
     ]
   },
   {
@@ -193,33 +193,33 @@
     ]
   },
   {
-    "question": "In Rosemary & Thyme, what is the shared profession of the two lead characters?",
-    "difficulty": "Easy",
+    "question": "In *Rosemary & Thyme*, which actress plays Rosemary Boxer?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Private Investigators", "correct": false },
-      { "text": "Gardeners", "correct": true },
-      { "text": "Chefs", "correct": false },
-      { "text": "Librarians", "correct": false }
+      { "text": "Felicity Kendall", "correct": true },
+      { "text": "Pam Ferris", "correct": false },
+      { "text": "Judi Dench", "correct": false },
+      { "text": "Penelope Keith", "correct": false }
     ]
   },
   {
-    "question": "Crossword Clue: A 5-letter word for 'A Belgian detective' (starts with P).",
-    "difficulty": "Easy",
+    "question": "Crossword Clue: A 7-letter word for 'Poirot's first name' (starts with H).",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Peter", "correct": false },
-      { "text": "Prior", "correct": false },
-      { "text": "Poirot", "correct": true },
-      { "text": "Probe", "correct": false }
+      { "text": "Hercule", "correct": true },
+      { "text": "Herbert", "correct": false },
+      { "text": "Harland", "correct": false },
+      { "text": "Haskell", "correct": false }
     ]
   },
   {
-    "question": "In Alice in Wonderland, the Cheshire Cat is known for his iconic...",
-    "difficulty": "Easy",
+    "question": "In Disney's *Alice in Wonderland* (1951), who voices the Cheshire Cat?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Striped tail", "correct": false },
-      { "text": "Disappearing grin", "correct": true },
-      { "text": "Top hat", "correct": false },
-      { "text": "Pocket watch", "correct": false }
+      { "text": "Sterling Holloway", "correct": true },
+      { "text": "Ed Wynn", "correct": false },
+      { "text": "Jerry Colonna", "correct": false },
+      { "text": "Richard Haydn", "correct": false }
     ]
   },
   {
@@ -234,13 +234,13 @@
     ]
   },
   {
-    "question": "In National Treasure, what historical artifact does Ben Gates steal to 'protect' it?",
-    "difficulty": "Easy",
+    "question": "In *National Treasure*, what is Ben Gates' father's full name?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "The Declaration of Independence", "correct": true },
-      { "text": "The Constitution", "correct": false },
-      { "text": "The Magna Carta", "correct": false },
-      { "text": "The Rosetta Stone", "correct": false }
+      { "text": "Patrick Henry Gates", "correct": true },
+      { "text": "John Adams Gates", "correct": false },
+      { "text": "Ian Howe", "correct": false },
+      { "text": "Riley Poole", "correct": false }
     ]
   },
   {
@@ -295,23 +295,23 @@
     ]
   },
   {
-    "question": "In Basil the Great Mouse Detective, where does Basil live?",
-    "difficulty": "Easy",
+    "question": "In *The Great Mouse Detective*, what is the name of the young mouse girl Basil helps?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Buckingham Palace", "correct": false },
-      { "text": "221½ Baker Street", "correct": true },
-      { "text": "The Tower of London", "correct": false },
-      { "text": "Paddington Station", "correct": false }
+      { "text": "Olivia Flaversham", "correct": true },
+      { "text": "Mrs. Judson", "correct": false },
+      { "text": "Hiram Flaversham", "correct": false },
+      { "text": "Dr. Dawson", "correct": false }
     ]
   },
   {
-    "question": "In Midsomer Murders, what is the fictional county where all the mysteries take place?",
-    "difficulty": "Easy",
+    "question": "In *Midsomer Murders*, what is the county town of Midsomer, where Barnaby lives and works?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Midsomer", "correct": true },
-      { "text": "Yorkshire", "correct": false },
-      { "text": "Cornwall", "correct": false },
-      { "text": "Sussex", "correct": false }
+      { "text": "Causton", "correct": true },
+      { "text": "Badger's Drift", "correct": false },
+      { "text": "Midsomer Worthy", "correct": false },
+      { "text": "Kembleford", "correct": false }
     ]
   },
   {
@@ -326,33 +326,33 @@
     ]
   },
   {
-    "question": "In Disney's Robin Hood, who is Robin Hood’s large and loyal best friend?",
-    "difficulty": "Easy",
+    "question": "In Disney's *Robin Hood* (1973), who voices Little John?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Little John", "correct": true },
-      { "text": "Friar Tuck", "correct": false },
-      { "text": "Alan-a-Dale", "correct": false },
-      { "text": "Will Scarlet", "correct": false }
+      { "text": "Phil Harris", "correct": true },
+      { "text": "Brian Bedford", "correct": false },
+      { "text": "Peter Ustinov", "correct": false },
+      { "text": "Pat Buttram", "correct": false }
     ]
   },
   {
-    "question": "Crossword Clue: A 6-letter word for 'a gemstone often sought by Indiana Jones' (starts with E).",
-    "difficulty": "Easy",
+    "question": "Crossword Clue: A 6-letter word for 'Indy's hat' (starts with F).",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Earthy", "correct": false },
-      { "text": "Emerald", "correct": true },
-      { "text": "Enamel", "correct": false },
-      { "text": "Eureka", "correct": false }
+      { "text": "Fedora", "correct": true },
+      { "text": "Panama", "correct": false },
+      { "text": "Bowler", "correct": false },
+      { "text": "Boater", "correct": false }
     ]
   },
   {
-    "question": "In Miracle on 34th Street, which department store is at the center of the story?",
-    "difficulty": "Easy",
+    "question": "In *Miracle on 34th Street*, what is the name of Macy's great rival store?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Gimbels", "correct": false },
-      { "text": "Macy's", "correct": true },
+      { "text": "Gimbels", "correct": true },
       { "text": "Bloomingdale's", "correct": false },
-      { "text": "Saks Fifth Avenue", "correct": false }
+      { "text": "Saks Fifth Avenue", "correct": false },
+      { "text": "Lord & Taylor", "correct": false }
     ]
   },
   {
@@ -418,13 +418,13 @@
     ]
   },
   {
-    "question": "In Disney's Alice in Wonderland, what does the 'Eat Me' cake do to Alice?",
-    "difficulty": "Easy",
+    "question": "In Disney's *Alice in Wonderland*, what song do the Mad Hatter and March Hare sing at the tea party?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Makes her grow huge", "correct": true },
-      { "text": "Makes her shrink small", "correct": false },
-      { "text": "Makes her invisible", "correct": false },
-      { "text": "Makes her fall asleep", "correct": false }
+      { "text": "The Unbirthday Song", "correct": true },
+      { "text": "Twinkle Twinkle Little Bat", "correct": false },
+      { "text": "The Walrus and the Carpenter", "correct": false },
+      { "text": "All in the Golden Afternoon", "correct": false }
     ]
   },
   {
@@ -448,13 +448,13 @@
     ]
   },
   {
-    "question": "Crossword Clue: A 6-letter word for 'The weapon Indy uses' (starts with W).",
-    "difficulty": "Easy",
+    "question": "Crossword Clue: An 8-letter word for 'Indy's whip' (starts with B).",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Weapon", "correct": false },
-      { "text": "Wrench", "correct": false },
-      { "text": "Wishes", "correct": false },
-      { "text": "Whip!!", "correct": true }
+      { "text": "Bullwhip", "correct": true },
+      { "text": "Backlash", "correct": false },
+      { "text": "Bullseye", "correct": false },
+      { "text": "Blackjack", "correct": false }
     ]
   },
   {
@@ -489,13 +489,13 @@
     ]
   },
   {
-    "question": "In the movie Elf, what are the four main food groups for elves?",
-    "difficulty": "Easy",
+    "question": "In *Elf*, what is the name of Buddy's human father?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Candy, Candy Canes, Candy Corn, and Syrup", "correct": true },
-      { "text": "Sugar, Cookies, Cake, and Pie", "correct": false },
-      { "text": "Chocolate, Marshmallows, Syrup, and Fudge", "correct": false },
-      { "text": "Pizza, Burgers, Candy, and Soda", "correct": false }
+      { "text": "Walter Hobbs", "correct": true },
+      { "text": "Miles Finch", "correct": false },
+      { "text": "Michael Hobbs", "correct": false },
+      { "text": "Leon the Snowman", "correct": false }
     ]
   },
   {
@@ -530,13 +530,13 @@
     ]
   },
   {
-    "question": "In National Treasure, Ben Gates' family is searching for the treasure of which group?",
-    "difficulty": "Easy",
+    "question": "In *National Treasure*, which former friend of Ben's betrays him and tries to steal the Declaration?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "The Knights Templar", "correct": true },
-      { "text": "The Illuminati", "correct": false },
-      { "text": "The Pirates of the Caribbean", "correct": false },
-      { "text": "The Vikings", "correct": false }
+      { "text": "Ian Howe", "correct": true },
+      { "text": "Riley Poole", "correct": false },
+      { "text": "Patrick Gates", "correct": false },
+      { "text": "Abigail Chase", "correct": false }
     ]
   },
   {
@@ -632,13 +632,13 @@
     ]
   },
   {
-    "question": "In the Poirot series, what is Poirot’s first name?",
-    "difficulty": "Easy",
+    "question": "In which Agatha Christie novel does Poirot first appear?",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Hercule", "correct": true },
-      { "text": "Hector", "correct": false },
-      { "text": "Henri", "correct": false },
-      { "text": "Hubert", "correct": false }
+      { "text": "The Mysterious Affair at Styles", "correct": true },
+      { "text": "Murder on the Orient Express", "correct": false },
+      { "text": "Death on the Nile", "correct": false },
+      { "text": "The Murder of Roger Ackroyd", "correct": false }
     ]
   },
   {
@@ -662,13 +662,13 @@
     ]
   },
   {
-    "question": "In Disney's Robin Hood, what is the name of the town Robin Hood protects?",
-    "difficulty": "Easy",
+    "question": "In Disney's *Robin Hood*, what is the name of the forest where Robin and his men hide out?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Nottingham", "correct": true },
-      { "text": "London", "correct": false },
-      { "text": "Sherwood", "correct": false },
-      { "text": "Camelot", "correct": false }
+      { "text": "Sherwood Forest", "correct": true },
+      { "text": "Nottingham Forest", "correct": false },
+      { "text": "Epping Forest", "correct": false },
+      { "text": "New Forest", "correct": false }
     ]
   },
   {
@@ -712,23 +712,23 @@
     ]
   },
   {
-    "question": "In the Poirot series, Poirot is from which country?",
-    "difficulty": "Easy",
+    "question": "In Poirot's final case, *Curtain*, where does he die?",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "France", "correct": false },
-      { "text": "Belgium", "correct": true },
-      { "text": "Luxembourg", "correct": false },
-      { "text": "Switzerland", "correct": false }
+      { "text": "Styles Court", "correct": true },
+      { "text": "The Orient Express", "correct": false },
+      { "text": "Cairo", "correct": false },
+      { "text": "London", "correct": false }
     ]
   },
   {
-    "question": "In Disney's Alice in Wonderland, what is the name of the giant caterpillar's favorite activity?",
-    "difficulty": "Easy",
+    "question": "In Disney's *Alice in Wonderland* (1951), who voices the Caterpillar?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Smoking a hookah", "correct": true },
-      { "text": "Eating mushrooms", "correct": false },
-      { "text": "Reading poetry", "correct": false },
-      { "text": "Singing", "correct": false }
+      { "text": "Richard Haydn", "correct": true },
+      { "text": "Sterling Holloway", "correct": false },
+      { "text": "Ed Wynn", "correct": false },
+      { "text": "Jerry Colonna", "correct": false }
     ]
   },
   {
@@ -773,23 +773,23 @@
     ]
   },
   {
-    "question": "In the James Bond film Goldfinger, what is the villain's primary obsession?",
-    "difficulty": "Easy",
+    "question": "In *Goldfinger*, what is the codename of Goldfinger's plan to attack Fort Knox?",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Diamonds", "correct": false },
-      { "text": "Gold", "correct": true },
-      { "text": "Oil", "correct": false },
-      { "text": "World War III", "correct": false }
+      { "text": "Operation Grand Slam", "correct": true },
+      { "text": "Operation Thunderball", "correct": false },
+      { "text": "Operation Fort Knox", "correct": false },
+      { "text": "Operation Goldeneye", "correct": false }
     ]
   },
   {
-    "question": "Which classic Christmas movie features a guardian angel named Clarence trying to earn his wings?",
-    "difficulty": "Easy",
+    "question": "In which year was *It's a Wonderful Life* released?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "It's a Wonderful Life", "correct": true },
-      { "text": "Miracle on 34th Street", "correct": false },
-      { "text": "White Christmas", "correct": false },
-      { "text": "Holiday Inn", "correct": false }
+      { "text": "1946", "correct": true },
+      { "text": "1939", "correct": false },
+      { "text": "1941", "correct": false },
+      { "text": "1950", "correct": false }
     ]
   },
   {
@@ -823,23 +823,23 @@
     ]
   },
   {
-    "question": "In Disney's Alice in Wonderland, what animal does the Queen of Hearts use as a mallet during croquet?",
-    "difficulty": "Easy",
+    "question": "In *Alice in Wonderland*, what does the Queen of Hearts use as croquet balls?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "A Hedgehog", "correct": false },
-      { "text": "A Flamingo", "correct": true },
-      { "text": "A Rabbit", "correct": false },
-      { "text": "A Peacock", "correct": false }
+      { "text": "Hedgehogs", "correct": true },
+      { "text": "Flamingos", "correct": false },
+      { "text": "Dormice", "correct": false },
+      { "text": "White roses", "correct": false }
     ]
   },
   {
-    "question": "Crossword Clue: A 6-letter word for 'James Bond's employer' (starts with M).",
-    "difficulty": "Easy",
+    "question": "Crossword Clue: A 7-letter word for 'Bond's enemy organisation' (starts with S).",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Market", "correct": false },
-      { "text": "Museum", "correct": false },
-      { "text": "MI-Six", "correct": true },
-      { "text": "Master", "correct": false }
+      { "text": "SPECTRE", "correct": true },
+      { "text": "SPECTRA", "correct": false },
+      { "text": "Section", "correct": false },
+      { "text": "Sceptre", "correct": false }
     ]
   },
   {
@@ -863,13 +863,13 @@
     ]
   },
   {
-    "question": "In Home Alone 2: Lost in New York, which famous hotel does Kevin stay in?",
-    "difficulty": "Easy",
+    "question": "In *Home Alone 2: Lost in New York*, who does Kevin befriend in Central Park?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "The Plaza", "correct": true },
-      { "text": "The Ritz", "correct": false },
-      { "text": "The Waldorf Astoria", "correct": false },
-      { "text": "The Hilton", "correct": false }
+      { "text": "The Pigeon Lady", "correct": true },
+      { "text": "The Bird Woman", "correct": false },
+      { "text": "The Park Keeper", "correct": false },
+      { "text": "Mrs. McCallister", "correct": false }
     ]
   },
   {
@@ -966,23 +966,23 @@
     ]
   },
   {
-    "question": "In Disney's Robin Hood, what is the name of the snake who serves Prince John?",
-    "difficulty": "Easy",
+    "question": "In Disney's *Robin Hood* (1973), who voices Sir Hiss?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Sir Hiss", "correct": true },
-      { "text": "Kaa", "correct": false },
-      { "text": "Juju", "correct": false },
-      { "text": "Scales", "correct": false }
+      { "text": "Terry-Thomas", "correct": true },
+      { "text": "Peter Ustinov", "correct": false },
+      { "text": "Pat Buttram", "correct": false },
+      { "text": "Andy Devine", "correct": false }
     ]
   },
   {
-    "question": "Crossword Clue: A 3-letter word for 'Indiana Jones' first name' (starts with I).",
-    "difficulty": "Easy",
+    "question": "Crossword Clue: A 5-letter word for 'Indy's real first name' (starts with H).",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Ian", "correct": false },
-      { "text": "Ike", "correct": false },
-      { "text": "Indy", "correct": true },
-      { "text": "Ion", "correct": false }
+      { "text": "Henry", "correct": true },
+      { "text": "Harry", "correct": false },
+      { "text": "Homer", "correct": false },
+      { "text": "Hugo", "correct": false }
     ]
   },
   {
@@ -1036,13 +1036,13 @@
     ]
   },
   {
-    "question": "In LJ Ross's famous DCI Ryan mystery series, what is the title of the very first bestselling book?",
-    "difficulty": "Easy",
+    "question": "In which year was LJ Ross's *Holy Island*, the first DCI Ryan book, published?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Bamburgh", "correct": false },
-      { "text": "Holy Island", "correct": true },
-      { "text": "Sycamore Gap", "correct": false },
-      { "text": "The Hermitage", "correct": false }
+      { "text": "2015", "correct": true },
+      { "text": "2013", "correct": false },
+      { "text": "2017", "correct": false },
+      { "text": "2019", "correct": false }
     ]
   },
   {
@@ -1056,13 +1056,13 @@
     ]
   },
   {
-    "question": "In the LJ Ross book 'Sycamore Gap', what specific historical landmark runs directly alongside the location where the skeleton is found?",
-    "difficulty": "Easy",
+    "question": "In LJ Ross's *Sycamore Gap*, the skeleton is found beside a Roman wall — which emperor ordered that wall built?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Hadrian's Wall", "correct": true },
-      { "text": "The Antonine Wall", "correct": false },
-      { "text": "Bamburgh Castle", "correct": false },
-      { "text": "Durham Cathedral", "correct": false }
+      { "text": "Hadrian", "correct": true },
+      { "text": "Antoninus Pius", "correct": false },
+      { "text": "Trajan", "correct": false },
+      { "text": "Constantine", "correct": false }
     ]
   },
   {
@@ -1076,22 +1076,22 @@
     ]
   },
   {
-    "question": "In Richard Osman's 'The Thursday Murder Club', what is the name of the luxury retirement village where the main characters live?",
-    "difficulty": "Easy",
+    "question": "In *The Thursday Murder Club*, which member of the group was a retired nurse?",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Shady Pines", "correct": false },
-      { "text": "Coopers Chase", "correct": true },
-      { "text": "Sunnyvale Retirement", "correct": false },
-      { "text": "Meadowbrook Village", "correct": false }
+      { "text": "Joyce Meadowcroft", "correct": true },
+      { "text": "Elizabeth Best", "correct": false },
+      { "text": "Ron Ritchie", "correct": false },
+      { "text": "Ibrahim Arif", "correct": false }
     ]
   },
   {
-    "question": "Which member of the Thursday Murder Club was a former spy/intelligence operative, providing the group with lethal field skills?",
-    "difficulty": "Easy",
+    "question": "In *The Thursday Murder Club*, which member of the group was a former trade union leader?",
+    "difficulty": "Medium",
     "answers": [
+      { "text": "Ron Ritchie", "correct": true },
+      { "text": "Elizabeth Best", "correct": false },
       { "text": "Joyce Meadowcroft", "correct": false },
-      { "text": "Elizabeth Best", "correct": true },
-      { "text": "Ron Ritchie", "correct": false },
       { "text": "Ibrahim Arif", "correct": false }
     ]
   },
