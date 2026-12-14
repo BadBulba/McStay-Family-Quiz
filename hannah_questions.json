@@ -20,14 +20,14 @@
     ]
   },
   {
-    "question": "Identify this magical theme!",
+    "question": "Which instrument opens this theme, and who composed it?",
     "audioSrc": "sounds/HedwigsTheme.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Harry Potter", "correct": true },
-      { "text": "Disney Castle", "correct": false },
-      { "text": "The Sims", "correct": false },
-      { "text": "Winnie the Pooh", "correct": false }
+      { "text": "Celesta — John Williams", "correct": true },
+      { "text": "Piano — John Williams", "correct": false },
+      { "text": "Celesta — Patrick Doyle", "correct": false },
+      { "text": "Harp — John Williams", "correct": false }
     ]
   },
   {
@@ -132,14 +132,14 @@
     ]
   },
   {
-    "question": "Who made this iconic laugh?",
+    "question": "Who voices this character, and in which year did the show first air?",
     "audioSrc": "sounds/SpongebobLaugh.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Patrick Star", "correct": false },
-      { "text": "Squidward", "correct": false },
-      { "text": "Spongebob", "correct": true },
-      { "text": "Mr. Krabs", "correct": false }
+      { "text": "Tom Kenny — 1999", "correct": true },
+      { "text": "Tom Kenny — 2001", "correct": false },
+      { "text": "Bill Fagerbakke — 1999", "correct": false },
+      { "text": "Rodger Bumpass — 1999", "correct": false }
     ]
   },
   {
@@ -183,14 +183,14 @@
     ]
   },
   {
-    "question": "Identify this 'gibberish' language!",
+    "question": "What does \"Sul sul\" mean in Simlish, and in which game did Simlish first appear?",
     "audioSrc": "sounds/SimlishHello.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Minion-speak", "correct": false },
-      { "text": "Simlish", "correct": true },
-      { "text": "Animalese", "correct": false },
-      { "text": "Hylian", "correct": false }
+      { "text": "\"Hello\" — SimCopter (1996)", "correct": true },
+      { "text": "\"Hello\" — The Sims (2000)", "correct": false },
+      { "text": "\"Goodbye\" — SimCopter (1996)", "correct": false },
+      { "text": "\"Hello\" — SimCity 2000 (1993)", "correct": false }
     ]
   },
   {
@@ -407,14 +407,14 @@
     ]
   },
   {
-    "question": "Identify this classic TV theme!",
+    "question": "What is the full title of this theme song, and which band performs it?",
     "audioSrc": "sounds/FriendsIntro.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Seinfeld", "correct": false },
-      { "text": "Friends", "correct": true },
-      { "text": "Cheers", "correct": false },
-      { "text": "The Office", "correct": false }
+      { "text": "\"I'll Be There for You\" — The Rembrandts", "correct": true },
+      { "text": "\"I'll Be There for You\" — R.E.M.", "correct": false },
+      { "text": "\"Friends Forever\" — The Rembrandts", "correct": false },
+      { "text": "\"I'll Be There for You\" — Counting Crows", "correct": false }
     ]
   },
   {
@@ -478,14 +478,14 @@
     ]
   },
   {
-    "question": "Identify this spooky tune!",
+    "question": "Who composed this film's music and sang its lead character's songs, and in which year was it released?",
     "audioSrc": "sounds/NightmareIntro.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Corpse Bride", "correct": false },
-      { "text": "Nightmare Before Christmas", "correct": true },
-      { "text": "Hocus Pocus", "correct": false },
-      { "text": "Beetlejuice", "correct": false }
+      { "text": "Danny Elfman — 1993", "correct": true },
+      { "text": "Danny Elfman — 1995", "correct": false },
+      { "text": "Tim Burton — 1993", "correct": false },
+      { "text": "Alan Menken — 1993", "correct": false }
     ]
   },
   {
@@ -529,14 +529,14 @@
     ]
   },
   {
-    "question": "Identify this iconic sitcom clap!",
+    "question": "The *Friends* theme opens with four hand-claps — but which lyric line do they follow?",
     "audioSrc": "sounds/FriendsClap.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Two claps", "correct": false },
-      { "text": "Three claps", "correct": false },
-      { "text": "Four claps", "correct": true },
-      { "text": "Five claps", "correct": false }
+      { "text": "\"I'll be there for you\"", "correct": true },
+      { "text": "\"You're still in bed at ten\"", "correct": false },
+      { "text": "\"When it hasn't been your day\"", "correct": false },
+      { "text": "\"No one told you life was gonna be this way\"", "correct": false }
     ]
   },
   {
@@ -703,14 +703,14 @@
     ]
   },
   {
-    "question": "Identify this song from The Nightmare Before Christmas!",
+    "question": "Who wrote and composed this song, and who performs it in the film?",
     "audioSrc": "sounds/ThisIsHalloween.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "What's This?", "correct": false },
-      { "text": "Oogie Boogie's Song", "correct": false },
-      { "text": "This is Halloween", "correct": true },
-      { "text": "Kidnap the Sandy Claws", "correct": false }
+      { "text": "Danny Elfman — the citizens of Halloween Town", "correct": true },
+      { "text": "Danny Elfman — Jack Skellington alone", "correct": false },
+      { "text": "Tim Burton — the citizens of Halloween Town", "correct": false },
+      { "text": "Alan Menken — Oogie Boogie", "correct": false }
     ]
   },
   {
@@ -794,14 +794,14 @@
     ]
   },
   {
-    "question": "Identify this Infinity Nikki 'dress-up' sound!",
+    "question": "In *Infinity Nikki*, what is the magic called that lets Nikki change into ability outfits, and what are the glowing stars she collects to unlock them?",
     "audioSrc": "sounds/NikkiMagic.mp3",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Transforming Outfits", "correct": true },
-      { "text": "Opening a Chest", "correct": false },
-      { "text": "Leveling Up", "correct": false },
-      { "text": "Taking a Photo", "correct": false }
+      { "text": "Whim — Whimstars", "correct": true },
+      { "text": "Whim — Stardust", "correct": false },
+      { "text": "Style — Whimstars", "correct": false },
+      { "text": "Whim — Miracle Gems", "correct": false }
     ]
   },
   {
@@ -845,14 +845,14 @@
     ]
   },
   {
-    "question": "Identify this spooky Conjuring universe sound!",
+    "question": "Which doll's rocking chair is making this sound, and in which film franchise does she appear?",
     "audioSrc": "sounds/AnnabelleCreak.mp3",
     "difficulty": "Medium",
     "answers": [
-      { "text": "Annabelle's Rocking Chair", "correct": true },
-      { "text": "A Ghostly Footstep", "correct": false },
-      { "text": "The Nun's Whisper", "correct": false },
-      { "text": "A Door Closing", "correct": false }
+      { "text": "Annabelle — The Conjuring", "correct": true },
+      { "text": "Chucky — Child's Play", "correct": false },
+      { "text": "Annabelle — Insidious", "correct": false },
+      { "text": "Billy the Puppet — Saw", "correct": false }
     ]
   },
   {
@@ -886,14 +886,14 @@
     ]
   },
   {
-    "question": "Identify this Simlish phrase often used for 'Goodbye'!",
+    "question": "In Simlish, which phrase means \"goodbye\" — and which one means \"hello\"?",
     "audioSrc": "sounds/SimlishBye.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
-      { "text": "Sul Sul", "correct": false },
-      { "text": "Dag Dag", "correct": true },
-      { "text": "Nooboo", "correct": false },
-      { "text": "Ooboo", "correct": false }
+      { "text": "\"Dag dag\" = goodbye, \"Sul sul\" = hello", "correct": true },
+      { "text": "\"Sul sul\" = goodbye, \"Dag dag\" = hello", "correct": false },
+      { "text": "\"Dag dag\" = goodbye, \"Nooboo\" = hello", "correct": false },
+      { "text": "\"Ooboo\" = goodbye, \"Dag dag\" = hello", "correct": false }
     ]
   },
   {
@@ -1109,14 +1109,14 @@
     ]
   },
   {
-    "question": "Identify this legendary horror franchise from Ghostface's signature chilling greeting voice clip!",
+    "question": "Who has voiced Ghostface in every *Scream* film, and what is the first thing he says to Sidney in the 1996 original?",
     "audioSrc": "sounds/ScreamVoice.mp3",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Scream", "correct": true },
-      { "text": "Scary Movie", "correct": false },
-      { "text": "Saw", "correct": false },
-      { "text": "The Purge", "correct": false }
+      { "text": "Roger L. Jackson — \"Hello, Sidney.\"", "correct": true },
+      { "text": "Roger L. Jackson — \"What's your favourite scary movie?\"", "correct": false },
+      { "text": "Skeet Ulrich — \"Hello, Sidney.\"", "correct": false },
+      { "text": "Matthew Lillard — \"Hello, Sidney.\"", "correct": false }
     ]
   },
   {
@@ -1170,14 +1170,14 @@
     ]
   },
   {
-    "question": "Identify this specific musical theme from Hazbin Hotel's pilot project!",
+    "question": "Who sings this song in the *Hazbin Hotel* pilot, and which character is she?",
     "audioSrc": "sounds/HazbinTheme.mp3",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
-      { "text": "Inside of Every Demon is a Rainbow", "correct": true },
-      { "text": "Loser, Baby", "correct": false },
-      { "text": "Poison", "correct": false },
-      { "text": "Hell Is Forever", "correct": false }
+      { "text": "Elsie Lovelock — Charlie Morningstar", "correct": true },
+      { "text": "Elsie Lovelock — Vaggie", "correct": false },
+      { "text": "Alex Brightman — Alastor", "correct": false },
+      { "text": "Erika Henningsen — Charlie Morningstar", "correct": false }
     ]
   },
   {
