@@ -2290,17 +2290,13 @@
     ]
   },
   {
-    "question": "Which Final Fantasy protagonist is shown in this image?",
+    "question": "The protagonist in this image is a thief with a prehensile tail, later revealed to be a Genome created on Terra. What is his name?",
     "imageSrc": "images/Zidane.png",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
         "text": "Cloud Strife",
         "correct": false
-      },
-      {
-        "text": "Zidane Tribal",
-        "correct": true
       },
       {
         "text": "Tidus",
@@ -2309,200 +2305,204 @@
       {
         "text": "Squall Leonhart",
         "correct": false
+      },
+      {
+        "text": "Zidane Tribal",
+        "correct": true
       }
     ]
   },
   {
-    "question": "Identify this legendary Keyblade from Kingdom Hearts!",
+    "question": "The Keyblade in this image is formed from a lucky charm — a Wayfinder — given to Sora as a promise. Whose charm is it?",
     "imageSrc": "images/Oathkeeper.png",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Oblivion",
+        "text": "Riku",
         "correct": false
       },
       {
-        "text": "Kingdom Key",
-        "correct": false
-      },
-      {
-        "text": "Oathkeeper",
+        "text": "Kairi",
         "correct": true
       },
       {
-        "text": "Ultima Weapon",
+        "text": "Naminé",
+        "correct": false
+      },
+      {
+        "text": "Aqua",
         "correct": false
       }
     ]
   },
   {
-    "question": "What is the name of this Stargate SG-1 vessel?",
+    "question": "The Stargate SG-1 vessel in this image was Earth's first interstellar battlecruiser, built as the X-303. What was its operational designation?",
     "imageSrc": "images/Prometheus.png",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "The Daedalus",
+        "text": "BC-304",
         "correct": false
       },
       {
-        "text": "The Prometheus",
+        "text": "X-302",
+        "correct": false
+      },
+      {
+        "text": "BC-303",
         "correct": true
       },
       {
-        "text": "The Odyssey",
-        "correct": false
-      },
-      {
-        "text": "The Korolev",
+        "text": "X-301",
         "correct": false
       }
     ]
   },
   {
-    "question": "In Star Trek, what class of starship is the USS Enterprise-D?",
+    "question": "The USS Enterprise-D in this image is a Galaxy-class starship. How many decks does it have?",
     "imageSrc": "images/EnterpriseD.jpg",
     "difficulty": "Medium",
     "answers": [
       {
-        "text": "Constitution Class",
+        "text": "24",
         "correct": false
       },
       {
-        "text": "Galaxy Class",
+        "text": "36",
+        "correct": false
+      },
+      {
+        "text": "42",
         "correct": true
       },
       {
-        "text": "Sovereign Class",
-        "correct": false
-      },
-      {
-        "text": "Intrepid Class",
+        "text": "58",
         "correct": false
       }
     ]
   },
   {
-    "question": "Identify this specific Pokémon silhouette!",
+    "question": "The Pokémon in this silhouette is a Psychic-type created from Mew's DNA. What is its National Pokédex number?",
     "imageSrc": "images/MewtwoSiloutte.png",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Frieza",
+        "text": "#144",
         "correct": false
       },
       {
-        "text": "Lucario",
+        "text": "#149",
         "correct": false
       },
       {
-        "text": "Mewtwo",
+        "text": "#150",
         "correct": true
       },
       {
-        "text": "Alakazam",
+        "text": "#151",
         "correct": false
       }
     ]
   },
   {
-    "question": "Which Anime character wears this specific red automail arm?",
+    "question": "The red automail arm in this image was built and is maintained by Edward Elric's childhood friend. Who built it?",
     "imageSrc": "images/EdwardArm.jpg",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
+      {
+        "text": "Roy Mustang",
+        "correct": false
+      },
       {
         "text": "Alphonse Elric",
         "correct": false
       },
       {
-        "text": "Edward Elric",
+        "text": "Winry Rockbell",
         "correct": true
       },
       {
-        "text": "Van Hohenheim",
-        "correct": false
-      },
-      {
-        "text": "Roy Mustang",
+        "text": "Pinako Rockbell",
         "correct": false
       }
     ]
   },
   {
-    "question": "What is the name of this Star Wars bounty hunter's ship?",
+    "question": "The bounty hunter's ship in this image — originally stolen by Jango Fett, then inherited by Boba — is what class of patrol craft?",
     "imageSrc": "images/Salve1.webp",
-    "difficulty": "Easy",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Razor Crest",
+        "text": "YT-1300 freighter",
         "correct": false
       },
       {
-        "text": "Slave I",
+        "text": "Lambda-class shuttle",
+        "correct": false
+      },
+      {
+        "text": "Firespray-31-class patrol craft",
         "correct": true
       },
       {
-        "text": "Hounds Tooth",
-        "correct": false
-      },
-      {
-        "text": "Punishing One",
+        "text": "CR90 corvette",
         "correct": false
       }
     ]
   },
   {
-    "question": "What character is depicted above?",
+    "question": "The character in this image is a wizard who works as a private investigator. In which city does he work?",
     "imageSrc": "images/DresdenPentacle.png",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Harry Dresden",
+        "text": "New York",
+        "correct": false
+      },
+      {
+        "text": "Chicago",
         "correct": true
       },
       {
-        "text": "Jeff Johanson",
+        "text": "Boston",
         "correct": false
       },
       {
-        "text": "Dave Davidson",
-        "correct": false
-      },
-      {
-        "text": "Abigail Williams",
+        "text": "New Orleans",
         "correct": false
       }
     ]
   },
   {
-    "question": "Which Bleach captain owns this Zanpakutō?",
+    "question": "The Zanpakutō in this image, Senbonzakura, scatters into a thousand petal-like blades. What is the name of its Bankai?",
     "imageSrc": "images/Senbonzakura.png",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Kenpachi Zaraki",
+        "text": "Zanka no Tachi",
         "correct": false
       },
       {
-        "text": "Byakuya Kuchiki",
+        "text": "Senbonzakura Kageyoshi",
         "correct": true
       },
       {
-        "text": "Toshiro Hitsugaya",
+        "text": "Tensa Zangetsu",
         "correct": false
       },
       {
-        "text": "Gin Ichimaru",
+        "text": "Kyōka Suigetsu",
         "correct": false
       }
     ]
   },
   {
-    "question": "Which Naruto clan does this eye technique belong to?",
+    "question": "The eye technique in this image is awakened by intense emotion, and its most famous user wiped out his own clan. Which clan does it belong to?",
     "imageSrc": "images/Sharingan.svg",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Hyuga",
+        "text": "Hyūga",
         "correct": false
       },
       {
@@ -2520,32 +2520,32 @@
     ]
   },
   {
-    "question": "What is the name of the 'Forbidden' world shown in this KH1 image?",
+    "question": "The world in this image is the 'Forbidden' world at the end of the first *Kingdom Hearts* — a world made from the remains of worlds lost to darkness. Which world is it, and what is found at its heart?",
     "imageSrc": "images/EndOfTheWorld.png",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Hollow Bastion",
+        "text": "Hollow Bastion — the Keyhole",
         "correct": false
       },
       {
-        "text": "End of the World",
+        "text": "End of the World — the Door to Darkness",
         "correct": true
       },
       {
-        "text": "The World That Never Was",
+        "text": "The World That Never Was — the Keyblade Graveyard",
         "correct": false
       },
       {
-        "text": "Keyblade Graveyard",
+        "text": "Keyblade Graveyard — the χ-blade",
         "correct": false
       }
     ]
   },
   {
-    "question": "In Death Note, which character is shown in this silhouette?",
+    "question": "The character in this silhouette is a Shinigami who drops a Death Note into the human world because he is bored. What is his name?",
     "imageSrc": "images/RyukSilhouette.png",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
         "text": "Rem",
@@ -2566,78 +2566,78 @@
     ]
   },
   {
-    "question": "Which Code Geass Knightmare Frame is this?",
+    "question": "The Knightmare Frame in this image is the first 7th-generation frame, and its pilot is the son of Japan's last prime minister. Who pilots it?",
     "imageSrc": "images/Lancelot.png",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Guren Mk-II",
+        "text": "Lelouch vi Britannia",
         "correct": false
       },
       {
-        "text": "Lancelot",
+        "text": "Kallen Stadtfeld",
+        "correct": false
+      },
+      {
+        "text": "Suzaku Kururugi",
         "correct": true
       },
       {
-        "text": "Shinkirō",
-        "correct": false
-      },
-      {
-        "text": "Gawain",
+        "text": "Jeremiah Gottwald",
         "correct": false
       }
     ]
   },
   {
-    "question": "Identify this One Piece Jolly Roger!",
+    "question": "The Jolly Roger in this image belongs to a crew whose captain is a surgeon, a Warlord of the Sea, and bears the middle initial 'D'. Who is the captain?",
     "imageSrc": "images/LawFlag.webp",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Straw Hat Pirates",
+        "text": "Monkey D. Luffy",
         "correct": false
       },
       {
-        "text": "Heart Pirates",
+        "text": "Trafalgar D. Water Law",
         "correct": true
       },
       {
-        "text": "Whitebeard Pirates",
+        "text": "Eustass Kid",
         "correct": false
       },
       {
-        "text": "Red Hair Pirates",
+        "text": "Whitebeard",
         "correct": false
       }
     ]
   },
   {
-    "question": "Which Stargate glyph represents Earth (Point of Origin)?",
+    "question": "The glyph in this image is the Point of Origin symbol on a Stargate. In *Stargate SG-1*, what does this specific glyph mean?",
     "imageSrc": "images/EarthGlyph.png",
     "difficulty": "Medium",
     "answers": [
       {
-        "text": "The Pyramid with a Sun",
+        "text": "The address of Abydos",
+        "correct": false
+      },
+      {
+        "text": "Earth's Point of Origin",
         "correct": true
       },
       {
-        "text": "The Circle with a Line",
+        "text": "The symbol of the Goa'uld",
         "correct": false
       },
       {
-        "text": "The Three Dots",
-        "correct": false
-      },
-      {
-        "text": "The Orion Constellation",
+        "text": "The gate to Atlantis",
         "correct": false
       }
     ]
   },
   {
-    "question": "Identify this Aeon from Final Fantasy X!",
+    "question": "The Aeon in this image is the physical form of a fayth — Seymour Guado's mother, who became a fayth so her son could defeat Sin. Which Aeon is it?",
     "imageSrc": "images/Anima.jpg",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
       {
         "text": "Ifrit",
@@ -2658,47 +2658,47 @@
     ]
   },
   {
-    "question": "In Gurren Lagann, what is the name of this mecha?",
+    "question": "The mecha in this image is formed by combining two smaller mecha — Gurren and Lagann. What are the names of the two pilots who combine them?",
     "imageSrc": "images/GurrenLagann.png",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Lagann",
+        "text": "Yoko and Kittan",
         "correct": false
       },
       {
-        "text": "Gurren",
+        "text": "Viral and Nia",
         "correct": false
       },
       {
-        "text": "Gurren Lagann",
+        "text": "Simon and Kamina",
         "correct": true
       },
       {
-        "text": "Arc Gurren",
+        "text": "Rossiu and Gimmy",
         "correct": false
       }
     ]
   },
   {
-    "question": "Which Star Wars planet is shown with two suns?",
+    "question": "The planet in this image has two suns, and is the homeworld of Luke Skywalker. Which character grew up on this planet?",
     "imageSrc": "images/Tatooine.webp",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Hoth",
+        "text": "Obi-Wan Kenobi",
         "correct": false
       },
       {
-        "text": "Tatooine",
+        "text": "Anakin Skywalker",
         "correct": true
       },
       {
-        "text": "Jakku",
+        "text": "Han Solo",
         "correct": false
       },
       {
-        "text": "Geonosis",
+        "text": "Rey",
         "correct": false
       }
     ]
@@ -3061,24 +3061,24 @@
     ]
   },
   {
-    "question": "Identify this Granblue Fantasy character from their character select art!",
+    "question": "The character in this image is a Draph swordswoman who fights with a katana and switches between Dawnfly and Freeflutter stances. What is her race?",
     "imageSrc": "images/GranblueNarmaya.png",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "answers": [
       {
-        "text": "Katalina",
+        "text": "Human",
         "correct": false
       },
       {
-        "text": "Narmaya",
+        "text": "Harvin",
+        "correct": false
+      },
+      {
+        "text": "Draph",
         "correct": true
       },
       {
-        "text": "Ferry",
-        "correct": false
-      },
-      {
-        "text": "Cagliostro",
+        "text": "Erune",
         "correct": false
       }
     ]
@@ -3284,9 +3284,9 @@
     ]
   },
   {
-    "question": "What alien creature from Satisfactory is shown roaming around the factory floors in this image?",
+    "question": "The creature in this image is a *Satisfactory* alien whose full name is a joke — it is part giraffe, part tick, part penguin and part whale. What is its full name?",
     "imageSrc": "images/SpaceGiraffeTick.png",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
         "text": "Fluffy-Tailed Hog",
@@ -3329,24 +3329,24 @@
     ]
   },
   {
-    "question": "Identify this specific Pokémon from its Generation 1 sprite outline!",
+    "question": "The Pokémon in this Gen 1 sprite outline is Ghost/Poison-type, and evolves from Haunter. What is its National Pokédex number?",
     "imageSrc": "images/Gen1GengarSprite.png",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Haunter",
+        "text": "#092",
         "correct": false
       },
       {
-        "text": "Gengar",
+        "text": "#093",
+        "correct": false
+      },
+      {
+        "text": "#094",
         "correct": true
       },
       {
-        "text": "Clefable",
-        "correct": false
-      },
-      {
-        "text": "Nidoking",
+        "text": "#095",
         "correct": false
       }
     ]
@@ -3396,24 +3396,24 @@
     ]
   },
   {
-    "question": "Which iconic Yu-Gi-Oh! trap card is being triggered in this card artwork?",
+    "question": "The trap card in this image activates when an opponent's monster declares an attack. What does it do?",
     "imageSrc": "images/MirrorForceCard.png",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "answers": [
       {
-        "text": "Trap Hole",
+        "text": "Destroys all your opponent's Defense Position monsters",
         "correct": false
       },
       {
-        "text": "Mirror Force",
+        "text": "Destroys all your opponent's Attack Position monsters",
         "correct": true
       },
       {
-        "text": "Magic Cylinder",
+        "text": "Returns all your opponent's monsters to their hand",
         "correct": false
       },
       {
-        "text": "Torrential Tribute",
+        "text": "Negates the attack and ends the Battle Phase",
         "correct": false
       }
     ]
